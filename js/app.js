@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211329',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211335',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -92,6 +92,7 @@ function searchMatch(m,toks){
 /* ── 데이터 ── */
 const initials=s=>String(s).replace(/\(주\)|\(유\)/g,'').trim().slice(0,2);
 const nameKey=c=>String(c).replace(/\(주\)|\(유\)/g,'').trim();
+const MAP_POS_KEYS=Object.values(REGIONS);
 const regionOf=tel=>REGIONS[String(tel||'').split('-')[0]]||'기타';
 function nextAnniv(m,now){
   now=now||new Date();
@@ -108,7 +109,7 @@ function prep(raw){
     m.idx=i;
     m.staff=Array.isArray(r.staff)?r.staff:(r.staff?[r.staff]:[]);
     m.dv=DIVS.find(d=>d.name===m.division)||DIVS[0];
-    m.region=regionOf(m.tel);
+    m.region=(r.region&&MAP_POS_KEYS.includes(r.region))?r.region:regionOf(m.tel);
     m.displayTitle=m.title||m.role||'대표';
     m.annLabel=m.anniversary_month+'월 '+m.anniversary_day+'일';
     m._core=[m.company,m.ceo,m.products,m.role,m.title,m.region,m.tel,m.email,m.division].filter(Boolean).join(' ').toLowerCase();
@@ -371,8 +372,8 @@ function renderMap(){
     return `<g class="mp-b" data-act="map-region" data-v="${r}" role="button" tabindex="0" aria-label="${r} ${n}개사 보기"><circle cx="${X(MAP_POS[r][0])}" cy="${Y(MAP_POS[r][1])}" r="${rad}"/><text x="${X(MAP_POS[r][0])}" y="${(+Y(MAP_POS[r][1])+4.6).toFixed(1)}" text-anchor="middle">${n}</text></g>`;
   }).join('');
   const rows=Object.entries(cnt).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'ko')).map(([r,n])=>
-    `<button class="mp-row" data-act="map-region" data-v="${r}"><span class="mp-dot${r==='기타'?' etc':''}"></span><span class="mp-nm">${r==='기타'?'기타 (대표번호 등)':r}</span><b>${n}</b></button>`).join('');
-  el.innerHTML=`<div class="stitle">회원사 위치<small>전화 지역번호 기준</small></div>
+    `<button class="mp-row" data-act="map-region" data-v="${r}"><span class="mp-dot${r==='기타'?' etc':''}"></span><span class="mp-nm">${r}</span><b>${n}</b></button>`).join('');
+  el.innerHTML=`<div class="stitle">회원사 위치<small>지역번호·등록 지역 기준</small></div>
     <div class="map-card">
       <svg class="mp-svg" viewBox="0 0 190 352" role="img" aria-label="대한민국 지도에 표시한 지역별 회원사 수"><g class="mp-land"><path d="${land}"/>${jeju}</g>${bubbles}</svg>
       <div class="mp-list">${rows}</div>
@@ -511,7 +512,7 @@ function fillFilter(){
   $('#sheet').innerHTML=`<div class="grab"></div><h3>필터 · 정렬</h3>
     <div class="grp">정렬</div>
     <div class="chips">${SORTS.map(s=>chip('f-sort',s[0],s[1],S.sort===s[0])).join('')}</div>
-    <div class="grp">지역 <small style="font-weight:500">(전화 지역번호 기준)</small></div>
+    <div class="grp">지역 <small style="font-weight:500">(지역번호·등록 지역 기준)</small></div>
     <div class="chips">${chip('f-region','전체','전체',S.region==='전체')}${regions.map(r=>chip('f-region',r[0],r[0]+' '+r[1],S.region===r[0])).join('')}</div>
     <div class="grp">담당자 구분</div>
     <div class="chips">${chip('f-kind','전체','전체',S.kind==='전체')}${kinds.map(k=>chip('f-kind',k,k,S.kind===k)).join('')}</div>
@@ -559,7 +560,7 @@ function renderDetail(m,keepScroll){
       <button class="act ${fav?'on':''}" data-act="fav" data-id="${m.id}" aria-pressed="${fav}">${icon('star')}<b>${fav?'즐겨찾기 해제':'즐겨찾기'}</b></button>
     </div>
     <button class="info" data-act="web" data-v="${esc(m.website)}">${icon('globe')}<span><small>웹사이트 (탭하여 열기)</small><b class="lnk">${esc(m.website)}</b></span></button>
-    <div class="info">${icon('pin')}<span><small>지역 (전화 지역번호 기준)</small><b>${esc(m.region)}</b></span></div>
+    <div class="info">${icon('pin')}<span><small>지역</small><b>${esc(m.region)}</b></span></div>
     <div class="info">${icon('calendar')}<span><small>설립년도</small><b>${m.founded_year}년 <span style="font-weight:500;color:var(--dim)">· 업력 ${yrs}년</span></b></span></div>
     <div class="info">${icon('gift')}<span><small>창립기념일</small><b>${esc(m.annLabel)} <span style="font-weight:500;color:var(--dim)">· ${an.days===0?'오늘 '+an.years+'주년':'다음 '+an.years+'주년 D-'+an.days}</span></b></span></div>
     ${staff}
