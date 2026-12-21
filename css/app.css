@@ -542,19 +542,18 @@ html[data-theme="dark"] .mp-b text{fill:#0E121B}
   .nb .nl{font-size:var(--fs-md)}
   .nb::before{top:auto;bottom:0;border-radius:3px 3px 0 0;z-index:2}
   .nb:hover{color:var(--accent)}
-  .page{padding-bottom:32px}
+  .page{padding-bottom:16px}
   #toast{bottom:32px}
   /* 홈: 왼쪽 소개 카드 고정 + 오른쪽 내용 */
   /* 왼쪽: 소개 · 창립기념일 · 즐겨찾기 / 오른쪽: 차트 · 분과 · 회장단(2열 소형) */
-  #page-home.active{display:grid;grid-template-columns:minmax(340px,400px) 1fr;grid-template-rows:auto;align-content:start;align-items:stretch;gap:0 12px;padding:0 8px 32px}
+  #page-home.active{display:grid;grid-template-columns:minmax(340px,400px) 1fr;grid-template-rows:auto;align-content:start;align-items:stretch;gap:0 12px;padding:0 8px 16px}
   #page-home #home-col-l,#page-home #home-col-r{display:flex;flex-direction:column;min-width:0}
   #page-home .hero{margin:16px 0 0 8px}
   #page-home #home-left,#page-home #home-map{padding:0 0 0 8px}
-  #page-home #home-map{padding-bottom:32px}
   #page-home #home-body{padding:0 8px 0 0}
   #page-home #home-lead-wrap{flex:1;display:flex;flex-direction:column;padding:0 8px 0 0}
   #page-home #home-leaders{flex:1;grid-auto-rows:1fr}
-  #page-home #home-lead-wrap .note-line{height:32px;line-height:32px;padding:0}
+  #page-home #home-lead-wrap .note-line{display:none}
   .mp-svg{max-width:156px}
   #page-home #home-body .chart-wrap{padding-top:14px;padding-bottom:14px}
   #page-home #home-body .dc{padding-top:8px;padding-bottom:8px;margin-bottom:8px;min-height:72px}

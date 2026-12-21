@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211343',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211347',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -373,7 +373,7 @@ function renderMap(){
   }).join('');
   const rows=Object.entries(cnt).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'ko')).map(([r,n])=>
     `<button class="mp-row" data-act="map-region" data-v="${r}"><span class="mp-dot${r==='기타'?' etc':''}"></span><span class="mp-nm">${r}</span><b>${n}</b></button>`).join('');
-  el.innerHTML=`<div class="stitle">회원사 위치<small>지역번호·등록 지역 기준</small></div>
+  el.innerHTML=`<div class="stitle">회원사 위치</div>
     <div class="map-card">
       <svg class="mp-svg" viewBox="0 0 190 352" role="img" aria-label="대한민국 지도에 표시한 지역별 회원사 수"><g class="mp-land"><path d="${land}"/>${jeju}</g>${bubbles}</svg>
       <div class="mp-list">${rows}</div>
@@ -512,7 +512,7 @@ function fillFilter(){
   $('#sheet').innerHTML=`<div class="grab"></div><h3>필터 · 정렬</h3>
     <div class="grp">정렬</div>
     <div class="chips">${SORTS.map(s=>chip('f-sort',s[0],s[1],S.sort===s[0])).join('')}</div>
-    <div class="grp">지역 <small style="font-weight:500">(지역번호·등록 지역 기준)</small></div>
+    <div class="grp">지역</div>
     <div class="chips">${chip('f-region','전체','전체',S.region==='전체')}${regions.map(r=>chip('f-region',r[0],r[0]+' '+r[1],S.region===r[0])).join('')}</div>
     <div class="grp">담당자 구분</div>
     <div class="chips">${chip('f-kind','전체','전체',S.kind==='전체')}${kinds.map(k=>chip('f-kind',k,k,S.kind===k)).join('')}</div>
