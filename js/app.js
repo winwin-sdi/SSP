@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612220704',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612220734',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -459,13 +459,6 @@ function renderHome(){
     off+=len;return el;
   }).join('');
   $('#home-body').innerHTML=`
-    <div class="chart-wrap" id="chart">
-      <svg class="donut-svg" id="donut" width="104" height="104" viewBox="0 0 100 100" role="img" aria-label="분과별 회원사 비율 도넛 차트">
-        <circle cx="50" cy="50" r="38" fill="none" stroke="var(--border)" stroke-width="16"/>${circles}
-        <text class="donut-num" id="donut-num" x="50" y="56" text-anchor="middle">0</text>
-      </svg>
-      <div class="chart-legend">${counts.map(c=>`<div class="leg-item ${c.d.cls}"><span class="leg-dot"></span><span class="leg-name">${c.d.name}</span><span class="leg-cnt">${c.n}개사</span></div>`).join('')}</div>
-    </div>
     <div class="stitle">분과별 현황</div>
     ${counts.map(c=>`<button class="dc ${c.d.cls}" data-act="goto-div" data-v="${c.d.name}" aria-label="${c.d.name} 분과 ${c.n}개사 보기">
       <span class="di">${icon(c.d.icon)}</span>
@@ -596,21 +589,12 @@ function renderDirMap(){
     </div>
   </div>`;
 }function animateHome(){
-  const segs=$$('#donut circle[data-len]');if(!segs.length) return;
   const total=S.members.length;
-  const regions=new Set(S.members.map(m=>m.region).filter(r=>r&&r!=='기타')).size;
-  const targets=[['cnt-company',total,'개사'],['cnt-region',regions,'곳']];
+  const targets=[['cnt-company',total,'개사']];
   const setCounts=p=>{
     targets.forEach(t=>{const el=document.getElementById(t[0]);if(el) el.innerHTML=Math.round(t[1]*p)+'<span>'+t[2]+'</span>';});
-    const n=document.getElementById('donut-num');if(n) n.textContent=Math.round(total*p);
   };
-  segs.forEach(c=>{c.style.transition='none';c.style.strokeDasharray='0 '+CIRC;});
-  void document.body.offsetWidth;
-  if(reduceMotion()){
-    segs.forEach(c=>{c.style.transition='';const l=+c.dataset.len;c.style.strokeDasharray=l+' '+(CIRC-l);});
-    setCounts(1);return;
-  }
-  segs.forEach(c=>{c.style.transition='';const l=+c.dataset.len;c.style.strokeDasharray=l+' '+(CIRC-l);});
+  if(reduceMotion()){setCounts(1);return;}
   const t0=performance.now(),dur=1100;
   (function tick(now){
     const p=Math.min((now-t0)/dur,1),e=1-Math.pow(1-p,3);

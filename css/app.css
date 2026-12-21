@@ -751,3 +751,27 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 #page-home #home-news::before,#page-home #home-lead-wrap::before{content:"";display:block;height:2px;margin:8px 0 2px;border-radius:2px;
   background:linear-gradient(to right,transparent 0,color-mix(in srgb,var(--accent) 34%,var(--border)) 18%,color-mix(in srgb,var(--accent) 34%,var(--border)) 82%,transparent 100%)}
 }
+/* ── 홈 상단 요약 카드 배경: 깊은 네이비 + 은은한 빛 번짐 + 육각(배터리 셀) 패턴 + 금색 윗선 ── */
+.hero{background:
+  radial-gradient(120% 90% at 100% 0%,rgba(110,142,255,.34) 0,rgba(110,142,255,0) 58%),
+  radial-gradient(90% 70% at 0% 100%,rgba(243,223,168,.13) 0,rgba(243,223,168,0) 60%),
+  linear-gradient(155deg,#0F1941 0%,#1B2A63 52%,#2B4399 100%);
+  box-shadow:0 10px 28px -12px rgba(15,25,65,.55),inset 0 1px 0 rgba(255,255,255,.14)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.9;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49' viewBox='0 0 28 49'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.085'%3E%3Cpath d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5zM3 17.9v12.7l10.99 6.34 11-6.35V17.9l-11-6.34L3 17.9zM0 15l12.98-7.5V0h-2v6.35L0 12.69v2.3zm0 18.5L12.98 41v8h-2v-6.85L0 35.81v-2.3zM15 0v7.5L27.99 15H28v-2.31h-.01L17 6.35V0h-2zm0 49v-8l12.99-7.5H28v2.31h-.01L17 42.15V49h-2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-image:linear-gradient(to left,#000 0,rgba(0,0,0,.55) 45%,transparent 85%);mask-image:linear-gradient(to left,#000 0,rgba(0,0,0,.55) 45%,transparent 85%)}
+.hero::after{content:"";position:absolute;left:20px;right:20px;top:0;height:2px;pointer-events:none;border-radius:0 0 2px 2px;
+  background:linear-gradient(to right,transparent,#E9D49A 30%,#F6E7B8 50%,#E9D49A 70%,transparent)}
+.hero>*{position:relative;z-index:1}
+/* ── 홈(PC): 요약 카드를 상단 전체 폭으로 · 왼쪽 소개 / 오른쪽 수치 ── */
+@media (min-width:1024px){
+  #page-home.active{grid-template-rows:max-content minmax(min-content,1fr)}
+  #page-home .hero{order:0;align-self:start;grid-column:1/-1;margin:16px 8px 0;padding:28px 36px 26px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;column-gap:0}
+  #page-home .hero .hero-left{padding-right:36px}
+  #page-home .hero .hs{margin-bottom:0}
+  #page-home .hero .ht{font-size:2.1rem;margin-bottom:8px}
+  #page-home .hero .hero-right{padding-left:40px;border-left:1px solid rgba(255,255,255,.18)}
+  #page-home .hero .hst{border-top:0;padding-top:0}
+  #page-home .hero .hbar{margin-top:14px}
+  #page-home .hero #bday-banner-slot{grid-column:1/-1}
+}
