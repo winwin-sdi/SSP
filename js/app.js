@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211335',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211343',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',

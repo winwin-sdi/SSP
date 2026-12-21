@@ -506,7 +506,7 @@ html[data-theme="dark"] .btn-dark{background:var(--blue-2)}
 #toast{font-size:var(--fs-sm);font-weight:600}
 
 /* 모바일/태블릿 홈 순서: 소개 → 차트·분과 → 창립기념일·즐겨찾기 → 회장단 */
-#home-col-l{display:contents}
+#home-col-l,#home-col-r{display:contents}
 #page-home.active{display:flex;flex-direction:column}
 #page-home .hero{order:1;flex-shrink:0}
 #page-home #home-body{order:2}
@@ -546,14 +546,18 @@ html[data-theme="dark"] .mp-b text{fill:#0E121B}
   #toast{bottom:32px}
   /* 홈: 왼쪽 소개 카드 고정 + 오른쪽 내용 */
   /* 왼쪽: 소개 · 창립기념일 · 즐겨찾기 / 오른쪽: 차트 · 분과 · 회장단(2열 소형) */
-  #page-home.active{display:grid;grid-template-columns:minmax(340px,400px) 1fr;grid-template-rows:max-content 1fr;align-content:start;align-items:start;gap:0 12px;padding:0 8px 32px}
-  #page-home #home-col-l{display:block;grid-column:1;grid-row:1 / span 2}
+  #page-home.active{display:grid;grid-template-columns:minmax(340px,400px) 1fr;grid-template-rows:auto;align-content:start;align-items:stretch;gap:0 12px;padding:0 8px 32px}
+  #page-home #home-col-l,#page-home #home-col-r{display:flex;flex-direction:column;min-width:0}
   #page-home .hero{margin:16px 0 0 8px}
   #page-home #home-left,#page-home #home-map{padding:0 0 0 8px}
-  #page-home #home-body{grid-column:2;grid-row:1;padding:0 8px 0 0}
-  #page-home #home-lead-wrap{grid-column:2;grid-row:2;padding:0 8px 0 0}
-  #page-home #home-body .chart-wrap{padding-top:10px;padding-bottom:10px}
-  #page-home #home-body .dc{padding-top:8px;padding-bottom:8px;margin-bottom:6px}
+  #page-home #home-map{padding-bottom:32px}
+  #page-home #home-body{padding:0 8px 0 0}
+  #page-home #home-lead-wrap{flex:1;display:flex;flex-direction:column;padding:0 8px 0 0}
+  #page-home #home-leaders{flex:1;grid-auto-rows:1fr}
+  #page-home #home-lead-wrap .note-line{height:32px;line-height:32px;padding:0}
+  .mp-svg{max-width:156px}
+  #page-home #home-body .chart-wrap{padding-top:14px;padding-bottom:14px}
+  #page-home #home-body .dc{padding-top:8px;padding-bottom:8px;margin-bottom:8px;min-height:72px}
   #home-lead-wrap .stitle{margin:12px 0 8px}
   #home-leaders{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
   #home-leaders .lr{padding:8px 10px;gap:10px;margin-bottom:8px;min-height:56px}

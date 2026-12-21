@@ -32,6 +32,7 @@ _backup/                         수정 전 원본 (배포하지 마세요)
 | `tel`, `email`, `website`, `products` | 연락처·홈페이지·주거래 품목 |
 | `founded_year`, `anniversary_month`, `anniversary_day` | 설립연도, 창립기념일 월·일 (숫자) |
 | `photo`, `logo` | 이미지 경로 (없으면 이니셜로 표시) |
+| `region` | (선택) 지역을 직접 지정. 전화번호가 070·010 등이라 지역을 알 수 없을 때 사용 (예: `"region": "인천"`). 없으면 전화 지역번호로 자동 판단 |
 | `staff[]` | 업무담당자: `kind`(SSP업무/SDI영업), `name`, `position`, `dept`, `tel`, `email` |
 
 - 회사를 **추가**할 때는 마지막 번호 다음 `id`(예: `m51`)를 쓰고, 사진은 `img/photos/m51.jpg`, 로고는 `img/logos/m51.png`로 넣습니다.
