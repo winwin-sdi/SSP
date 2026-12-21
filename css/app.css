@@ -410,3 +410,25 @@ html[data-theme="dark"] .btn-dark{background:var(--blue-2)}
   .modal.bottom{align-items:center}
   .art .ab,.ch .ct2{font-size:var(--fs-lg)}
 }
+
+/* ── 큰 PC 화면 (≥1024px): 폭 확장 · 상단 메뉴 · 홈 2단 ── */
+@media (min-width:1024px){
+  #app{max-width:1180px}
+  /* 하단 탭 → 헤더 가운데 메뉴 */
+  nav{position:absolute;top:0;left:50%;transform:translateX(-50%);z-index:101;height:var(--hdr);padding:0;background:transparent;border:0;box-shadow:none;gap:4px}
+  .nb{flex:none;flex-direction:row;gap:8px;padding:0 22px;height:100%}
+  .nb .ico{width:20px;height:20px}
+  .nb .nl{font-size:var(--fs-md)}
+  .nb::before{top:auto;bottom:0;border-radius:3px 3px 0 0;z-index:2}
+  .nb:hover{color:var(--accent)}
+  .page{padding-bottom:32px}
+  #toast{bottom:32px}
+  /* 홈: 왼쪽 소개 카드 고정 + 오른쪽 내용 */
+  #page-home.active{display:grid;grid-template-columns:minmax(320px,400px) 1fr;align-items:start;gap:0 12px;padding:0 8px 32px}
+  #page-home .hero{position:sticky;top:16px;margin:16px 0 0 8px}
+  #page-home .hst{grid-template-columns:1fr}
+  #page-home .p16{padding:0 8px 0 0}
+  /* 목록 · 회칙 · 상세 · 더보기는 읽기 좋은 폭으로 */
+  #page-detail>*,#page-rules>*,#page-more>*{max-width:780px;margin-left:auto;margin-right:auto}
+  #page-detail .p16,#page-rules .p16,#page-more .p16{width:100%}
+}
