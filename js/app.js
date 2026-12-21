@@ -10,11 +10,12 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211636',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211701',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
-  URL_NOTICES:'data/notices.json'
+  URL_NOTICES:'data/notices.json',
+  URL_NEWS:'data/news.json'
 };
 
 /* ── 유틸 ── */
@@ -49,7 +50,7 @@ const S={
   div:'전체',q:'',sort:'name',region:'전체',kind:'전체',onlyFav:false,
   favs:new Set(store.get('ssp_fav',[])),
   recent:store.get('ssp_recent_art',[]),
-  recentM:store.get('ssp_recent_m',[]),kwCnt:null,
+  recentM:store.get('ssp_recent_m',[]),kwCnt:null,news:[],newsAt:'',newsAll:false,
   openCh:new Set(),
   celebs:[],stale:false,ready:false,splashDone:false
 };
@@ -435,6 +436,17 @@ function renderInstallCard(){
   el.innerHTML=`<div class="ins-card">${icon('phone-app')}<div class="ins-t"><b>홈 화면에 추가하세요</b><small>앱처럼 한 번에 열 수 있어요</small></div><button class="btn btn-primary btn-sm" data-act="install">추가 방법</button><button class="icon-btn" data-act="ins-x" aria-label="닫기">${icon('x')}</button></div>`;
 }
 
+/* ════ 회원사 뉴스 (data/news.json · Actions가 하루 2번 갱신) ════ */
+function renderNewsHome(){
+  const el=$('#home-news');if(!el) return;
+  const all=(S.news||[]).filter(n=>/^https?:\/\//.test(n.link||''));
+  if(!all.length){el.innerHTML='';return;}
+  const N=5,list=S.newsAll?all.slice(0,20):all.slice(0,N);
+  const md=d=>{const a=String(d||'').split('-');return a.length>2?(+a[1])+'.'+(+a[2]):'';};
+  const more=all.length>N?`<button class="up-more" data-act="news-more" aria-expanded="${S.newsAll}">${S.newsAll?'접기':'뉴스 더 보기'}</button>`:'';
+  el.innerHTML=`<div class="stitle">회원사 뉴스<small>${S.newsAt?esc(S.newsAt.slice(0,10))+' 갱신':'최근 기사'}</small></div>`
+    +`<div class="news-list">`+list.map(n=>`<a class="news-row" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(n.title)}</b><span>${esc(shortName(n.company))}${n.source?' · '+esc(n.source):''} · ${md(n.date)}</span></a>`).join('')+`</div>`+more;
+}
 /* ════ 홈 ════ */
 const CIRC=2*Math.PI*38;
 function renderHome(){
@@ -463,8 +475,9 @@ function renderHome(){
   $('#home-left').innerHTML=`
     <div id="home-up"></div>
     <div id="home-favs"></div>
-    <div id="home-recent"></div>`;
-  renderInstallCard();renderNoticeHome();renderUpcoming();renderFavs();renderRecentM();renderLeaders();renderMap();refit();
+    <div id="home-recent"></div>
+    <div id="home-news"></div>`;
+  renderInstallCard();renderNoticeHome();renderUpcoming();renderFavs();renderRecentM();renderNewsHome();renderLeaders();renderMap();refit();
   $('#home-note').textContent=(S.stale?'오프라인 · 마지막으로 저장된 데이터입니다. ':'')+(S.meta.updated?'데이터 기준일 '+S.meta.updated:'');
 }
 function renderUpcoming(){
@@ -1101,6 +1114,7 @@ const ACT={
   'ins-x':()=>{store.set('ssp_install_card_hide',1);renderInstallCard();},
   'hsearch':()=>{showTab('dir');setTimeout(()=>{const i=$('#si');if(i)i.focus();},120);},
   'up-more':()=>{S.upAll=!S.upAll;renderUpcoming();refit();},
+  'news-more':()=>{S.newsAll=!S.newsAll;renderNewsHome();},
   'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,
@@ -1207,14 +1221,16 @@ async function boot(){
   const sp=$('#splash');sp.style.display='flex';sp.classList.remove('hide');S.splashDone=false;
   const wait=new Promise(r=>setTimeout(r,1300));
   try{
-    const [mem,rules,notes]=await Promise.all([
+    const [mem,rules,notes,news]=await Promise.all([
       loadJSON(CONFIG.URL_MEMBERS,'ssp_cache_members'),
       loadJSON(CONFIG.URL_RULES,'ssp_cache_rules').catch(()=>null),
-      loadJSON(CONFIG.URL_NOTICES,'ssp_cache_notices').catch(()=>null)
+      loadJSON(CONFIG.URL_NOTICES,'ssp_cache_notices').catch(()=>null),
+      loadJSON(CONFIG.URL_NEWS,'ssp_cache_news').catch(()=>null)
     ]);
     prep(mem.data);S.stale=mem.stale;
     S.rules=rules?rules.data:null;
     S.notices=(notes&&notes.data&&notes.data.notices)||[];
+    S.news=(news&&news.data&&news.data.items)||[];S.newsAt=(news&&news.data&&news.data.updated)||'';
     S.ready=true;renderAll();
     if(S.stale) setTimeout(()=>toast('오프라인 상태 · 마지막으로 저장된 데이터를 표시합니다',3200,true),1800);
     const hid=(location.hash||'').slice(1);
@@ -1245,6 +1261,6 @@ function init(){
     }).catch(()=>{});
   },30000);
 }
-window.SSP_DEBUG={S,sha256js,nextAnniv,vcard,ceoCard,staffCard,checkBirthday,maybeShowBdayModal,renderUpcoming,renderMore,renderNoticeHome,renderQuick};  // 점검용(화면 동작에는 영향 없음)
+window.SSP_DEBUG={S,sha256js,nextAnniv,vcard,ceoCard,staffCard,checkBirthday,maybeShowBdayModal,renderUpcoming,renderMore,renderNoticeHome,renderQuick,renderNewsHome};  // 점검용(화면 동작에는 영향 없음)
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);else init();
 })();

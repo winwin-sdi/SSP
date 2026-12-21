@@ -97,3 +97,13 @@ GitHub → Actions → **Birthday Alert** → *Run workflow*
 - `test_email = 내주소` : 샘플 메일 양식을 내 주소로만 발송
 - 일부 메일이 실패하면 나머지는 계속 발송하고, 관리자에게 실패 알림 메일이 가며 작업이 '실패'로 표시됩니다.
 - 필요한 Secrets: `GMAIL_USER`, `GMAIL_APP_PASSWORD` (기존과 동일). 관리자 주소·수첩 주소는 yml 의 `env` 에서 수정합니다.
+
+## 회원사 뉴스 (자동 수집)
+
+- `.github/workflows/news-update.yml` 이 매일 07:00·17:00(한국 시간)에 `scripts/fetch_news.py` 를 실행해 구글 뉴스에서 회원사 기사를 찾고, 결과를 `data/news.json` 에 저장합니다. 홈 화면 "회원사 뉴스"에 최신 5건(더 보기 시 20건)이 표시됩니다. 제목·언론사·날짜·링크만 저장합니다.
+- **제외 규칙**은 `data/news_filter.json` 에서 고칩니다.
+  - `competitors`: 이 단어(LG에너지솔루션, SK온 등)가 제목에 있으면 제외
+  - `deal_words`: 납품·수주·공급계약·거래 등이 제목에 있으면 제외
+- 회사별 검색어를 바꾸려면 `members.json` 의 해당 회원사에 `"news_query": "\"회사명\" 배터리"` 를 추가하고, 뉴스가 필요 없으면 `"news": false` 를 추가합니다.
+- 처음 한 번은 GitHub → Actions → **News Update** → Run workflow 로 직접 실행해 보세요. 저장소 Settings → Actions → General → Workflow permissions 가 **Read and write** 여야 결과가 자동 저장됩니다.
+- 가입이나 키 발급은 필요 없습니다(구글 뉴스 RSS 사용). 수집은 GitHub 서버에서 실행되므로 사내망 접속과 무관합니다.

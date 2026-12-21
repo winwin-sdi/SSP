@@ -1,0 +1,141 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+SSP 수첩 · 회원사 뉴스 수집기 (구글 뉴스 RSS · GitHub Actions에서 하루 2번 실행)
+
+· data/members.json 의 회원사 이름으로 구글 뉴스를 검색해 data/news.json 을 만듭니다.
+· 가입·키 발급이 필요 없습니다. 외부 패키지 없이 파이썬 기본 라이브러리만 사용합니다.
+· 기사 본문은 저장하지 않고 제목·언론사·날짜·링크만 저장합니다.
+· 제외 규칙 (data/news_filter.json 에서 수정 가능)
+    - competitors : 경쟁사 이름이 제목에 들어간 기사 제외
+    - deal_words  : 거래·납품·수주·공급계약 등이 제목에 들어간 기사 제외
+· 회사별 검색어를 바꾸고 싶으면 members.json 의 해당 회원사에 "news_query": "검색어" 를 추가하세요.
+  뉴스가 필요 없는 회사는 "news": false 를 추가하세요.
+"""
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+MEMBERS = ROOT / "data" / "members.json"
+FILTER = ROOT / "data" / "news_filter.json"
+OUT = ROOT / "data" / "news.json"
+
+KST = timezone(timedelta(hours=9))
+DAYS = 45          # 최근 며칠 이내 기사만
+PER_COMPANY = 3    # 회사당 최대 건수
+TOTAL = 60         # 전체 최대 건수
+
+DEFAULT_FILTER = {
+    "competitors": [
+        "LG에너지솔루션", "LG엔솔", "LGES", "LG에너지", "SK온", "SK On", "SKOn",
+        "SK이노베이션", "파나소닉", "CATL", "BYD",
+    ],
+    "deal_words": [
+        "납품", "수주", "공급계약", "공급 계약", "계약 체결", "거래", "거래처", "공급 체결", "공급권",
+    ],
+}
+
+
+def load_filter():
+    f = dict(DEFAULT_FILTER)
+    if FILTER.exists():
+        try:
+            f.update(json.loads(FILTER.read_text(encoding="utf-8")))
+        except Exception as e:  # 필터 파일이 깨져도 기본값으로 계속
+            print("필터 파일 오류, 기본값 사용:", e)
+    return f
+
+
+def short(name):
+    return re.sub(r"\((주|유)\)|주식회사|㈜", "", name).strip()
+
+
+def fetch(q):
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": q, "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
+    )
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (SSP-news-bot)"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return ET.fromstring(r.read())
+
+
+def main():
+    flt = load_filter()
+    comp = [c.lower() for c in flt["competitors"]]
+    deals = [d.lower() for d in flt["deal_words"]]
+    data = json.loads(MEMBERS.read_text(encoding="utf-8"))
+    since = datetime.now(KST) - timedelta(days=DAYS)
+    items, seen, ok, fail = [], set(), 0, 0
+
+    for m in data["members"]:
+        if m.get("news") is False:
+            continue
+        name = short(m["company"])
+        base = m.get("news_query") or '"%s"' % name
+        # 검색 단계에서도 대표 경쟁사는 빼고(-), 최근 기간으로 한정
+        q = base + " when:%dd" % DAYS + "".join(' -"%s"' % c for c in flt["competitors"][:4])
+        try:
+            root = fetch(q)
+            ok += 1
+        except Exception as e:
+            fail += 1
+            print("실패:", name, e)
+            continue
+        got = 0
+        for it in root.iter("item"):
+            title = (it.findtext("title") or "").strip()
+            link = (it.findtext("link") or "").strip()
+            src_el = it.find("source")
+            source = (src_el.text if src_el is not None else "") or ""
+            if source and title.endswith(" - " + source):
+                title = title[: -(len(source) + 3)].strip()
+            if not title or not link.startswith("http"):
+                continue
+            low = title.lower()
+            if name.lower() not in low:                 # 제목에 회사명이 없으면 관련성 낮음
+                continue
+            if any(c in low for c in comp):             # 경쟁사 언급 제외
+                continue
+            if any(d in low for d in deals):            # 거래·납품 실적성 제외
+                continue
+            try:
+                dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST)
+            except Exception:
+                continue
+            if dt < since:
+                continue
+            key = re.sub(r"\W+", "", title)[:40]
+            if key in seen:
+                continue
+            seen.add(key)
+            items.append({
+                "id": m["id"], "company": m["company"], "title": title,
+                "source": source, "date": dt.strftime("%Y-%m-%d"), "ts": int(dt.timestamp()), "link": link,
+            })
+            got += 1
+            if got >= PER_COMPANY:
+                break
+        time.sleep(1.0)
+
+    print("검색 성공 %d · 실패 %d · 수집 %d건" % (ok, fail, len(items)))
+    if ok == 0:  # 전부 실패하면 기존 파일을 지우지 않음
+        print("모든 검색이 실패해 기존 news.json 을 유지합니다.")
+        return 1
+    items.sort(key=lambda x: x["ts"], reverse=True)
+    for x in items:
+        x.pop("ts")
+    out = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "items": items[:TOTAL]}
+    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
