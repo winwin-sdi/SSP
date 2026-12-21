@@ -2,11 +2,24 @@ name: News Update
 
 on:
   schedule:
-    - cron: '0 22 * * *'   # 한국 시간 07:00
-    - cron: '0 8 * * *'    # 한국 시간 17:00
+    - cron: '0 22 * * *'   # 한국 시간 07:00 (뉴스 수집 + 뉴스 메일 발송)
+    - cron: '0 8 * * *'    # 한국 시간 17:00 (뉴스 수집만)
   workflow_dispatch:
+    inputs:
+      send_mail:
+        description: '수집 후 새 기사를 수신자에게 메일로 발송 (true/false)'
+        required: false
+        default: 'false'
+      test_email:
+        description: '테스트로 이 주소 한 곳에만 샘플 메일 발송 (비워두면 사용 안 함)'
+        required: false
+        default: ''
+      dry_run:
+        description: '실제 발송 없이 보낼 기사 목록만 확인 (true/false)'
+        required: false
+        default: 'false'
 
-# 수집한 뉴스(data/news.json)를 저장소에 자동으로 올리기 위해 쓰기 권한이 필요합니다.
+# 수집한 뉴스(data/news.json)와 발송 기록(data/news_sent.json)을 저장소에 자동으로 올리기 위해 쓰기 권한이 필요합니다.
 permissions:
   contents: write
 
@@ -20,11 +33,30 @@ jobs:
       - name: Fetch news (Google News)
         run: python3 scripts/fetch_news.py
 
+      # 매일 아침 7시 실행분 + 수동 실행(발송 선택·테스트·미리보기)일 때만 메일을 보냅니다.
+      # 수신자 주소는 저장소에 적지 않고 Secret(NEWS_MAIL_TO)에서만 읽습니다.
+      - name: Send news mail
+        if: >-
+          (github.event_name == 'schedule' && github.event.schedule == '0 22 * * *') ||
+          (github.event_name == 'workflow_dispatch' &&
+            (github.event.inputs.send_mail == 'true' || github.event.inputs.test_email != '' || github.event.inputs.dry_run == 'true'))
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          NEWS_MAIL_TO: ${{ secrets.NEWS_MAIL_TO }}
+          TEST_EMAIL: ${{ github.event.inputs.test_email }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
+          APP_URL: https://winwin-sdi.github.io/SSP/
+        run: python3 scripts/send_news_mail.py
+
+      # 메일 발송이 실패해도 수집한 뉴스는 반드시 저장합니다.
       - name: Commit news.json
+        if: always()
         run: |
           git config user.name "ssp-news-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/news.json
+          if [ -f data/news_sent.json ]; then git add data/news_sent.json; fi
           if git diff --cached --quiet; then
             echo "변경 없음"
           else
