@@ -835,3 +835,29 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   #page-home .hero .hs{justify-content:center}
   #page-home .hero .hst{grid-area:1/3/4/4}
 }
+/* 요약 카드(PC) 최종: 전부 가운데 정렬 · 제목 → 기간 → 전체 회원사 수 → 분과 막대/색인(가운데 폭 제한) */
+@media (min-width:1024px){
+  #page-home .hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"hk" "ht" "hs" "hst" "hdv" "bd";justify-items:center;align-items:center;padding:30px 36px 26px}
+  #page-home .hero .hk,#page-home .hero .ht,#page-home .hero .hs{grid-area:auto;justify-self:center;text-align:center}
+  #page-home .hero .hk{grid-area:hk;margin:0 0 8px}
+  #page-home .hero .ht{grid-area:ht;font-size:2.2rem;margin:0 0 6px}
+  #page-home .hero .hs{grid-area:hs;margin:0;justify-content:center}
+  #page-home .hero .hst{grid-area:hst;justify-self:center;align-self:center;text-align:center;margin:20px 0 0;padding:0}
+  #page-home .hero .hsc.big{text-align:center}
+  #page-home .hero .hsc.big .sl{margin-bottom:4px}
+  #page-home .hero .hsc.big .sv{font-size:2.8rem}
+  #page-home .hero #hero-div{grid-area:hdv;width:100%;max-width:640px;margin-top:16px}
+}
+/* 요약 카드(PC) 높이 줄이기: 전체 회원사는 한 줄, 분과 색인은 이름+숫자 한 줄 */
+@media (min-width:1024px){
+  #page-home .hero{padding:24px 36px 22px}
+  #page-home .hero .ht{font-size:2rem}
+  #page-home .hero .hst{margin-top:14px}
+  #page-home .hero .hsc.big{display:flex;align-items:baseline;justify-content:center;gap:12px}
+  #page-home .hero .hsc.big .sl{margin:0;font-size:var(--fs-md);font-weight:600;color:rgba(255,255,255,.78)}
+  #page-home .hero .hsc.big .sv{font-size:2.5rem}
+  #page-home .hero #hero-div{margin-top:12px}
+  #page-home .hero .hbar{margin-top:0}
+  #page-home .hero .hdi{display:flex;align-items:center;gap:8px;white-space:nowrap}
+  #page-home .hero .hdi b{margin-top:0;font-size:var(--fs-md)}
+}
