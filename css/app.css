@@ -693,3 +693,6 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   .news-list.all .news-row b{-webkit-line-clamp:2}
 }
 @media (min-width:1024px){ #page-home #home-news{padding:0 8px 0 0} }
+
+/* 지도 카드 위쪽 여백 축소 (PC) */
+@media (min-width:1024px){ #page-home .map-card{align-items:flex-start;padding-top:10px} #page-home .mp-svg{flex:0 0 58%;width:58%;max-width:300px} #page-home .mp-side,#page-home .mp-list{align-self:center} }
