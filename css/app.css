@@ -672,6 +672,6 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   .nb .nl{font-size:var(--fs-sm)}
   .nb::before{display:block;top:auto;bottom:0;border-radius:3px 3px 0 0}
   .nb[aria-current="page"]::before{width:40px}
-  .page{padding-bottom:calc(env(safe-area-inset-bottom) + 24px)}
+  .page{padding-bottom:calc(env(safe-area-inset-bottom) + 72px)}
   #toast{bottom:calc(24px + env(safe-area-inset-bottom))}
 }
