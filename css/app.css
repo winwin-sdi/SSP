@@ -720,3 +720,34 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 /* 모바일: 지도 지역명 가독성 (지도가 작아 글자도 작아지는 것을 보정) */
 @media (max-width:1023.98px){ .mp-b text.mp-rn{font-size:10.5px;stroke-width:3px} }
 @media (max-width:344px){ .mp-b text.mp-rn{font-size:9px} }
+
+/* ── 홈 상단 요약 카드: 전체 회원사 · 소재 지역 · 분과 구성 ── */
+.hero .hs{display:flex;align-items:center;gap:8px;margin-bottom:16px}
+.hero .hgen{font-size:var(--fs-xs);font-weight:700;letter-spacing:.3px;color:#F3DFA8;background:rgba(243,223,168,.14);border:1px solid rgba(243,223,168,.38);padding:2px 9px;border-radius:999px;line-height:1.5}
+.hero .hst{align-items:flex-end;justify-content:space-between;padding-top:14px}
+.hero .hsc{flex:0 0 auto;text-align:right;padding:0}
+.hero .hsc.big{text-align:left}
+.hero .hsc+.hsc{border-left:0}
+.hero .hsc .sl{margin:0 0 4px;font-size:var(--fs-xs);color:rgba(255,255,255,.66);letter-spacing:.2px}
+.hero .hsc .sv{font-size:var(--fs-2xl);line-height:1}
+.hero .hsc.big .sv{font-size:2.5rem;font-weight:800;letter-spacing:-1px}
+.hero .hsc.big .sv span{font-size:var(--fs-md);font-weight:600;margin-left:3px;letter-spacing:0}
+.hero .hbar{display:flex;gap:3px;height:6px;margin-top:16px;border-radius:999px;overflow:hidden}
+.hero .hbar i{display:block;min-width:4px;border-radius:999px;background:#8FA8F0}
+.hero .hbar i.div-g,.hero .hdi.div-g .hdd{background:#6FD1BC}
+.hero .hbar i.div-p,.hero .hdi.div-p .hdd{background:#B9A6EE}
+.hero .hdi.div-d .hdd{background:#8FA8F0}
+.hero .hdv{display:flex;margin-top:12px}
+.hero .hdi{flex:1;min-width:0;background:none;border:0;color:#fff;text-align:left;padding:4px 10px;cursor:pointer;font-family:inherit;border-radius:8px}
+.hero .hdi+.hdi{border-left:1px solid rgba(255,255,255,.16)}
+.hero .hdi:first-child{padding-left:0}
+.hero .hdi:hover{background:rgba(255,255,255,.08)}
+.hero .hdn{display:flex;align-items:center;gap:6px;font-size:var(--fs-xs);color:rgba(255,255,255,.72);white-space:nowrap}
+.hero .hdd{width:7px;height:7px;border-radius:50%;flex:0 0 auto}
+.hero .hdi b{display:block;margin-top:3px;font-size:var(--fs-lg);font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
+.hero .hdi b small{font-size:var(--fs-xs);font-weight:600;margin-left:1px;opacity:.7}
+/* 홈: 분과별 현황 · 회원사 뉴스 · 회장단 사이 구분선 (양 끝이 옅어지는 가는 선) */
+@media (min-width:1024px){
+#page-home #home-news::before,#page-home #home-lead-wrap::before{content:"";display:block;height:2px;margin:8px 0 2px;border-radius:2px;
+  background:linear-gradient(to right,transparent 0,color-mix(in srgb,var(--accent) 34%,var(--border)) 18%,color-mix(in srgb,var(--accent) 34%,var(--border)) 82%,transparent 100%)}
+}

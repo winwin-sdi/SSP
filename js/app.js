@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612220659',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612220704',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -471,6 +471,9 @@ function renderHome(){
       <span class="di">${icon(c.d.icon)}</span>
       <span class="dn"><b>${c.d.name} 분과</b><span>${esc(c.d.desc)}</span></span>
       <span class="dco">${c.n}<small>개사 ›</small></span></button>`).join('')}`;
+  const hd=$('#hero-div');
+  if(hd) hd.innerHTML=`<div class="hbar" aria-hidden="true">${counts.map(c=>`<i class="${c.d.cls}" style="flex:${c.n||0}"></i>`).join('')}</div>`
+    +`<div class="hdv">${counts.map(c=>`<button class="hdi ${c.d.cls}" data-act="goto-div" data-v="${c.d.name}" aria-label="${c.d.name} 분과 ${c.n}개사 보기"><span class="hdn"><span class="hdd"></span>${c.d.name}</span><b>${c.n}<small>개사</small></b></button>`).join('')}</div>`;
   $('#home-top').innerHTML=`<div id="home-install"></div><div id="home-notice"></div>`;
   $('#home-left').innerHTML=`
     <div id="home-up"></div>
@@ -595,8 +598,8 @@ function renderDirMap(){
 }function animateHome(){
   const segs=$$('#donut circle[data-len]');if(!segs.length) return;
   const total=S.members.length;
-  const gen=parseInt(String(S.meta.term).replace(/\D/g,''),10)||0;
-  const targets=[['cnt-company',total,'개사'],['cnt-div',DIVS.length,'개'],['cnt-gen',gen,'기']];
+  const regions=new Set(S.members.map(m=>m.region).filter(r=>r&&r!=='기타')).size;
+  const targets=[['cnt-company',total,'개사'],['cnt-region',regions,'곳']];
   const setCounts=p=>{
     targets.forEach(t=>{const el=document.getElementById(t[0]);if(el) el.innerHTML=Math.round(t[1]*p)+'<span>'+t[2]+'</span>';});
     const n=document.getElementById('donut-num');if(n) n.textContent=Math.round(total*p);
@@ -618,7 +621,7 @@ function renderHero(){
   const m=String(S.meta.period).match(/(\d{4})\D+(\d{1,2})\D+(\d{4})\D+(\d{1,2})/);
   if(m) $('#hero-period').textContent=m[1]+'년 '+(+m[2])+'월 — '+m[3]+'년 '+(+m[4])+'월';
   const b=$('.badge');
-  if(S.meta.term) b.textContent=S.meta.term;
+  if(S.meta.term){b.textContent=S.meta.term;}
 }
 
 /* ════ 회원사 목록 ════ */
