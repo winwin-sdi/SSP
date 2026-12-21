@@ -662,3 +662,16 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 .ins-t b{display:block;font-size:var(--fs-sm);font-weight:700}
 .ins-t small{font-size:var(--fs-xs);color:var(--dim)}
 @media (min-width:1024px){.ins-card{display:none}#dir-quick{padding:4px 8px 0}}
+/* ── 모바일: 메뉴를 상단(헤더 바로 아래)으로 ── */
+@media (max-width:1023.98px){
+  header{order:0}
+  nav{order:1;height:auto;min-height:0;padding:0;border-top:0;border-bottom:1px solid var(--border);box-shadow:none;background:var(--surface)}
+  #pages{order:2}
+  .nb{flex-direction:row;gap:6px;height:46px;padding:0 4px}
+  .nb .ico{width:18px;height:18px;padding:0;background:none!important;border-radius:0}
+  .nb .nl{font-size:var(--fs-sm)}
+  .nb::before{display:block;top:auto;bottom:0;border-radius:3px 3px 0 0}
+  .nb[aria-current="page"]::before{width:40px}
+  .page{padding-bottom:calc(env(safe-area-inset-bottom) + 24px)}
+  #toast{bottom:calc(24px + env(safe-area-inset-bottom))}
+}
