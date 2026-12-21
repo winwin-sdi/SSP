@@ -520,10 +520,11 @@ html[data-theme="dark"] .btn-dark{background:var(--blue-2)}
 #home-col-l,#home-col-r{display:contents}
 #page-home.active{display:flex;flex-direction:column}
 #page-home .hero{order:1;flex-shrink:0}
-#page-home #home-body{order:2}
-#page-home #home-left{order:3}
-#page-home #home-lead-wrap{order:4}
-#page-home #home-map{order:5}
+#page-home #home-top{order:2}
+#page-home #home-body{order:3}
+#page-home #home-left{order:4}
+#page-home #home-lead-wrap{order:5}
+#page-home #home-map{order:6}
 
 /* 회원사 위치 지도 */
 .map-card{display:flex;gap:16px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:16px;margin-bottom:8px}
@@ -628,3 +629,36 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   .nb[aria-current="page"]{background:var(--surface);box-shadow:0 1px 3px rgba(20,30,70,.16)}
   .nb:hover:not([aria-current="page"]){background:color-mix(in srgb,var(--surface) 60%,transparent)}
 }
+/* ── 신규 기능: 공지·일정 / 최근 본 / 키워드 / 길찾기 / 일괄 저장 / 설치 카드 ── */
+.av-xs{width:24px;height:24px;font-size:var(--fs-xs);border-radius:7px}
+.av-xs.has-logo{padding:2px}
+.btn-sm{min-height:36px;padding:0 12px;font-size:var(--fs-sm);border-radius:var(--r-sm)}
+.btn-sm .ico{width:16px;height:16px}
+.nt-row .nt-d{width:40px;height:40px;border-radius:10px;flex-shrink:0;display:grid;place-items:center;background:var(--tint);color:var(--accent);line-height:1.1;text-align:center}
+.nt-row .nt-d .ico{width:20px;height:20px}
+.nt-row .nt-d.ev{display:flex;flex-direction:column;justify-content:center;align-items:center}
+.nt-row .nt-d b{font-size:var(--fs-md);font-weight:700}
+.nt-row .nt-d small{font-size:var(--fs-xs);font-weight:600}
+.nt-row>.chev{color:var(--faint);flex-shrink:0}
+.nt-h{padding:12px 14px 4px;font-size:var(--fs-sm);font-weight:700;color:var(--accent);border-top:1px solid var(--border)}
+.nt-h:first-child{border-top:none}
+.nt .nt-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.nt.past{opacity:.6}
+.rc-row{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rc-row::-webkit-scrollbar{display:none}
+.rc-chip{display:inline-flex;align-items:center;gap:6px;flex-shrink:0;max-width:170px;min-height:36px;padding:0 12px 0 6px;border-radius:20px;background:var(--surface);border:1px solid var(--border);font-size:var(--fs-sm);font-weight:600;color:var(--text)}
+.rc-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rc-row .chip{flex-shrink:0;white-space:nowrap}
+.chip small{font-size:var(--fs-xs);font-weight:600;color:var(--faint)}
+.chip[aria-pressed="true"] small{color:var(--accent)}
+#dir-quick{padding:4px 16px 0}
+.qk-l{font-size:var(--fs-xs);font-weight:700;color:var(--faint);margin:6px 0 4px}
+.lnk-x{font-size:var(--fs-xs);font-weight:600;color:var(--faint);text-decoration:underline;text-underline-offset:2px;padding:2px 0}
+.bulk-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.nav-btns{display:grid;gap:8px}
+.ins-card{display:flex;align-items:center;gap:10px;background:var(--tint);border:1px solid var(--tint-b);border-radius:var(--r-sm);padding:10px 8px 10px 12px;margin-top:12px}
+.ins-card>.ico{width:24px;height:24px;color:var(--accent);flex-shrink:0}
+.ins-t{flex:1;min-width:0}
+.ins-t b{display:block;font-size:var(--fs-sm);font-weight:700}
+.ins-t small{font-size:var(--fs-xs);color:var(--dim)}
+@media (min-width:1024px){.ins-card{display:none}#dir-quick{padding:4px 8px 0}}

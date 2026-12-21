@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211516',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211525',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -49,6 +49,7 @@ const S={
   div:'전체',q:'',sort:'name',region:'전체',kind:'전체',onlyFav:false,
   favs:new Set(store.get('ssp_fav',[])),
   recent:store.get('ssp_recent_art',[]),
+  recentM:store.get('ssp_recent_m',[]),kwCnt:null,
   openCh:new Set(),
   celebs:[],stale:false,ready:false,splashDone:false
 };
@@ -264,13 +265,26 @@ function vcard(c){
 }
 const ceoCard=m=>({name:m.ceo,org:m.company,title:m.displayTitle,tel:m.tel,email:m.email,url:m.website,note:'SSP 제12기 · '+m.division+' 분과 · 대표'});
 const staffCard=(m,s)=>({name:s.name,org:m.company,title:s.position,tel:s.tel,email:s.email,url:m.website,note:'SSP '+s.kind+(s.dept?' · '+s.dept:'')});
-function downloadVcf(fileName,cards){
-  const blob=new Blob([cards.map(vcard).join('\r\n')+'\r\n'],{type:'text/vcard;charset=utf-8'});
+function downloadBlob(fileName,type,text,msg){
+  const blob=new Blob([text],{type});
   const url=URL.createObjectURL(blob);
-  const a=document.createElement('a');a.href=url;a.download=fileName+'.vcf';
+  const a=document.createElement('a');a.href=url;a.download=fileName;
   document.body.appendChild(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),4000);
-  vibrate([15]);toast('연락처 파일(.vcf)을 저장했습니다. 열어서 연락처에 추가하세요.',3200);
+  vibrate([15]);toast(msg,3200);
+}
+function downloadVcf(fileName,cards){
+  downloadBlob(fileName+'.vcf','text/vcard;charset=utf-8',cards.map(vcard).join('\r\n')+'\r\n','연락처 파일(.vcf)을 저장했습니다. 열어서 연락처에 추가하세요.');
+}
+/* 연락처 일괄 저장: 확인 창 → .vcf 한 파일로 */
+function bulkVcf(list,withStaff,label){
+  const cards=[];
+  list.forEach(m=>{cards.push(ceoCard(m));if(withStaff) m.staff.forEach(s=>cards.push(staffCard(m,s)));});
+  if(!cards.length){toast('저장할 회원사가 없습니다');return;}
+  openDlg({icon:'userplus',title:'연락처 '+cards.length+'건을 저장할까요?',value:list.length+'개사 · '+(withStaff?'대표 + 담당자':'대표만')+' · 받은 파일을 열면 한 번에 추가됩니다',buttons:[
+    {label:'취소'},
+    {label:'저장',cls:'btn-dark',fn:()=>downloadVcf('SSP수첩_'+label,cards)}
+  ]});
 }
 async function shareMember(m){
   const text=['['+m.company+']','대표: '+m.ceo+' '+m.displayTitle,'전화: '+m.tel,'이메일: '+m.email,'홈페이지: '+m.website,'주거래 품목: '+m.products].join('\n');
@@ -304,6 +318,123 @@ function fitNames(root){
 let fitT;
 function refit(){cancelAnimationFrame(fitT);fitT=requestAnimationFrame(()=>fitNames());}
 window.addEventListener('resize',()=>{clearTimeout(refit.t);refit.t=setTimeout(refit,120);});
+/* ════ 공지·일정 ════ */
+const WD=['일','월','화','수','목','금','토'];
+const pd=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s||''));return m?new Date(+m[1],+m[2]-1,+m[3]):null;};
+const todayD=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate());};
+const nType=n=>n.type||((n.time||n.place)?'일정':'공지');
+const nEnd=n=>pd(n.end)||pd(n.date);
+function nDateLabel(n){
+  const d=pd(n.date);if(!d) return n.date||'';
+  let s=(d.getMonth()+1)+'월 '+d.getDate()+'일('+WD[d.getDay()]+')';
+  const e=pd(n.end);if(e&&e>d) s+=' ~ '+(e.getMonth()+1)+'월 '+e.getDate()+'일('+WD[e.getDay()]+')';
+  if(n.time) s+=' '+n.time;
+  return s;
+}
+function noticeSets(){
+  const t=todayD();
+  const all=S.notices.map((n,i)=>Object.assign({},n,{i}));
+  const ev=all.filter(n=>nType(n)==='일정'&&pd(n.date));
+  return {
+    up:ev.filter(n=>nEnd(n)>=t).sort((a,b)=>pd(a.date)-pd(b.date)),
+    past:ev.filter(n=>nEnd(n)<t).sort((a,b)=>pd(b.date)-pd(a.date)).slice(0,5),
+    notes:all.filter(n=>nType(n)!=='일정').sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||String(b.date||'').localeCompare(String(a.date||'')))
+  };
+}
+function renderNoticeHome(){
+  const el=$('#home-notice');if(!el) return;
+  const {up,notes}=noticeSets(),t=todayD(),rows=[];
+  up.slice(0,2).forEach(n=>{
+    const d=pd(n.date),days=Math.round((d-t)/864e5);
+    rows.push(`<button class="up-row nt-row" data-act="goto-more">
+      <span class="nt-d ev"><b>${d.getDate()}</b><small>${d.getMonth()+1}월</small></span>
+      <span class="ub"><b class="fit1">${esc(n.title)}</b><span>${esc(nDateLabel(n))}${n.place?' · '+esc(n.place):''}</span></span>
+      ${days>=0?ddayPill(days):'<span class="pill pill-div">진행 중</span>'}</button>`);
+  });
+  const latest=notes.find(n=>{const d=pd(n.date);return n.pin||!d||(t-d)/864e5<=45;});
+  if(latest) rows.push(`<button class="up-row nt-row" data-act="goto-more"><span class="nt-d">${icon('bell')}</span><span class="ub"><b class="fit1">${esc(latest.title)}</b><span>공지${latest.date?' · '+esc(latest.date):''}</span></span>${icon('right','chev')}</button>`);
+  el.innerHTML=rows.length?`<div class="stitle">공지 · 일정<small>전체는 더보기 탭</small></div>`+rows.join(''):'';
+}
+function noticeMoreHtml(){
+  const {up,past,notes}=noticeSets();
+  if(!up.length&&!past.length&&!notes.length) return `<div class="nt"><p>등록된 공지·일정이 없습니다.</p></div>`;
+  const link=n=>/^https:\/\//.test(n.link||'')?`<a class="btn btn-sm" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer">자세히 보기</a>`:'';
+  const ev=(n,isPast)=>`<div class="nt${isPast?' past':''}"><div class="nd">${esc(nDateLabel(n))}${n.place?' · '+esc(n.place):''}</div><b>${esc(n.title)}</b>${n.body?`<p>${esc(n.body)}</p>`:''}<div class="nt-btns">${isPast?'':`<button class="btn btn-sm" data-act="ics" data-i="${n.i}">${icon('calendar')}캘린더에 추가</button>`}${link(n)}</div></div>`;
+  const nt=n=>`<div class="nt"><div class="nd">${n.pin?'📌 ':''}${esc(n.date||'')}</div><b>${esc(n.title)}</b>${n.body?`<p>${esc(n.body)}</p>`:''}${link(n)?`<div class="nt-btns">${link(n)}</div>`:''}</div>`;
+  return (up.length?`<div class="nt-h">다가오는 일정</div>`+up.map(n=>ev(n,false)).join(''):'')
+    +(notes.length?`<div class="nt-h">공지</div>`+notes.map(nt).join(''):'')
+    +(past.length?`<div class="nt-h">지난 일정</div>`+past.map(n=>ev(n,true)).join(''):'');
+}
+/* 일정 → 캘린더 파일(.ics): 시간이 있으면 시간 일정, 없으면 종일 일정 · 하루 전 알림 포함 */
+const pad2=n=>String(n).padStart(2,'0');
+const icsD=d=>d.getFullYear()+pad2(d.getMonth()+1)+pad2(d.getDate());
+const icsEsc=s=>String(s||'').replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
+function downloadIcs(n){
+  const d=pd(n.date);if(!d) return;
+  const e=pd(n.end)||d,TM=/^\d{1,2}:\d{2}$/;
+  let start,end;
+  if(TM.test(n.time||'')){
+    const [h,mi]=n.time.split(':').map(Number);
+    const s=new Date(d.getFullYear(),d.getMonth(),d.getDate(),h,mi);
+    const et=TM.test(n.endTime||'')?n.endTime.split(':').map(Number):null;
+    const en=et?new Date(e.getFullYear(),e.getMonth(),e.getDate(),et[0],et[1]):new Date(s.getTime()+2*3600e3);
+    const f=x=>icsD(x)+'T'+pad2(x.getHours())+pad2(x.getMinutes())+'00';
+    start='DTSTART:'+f(s);end='DTEND:'+f(en);
+  }else{
+    start='DTSTART;VALUE=DATE:'+icsD(d);
+    end='DTEND;VALUE=DATE:'+icsD(new Date(e.getFullYear(),e.getMonth(),e.getDate()+1));
+  }
+  const stamp=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
+  const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//SSP//Notebook//KO','CALSCALE:GREGORIAN','BEGIN:VEVENT',
+    'UID:ssp-'+n.date+'-'+n.i+'@ssp','DTSTAMP:'+stamp,start,end,'SUMMARY:'+icsEsc(n.title),
+    n.place?'LOCATION:'+icsEsc(n.place):'',n.body?'DESCRIPTION:'+icsEsc(n.body):'',
+    'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:'+icsEsc(n.title),'END:VALARM','END:VEVENT','END:VCALENDAR'].filter(Boolean);
+  downloadBlob('SSP_'+n.date+'.ics','text/calendar;charset=utf-8',lines.join('\r\n')+'\r\n','일정 파일(.ics)을 저장했습니다. 열면 캘린더에 추가됩니다.');
+}
+
+/* ════ 최근 본 회원사 · 품목 키워드 ════ */
+const shortName=s=>String(s).replace(/\((주|유)\)/g,'').trim();
+function pushRecentM(id){
+  S.recentM=[id].concat(S.recentM.filter(x=>x!==id)).slice(0,6);
+  store.set('ssp_recent_m',S.recentM);renderRecentM();
+}
+function recentChipsHtml(from){
+  const l=S.recentM.map(id=>S.byId[id]).filter(Boolean);
+  return l.length?`<div class="rc-row">${l.map(m=>`<button class="rc-chip ${m.dv.cls}" data-act="open" data-id="${m.id}" data-from="${from}">${avatar(m,'xs')}<span>${esc(shortName(m.company))}</span></button>`).join('')}</div>`:'';
+}
+function renderRecentM(){
+  const h=$('#home-recent');
+  if(h){const c=recentChipsHtml('home');h.innerHTML=c?`<div class="stitle">최근 본 회원사<small><button class="lnk-x" data-act="clear-recent">지우기</button></small></div>`+c:'';}
+  renderQuick();
+}
+const KW=['양극','음극','전해액','분리막','CAN','CAP','검사','설비','BMS','PCM','OLED'];
+function kwHtml(){
+  if(!S.kwCnt) S.kwCnt=KW.map(k=>({k,n:S.members.filter(m=>searchMatch(m,tokens(k)).ok).length})).filter(x=>x.n>0);
+  const cur=S.q.trim().toLowerCase();
+  return `<div class="qk-l">품목 키워드</div><div class="rc-row kw-row">${S.kwCnt.map(x=>`<button class="chip" data-act="kw" data-v="${esc(x.k)}" aria-pressed="${cur===x.k.toLowerCase()}">${esc(x.k)} <small>${x.n}</small></button>`).join('')}</div>`;
+}
+function renderQuick(){
+  const el=$('#dir-quick');if(!el||!S.ready) return;
+  const kr=el.querySelector('.kw-row'),sl=kr?kr.scrollLeft:0;
+  const rc=(!S.q&&!activeFilters().length&&S.div==='전체')?recentChipsHtml('dir'):'';
+  el.innerHTML=(rc?`<div class="qk-l">최근 본 회원사</div>`+rc:'')+kwHtml();
+  const k2=el.querySelector('.kw-row');if(k2) k2.scrollLeft=sl;
+}
+/* ════ 길찾기 · 홈 화면 추가 카드 ════ */
+function openNav(m){
+  const q=encodeURIComponent(m.address||shortName(m.company));
+  const a=(href,label,cls)=>`<a class="btn ${cls||''} btn-block" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  openSheet(`<div class="guide-head"><b>${esc(m.company)}</b><span>지도 · 길찾기</span></div>
+    <div class="sub">${m.address?esc(m.address):'회사명으로 지도 앱에서 검색합니다 (정확한 주소는 지도에서 확인하세요)'}</div>
+    <div class="nav-btns">${a('https://map.naver.com/p/search/'+q,'네이버지도 열기','btn-primary')}${a('https://map.kakao.com/link/search/'+q,'카카오맵 열기')}${a('https://www.google.com/maps/search/?api=1&query='+q,'구글지도 열기')}</div>
+    <button class="btn btn-block" data-act="close-sheet" style="margin-top:8px">닫기</button>`);
+}
+function renderInstallCard(){
+  const el=$('#home-install');if(!el) return;
+  if(isStandalone()||store.get('ssp_install_card_hide',0)){el.innerHTML='';return;}
+  el.innerHTML=`<div class="ins-card">${icon('phone-app')}<div class="ins-t"><b>홈 화면에 추가하세요</b><small>앱처럼 한 번에 열 수 있어요</small></div><button class="btn btn-primary btn-sm" data-act="install">추가 방법</button><button class="icon-btn" data-act="ins-x" aria-label="닫기">${icon('x')}</button></div>`;
+}
+
 /* ════ 홈 ════ */
 const CIRC=2*Math.PI*38;
 function renderHome(){
@@ -328,10 +459,12 @@ function renderHome(){
       <span class="di">${icon(c.d.icon)}</span>
       <span class="dn"><b>${c.d.name} 분과</b><span>${esc(c.d.desc)}</span></span>
       <span class="dco">${c.n}<small>개사 ›</small></span></button>`).join('')}`;
+  $('#home-top').innerHTML=`<div id="home-install"></div><div id="home-notice"></div>`;
   $('#home-left').innerHTML=`
     <div id="home-up"></div>
-    <div id="home-favs"></div>`;
-  renderUpcoming();renderFavs();renderLeaders();renderMap();refit();
+    <div id="home-favs"></div>
+    <div id="home-recent"></div>`;
+  renderInstallCard();renderNoticeHome();renderUpcoming();renderFavs();renderRecentM();renderLeaders();renderMap();refit();
   $('#home-note').textContent=(S.stale?'오프라인 · 마지막으로 저장된 데이터입니다. ':'')+(S.meta.updated?'데이터 기준일 '+S.meta.updated:'');
 }
 function renderUpcoming(){
@@ -531,7 +664,7 @@ function renderList(){
   const f=activeFilters();
   $('#rc').innerHTML=`<span>${list.length}개사 표시</span>`+f.map(x=>`<span class="chip-x">${esc(x)}</span>`).join('');
   $('#ml').innerHTML=list.length?list.map(x=>card(x.m,x.hint,toks)).join(''):empty('search','검색 결과가 없습니다');
-  updateFilterBadge();renderDirMap();refit();
+  updateFilterBadge();renderDirMap();renderQuick();refit();
   const ci=$('#si-clear');ci.hidden=!S.q;
 }
 function renderTabs(){
@@ -581,6 +714,8 @@ function fillFilter(){
     <div class="chips">${chip('f-kind','전체','전체',S.kind==='전체')}${kinds.map(k=>chip('f-kind',k,k,S.kind===k)).join('')}</div>
     <div class="grp">보기</div>
     <div class="tog"><span id="lbl-fav">즐겨찾기만 보기</span><button class="switch" role="switch" aria-labelledby="lbl-fav" aria-checked="${S.onlyFav}" data-act="f-fav"></button></div>
+    <div class="grp">연락처 일괄 저장 · 현재 목록 ${n}개사</div>
+    <div class="bulk-row"><button class="btn" data-act="bulk-ceo">${icon('userplus')}대표만</button><button class="btn" data-act="bulk-all">${icon('userplus')}담당자 포함</button></div>
     <div class="foot"><button class="btn" data-act="f-reset">초기화</button><button class="btn btn-primary" data-act="close-sheet">${n}개사 보기</button></div>`;
 }
 function filterChanged(){renderList();fillFilter();$('#page-dir').scrollTop=0;}
@@ -623,7 +758,7 @@ function renderDetail(m,keepScroll){
       <button class="act ${fav?'on':''}" data-act="fav" data-id="${m.id}" aria-pressed="${fav}">${icon('star')}<b>${fav?'즐겨찾기 해제':'즐겨찾기'}</b></button>
     </div>
     <button class="info" data-act="web" data-v="${esc(m.website)}">${icon('globe')}<span><small>웹사이트 (탭하여 열기)</small><b class="lnk">${esc(m.website)}</b></span></button>
-    <div class="info">${icon('pin')}<span><small>지역</small><b>${esc(m.region)}</b></span></div>
+    <button class="info" data-act="nav" data-id="${m.id}">${icon('pin')}<span><small>위치 (탭하여 지도·길찾기)</small><b class="lnk">${esc(m.region)}${m.address?' · '+esc(m.address):''}</b></span></button>
     <div class="info">${icon('calendar')}<span><small>설립년도</small><b>${m.founded_year}년 <span style="font-weight:500;color:var(--dim)">· 업력 ${yrs}년</span></b></span></div>
     <div class="info">${icon('gift')}<span><small>창립기념일</small><b>${esc(m.annLabel)} <span style="font-weight:500;color:var(--dim)">· ${an.days===0?'오늘 '+an.years+'주년':'다음 '+an.years+'주년 D-'+an.days}</span></b></span></div>
     ${staff}
@@ -636,6 +771,7 @@ function openDetail(id,from){
   S.from=from||'dir';S.curId=id;
   renderDetail(m);
   showPage('detail');
+  pushRecentM(id);
 }
 function goBack(){
   vibrate([10]);
@@ -702,8 +838,7 @@ function gotoArticle(no){
 function renderMore(){
   const theme=store.get('ssp_theme','auto'),size=store.get('ssp_size','md');
   const seg=(act,cur,opts)=>`<div class="seg" role="group">${opts.map(o=>`<button data-act="${act}" data-v="${o[0]}" aria-pressed="${cur===o[0]}">${o[1]}</button>`).join('')}</div>`;
-  const notices=S.notices.slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-  const nHtml=notices.length?notices.map(n=>`<div class="nt"><div class="nd">${esc(n.date||'')}</div><b>${esc(n.title)}</b>${n.body?`<p>${esc(n.body)}</p>`:''}${/^https:\/\//.test(n.link||'')?`<a class="tel-link" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer">자세히 보기</a>`:''}</div>`).join(''):`<div class="nt"><p>등록된 공지·일정이 없습니다.</p></div>`;
+  const nHtml=noticeMoreHtml();
   $('#more-body').innerHTML=`
     <div class="stitle" style="margin-top:4px"><span>${icon('bell')} 공지 · 일정</span></div>
     <div class="set-card">${nHtml}</div>
@@ -715,6 +850,7 @@ function renderMore(){
     <div class="stitle">도구</div>
     <div class="set-card">
       <button class="set-row" data-act="install">${icon('phone-app')}<span class="sl"><b>홈 화면에 앱 설치</b><small>바로가기 아이콘으로 빠르게 실행</small></span>${icon('right','chev')}</button>
+      <button class="set-row" data-act="bulk-every">${icon('userplus')}<span class="sl"><b>전체 연락처 저장</b><small>회원사 대표·담당자를 한 번에 저장합니다</small></span>${icon('right','chev')}</button>
       <button class="set-row" data-act="share-app">${icon('share')}<span class="sl"><b>이 앱 공유하기</b><small>수첩 주소를 전달합니다</small></span>${icon('right','chev')}</button>
       <button class="set-row" data-act="reload">${icon('refresh')}<span class="sl"><b>최신 데이터로 새로고침</b><small>캐시를 비우고 다시 불러옵니다</small></span>${icon('right','chev')}</button>
       ${CONFIG.PIN_HASH?`<button class="set-row" data-act="lock">${icon('lock')}<span class="sl"><b>이 기기 잠그기</b><small>다음 접속부터 PIN을 다시 입력합니다</small></span>${icon('right','chev')}</button>`:''}
@@ -954,6 +1090,15 @@ const ACT={
   'photo':t=>{$('#lightbox-img').src=t.dataset.v;openModal('lightbox');},
   'close-lightbox':()=>closeModal('lightbox'),
   'map-region':t=>{S.q='';$('#si').value='';S.region=t.dataset.v;setDivision('전체',false);renderList();showTab('dir');},
+  'goto-more':()=>showTab('more'),
+  'ics':t=>{const n=S.notices[+t.dataset.i];if(n) downloadIcs(Object.assign({},n,{i:+t.dataset.i}));},
+  'nav':t=>{const m=S.byId[t.dataset.id];if(m) openNav(m);},
+  'kw':t=>{const v=t.dataset.v;S.q=(S.q.trim().toLowerCase()===v.toLowerCase())?'':v;$('#si').value=S.q;renderList();$('#page-dir').scrollTop=0;},
+  'bulk-ceo':()=>{closeModal('sheet-wrap');bulkVcf(visible().list.map(x=>x.m),false,'현재목록_대표');},
+  'bulk-all':()=>{closeModal('sheet-wrap');bulkVcf(visible().list.map(x=>x.m),true,'현재목록_담당자포함');},
+  'bulk-every':()=>bulkVcf(S.members,true,'전체'),
+  'clear-recent':()=>{S.recentM=[];store.set('ssp_recent_m',[]);renderRecentM();},
+  'ins-x':()=>{store.set('ssp_install_card_hide',1);renderInstallCard();},
   'hsearch':()=>{showTab('dir');setTimeout(()=>{const i=$('#si');if(i)i.focus();},120);},
   'up-more':()=>{S.upAll=!S.upAll;renderUpcoming();refit();},
   'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
@@ -1101,6 +1246,6 @@ function init(){
     }).catch(()=>{});
   },30000);
 }
-window.SSP_DEBUG={S,sha256js,nextAnniv,vcard,ceoCard,staffCard,checkBirthday,maybeShowBdayModal,renderUpcoming};  // 점검용(화면 동작에는 영향 없음)
+window.SSP_DEBUG={S,sha256js,nextAnniv,vcard,ceoCard,staffCard,checkBirthday,maybeShowBdayModal,renderUpcoming,renderMore,renderNoticeHome,renderQuick};  // 점검용(화면 동작에는 영향 없음)
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);else init();
 })();
