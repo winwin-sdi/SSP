@@ -444,7 +444,7 @@ html[data-theme="dark"] .btn-dark{background:var(--blue-2)}
 .lr .lm{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin-top:2px}
 .lr .lm .ln{font-size:var(--fs-sm);color:var(--dim)}
 .lr .lm .tel-link{margin-left:auto}
-@media (max-width:420px){.mc>.ph-s{display:none}}
+@media (max-width:420px){.mc{gap:8px}.mc>.ph-s{width:36px;height:44px}}
 /* 목록 행 안의 글자 */
 .mc .nm,.lr .lb b,.up-row .ub b,.dc .dn b{font-size:var(--fs-md);font-weight:700;line-height:1.35}
 .mc .sub,.lr .lb span,.up-row .ub span{font-size:var(--fs-sm);color:var(--dim)}
