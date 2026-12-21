@@ -29,7 +29,7 @@ FILTER = ROOT / "data" / "news_filter.json"
 OUT = ROOT / "data" / "news.json"
 
 KST = timezone(timedelta(hours=9))
-DAYS = 45          # 최근 며칠 이내 기사만
+DAYS = 90          # 최근 며칠 이내 기사만
 PER_COMPANY = 3    # 회사당 최대 건수
 TOTAL = 150        # 전체 최대 건수
 
@@ -45,9 +45,10 @@ DEFAULT_FILTER = {
     # 주가 띄우기·종목 추천성 기사 (제목에 있으면 제외)
     "skip_words": [
         "특징주", "추천주", "목표가", "장중수급", "상한가", "순매수", "리포트 브리핑", "종목 포커스", "수혜주", "테마 상승",
+        "증시일정", "공매도", "투자분석", "급등", "급락", "클릭 e종목", "오후 이슈", "초전도체",
     ],
     # 신뢰도 낮은 출처 (출처 이름에 포함되면 제외)
-    "skip_sources": ["블로그차트", "프리미엄콘텐츠", "TradingView", "Traders Union", "moneystorm"],
+    "skip_sources": ["블로그차트", "프리미엄콘텐츠", "TradingView", "Traders Union", "moneystorm", "toss.im", "주달"],
 }
 
 
@@ -106,6 +107,9 @@ def main():
             source = (src_el.text if src_el is not None else "") or ""
             if source and title.endswith(" - " + source):
                 title = title[: -(len(source) + 3)].strip()
+            md = re.match(r"^\[(.*?)\]\(.*\)$", source)   # "[도메인](주소)" 형태면 앞의 글자만 사용
+            if md:
+                source = md.group(1)
             if not title or not link.startswith("http"):
                 continue
             low = title.lower()
