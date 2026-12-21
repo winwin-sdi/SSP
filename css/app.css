@@ -775,3 +775,40 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   #page-home .hero .hbar{margin-top:14px}
   #page-home .hero #bday-banner-slot{grid-column:1/-1}
 }
+/* ── 홈: 분과별 현황 삭제 · 요약 카드 재배치 · 뉴스를 지도 끝선에 맞춤 ── */
+#page-home #home-body:empty{display:none}
+@media (min-width:1024px){
+  /* 요약 카드: 왼쪽 = 영문 문구 + 전체 회원사 / 오른쪽(가운데 기준선부터) = 제목·기간·분과 막대 (시작선 일치) */
+  #page-home .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"hk ht" "hst hs" "hst hdv" "bd bd";align-items:center}
+  #page-home .hero .hero-left,#page-home .hero .hero-right{display:contents}
+  #page-home .hero .hk{grid-area:hk;align-self:end;padding-right:36px;margin-bottom:6px}
+  #page-home .hero .hst{grid-area:hst;align-self:start;padding-right:36px}
+  #page-home .hero .ht,#page-home .hero .hs,#page-home .hero #hero-div{padding-left:40px;border-left:1px solid rgba(255,255,255,.18)}
+  #page-home .hero .ht{grid-area:ht;margin:0;padding-bottom:6px}
+  #page-home .hero .hs{grid-area:hs;margin:0}
+  #page-home .hero #hero-div{grid-area:hdv}
+  #page-home .hero #bday-banner-slot{grid-area:bd}
+  /* 오른쪽 열: 회장단을 위로, 회원사 뉴스는 아래로 늘려 지도 카드와 아래 끝선 맞춤 */
+  #page-home #home-lead-wrap{order:1;flex:0 0 auto}
+  #page-home #home-leaders{flex:0 0 auto;grid-auto-rows:auto}
+  #page-home #home-news{order:2;flex:1;display:flex;flex-direction:column;padding-bottom:0}
+  #page-home #home-news .news-list{flex:1;display:flex;flex-direction:column}
+  #page-home #home-news .news-row{flex:1;display:flex;flex-direction:column;justify-content:center}
+  .news-list:not(.all) .news-row:nth-child(n+4){display:flex}
+  .news-row b{-webkit-line-clamp:2}
+  .news-list.all{max-height:none;overflow:visible}
+  #page-home #home-news .up-more{margin-bottom:0}
+  #page-home #home-lead-wrap::before{display:none}
+}
+/* 요약 카드(PC) 재배치: 영문 문구·제목·기간을 한 덩어리로 가운데 기준선 오른쪽으로 이동, 막대·분과 숫자와 시작선 일치. 왼쪽은 전체 회원사 수 */
+@media (min-width:1024px){
+  #page-home .hero{grid-template-areas:"hst hk" "hst ht" "hst hs" "hst hdv" "bd bd";align-items:center}
+  #page-home .hero .hk{grid-area:hk;align-self:end;padding:0 0 8px 40px;margin:0;border-left:1px solid rgba(255,255,255,.18)}
+  #page-home .hero .ht{padding-bottom:6px}
+  #page-home .hero .hs{padding-bottom:18px}
+  #page-home .hero .hst{grid-area:hst;align-self:center;justify-self:center;text-align:center;padding:0 36px 0 0}
+  #page-home .hero .hsc.big{text-align:center}
+  #page-home .hero .hsc.big .sl{font-size:var(--fs-sm);margin-bottom:8px}
+  #page-home .hero .hsc.big .sv{font-size:3.6rem}
+  #page-home .hero .hsc.big .sv span{font-size:var(--fs-lg)}
+}

@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612220734',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612220745',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -448,22 +448,10 @@ function renderNewsHome(){
     +`<div class="news-list${S.newsAll?' all':''}">`+list.map(n=>`<a class="news-row" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(n.title)}</b><span>${esc(shortName(n.company))}${n.source?' · '+esc(n.source):''} · ${md(n.date)}</span></a>`).join('')+`</div>`+more;
 }
 /* ════ 홈 ════ */
-const CIRC=2*Math.PI*38;
 function renderHome(){
   const total=S.members.length;
   const counts=DIVS.map(d=>({d,n:S.members.filter(m=>m.division===d.name).length}));
-  let off=0;
-  const circles=counts.map(c=>{
-    const len=total?c.n/total*CIRC:0;
-    const el=`<circle class="${c.d.cls}" cx="50" cy="50" r="38" fill="none" stroke-width="16" data-len="${len.toFixed(2)}" stroke-dasharray="0 ${CIRC.toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" style="stroke:var(--solid)"/>`;
-    off+=len;return el;
-  }).join('');
-  $('#home-body').innerHTML=`
-    <div class="stitle">분과별 현황</div>
-    ${counts.map(c=>`<button class="dc ${c.d.cls}" data-act="goto-div" data-v="${c.d.name}" aria-label="${c.d.name} 분과 ${c.n}개사 보기">
-      <span class="di">${icon(c.d.icon)}</span>
-      <span class="dn"><b>${c.d.name} 분과</b><span>${esc(c.d.desc)}</span></span>
-      <span class="dco">${c.n}<small>개사 ›</small></span></button>`).join('')}`;
+  $('#home-body').innerHTML='';
   const hd=$('#hero-div');
   if(hd) hd.innerHTML=`<div class="hbar" aria-hidden="true">${counts.map(c=>`<i class="${c.d.cls}" style="flex:${c.n||0}"></i>`).join('')}</div>`
     +`<div class="hdv">${counts.map(c=>`<button class="hdi ${c.d.cls}" data-act="goto-div" data-v="${c.d.name}" aria-label="${c.d.name} 분과 ${c.n}개사 보기"><span class="hdn"><span class="hdd"></span>${c.d.name}</span><b>${c.n}<small>개사</small></b></button>`).join('')}</div>`;
