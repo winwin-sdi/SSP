@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211427',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211511',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -468,7 +468,7 @@ function renderHero(){
   const m=String(S.meta.period).match(/(\d{4})\D+(\d{1,2})\D+(\d{4})\D+(\d{1,2})/);
   if(m) $('#hero-period').textContent=m[1]+'년 '+(+m[2])+'월 — '+m[3]+'년 '+(+m[4])+'월';
   const b=$('.badge');
-  if(m&&S.meta.term) b.textContent=S.meta.term+" · '"+m[1].slice(2)+"~'"+m[3].slice(2);
+  if(S.meta.term) b.textContent=S.meta.term;
 }
 
 /* ════ 회원사 목록 ════ */
@@ -954,6 +954,7 @@ const ACT={
   'photo':t=>{$('#lightbox-img').src=t.dataset.v;openModal('lightbox');},
   'close-lightbox':()=>closeModal('lightbox'),
   'map-region':t=>{S.q='';$('#si').value='';S.region=t.dataset.v;setDivision('전체',false);renderList();showTab('dir');},
+  'hsearch':()=>{showTab('dir');setTimeout(()=>{const i=$('#si');if(i)i.focus();},120);},
   'up-more':()=>{S.upAll=!S.upAll;renderUpcoming();refit();},
   'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
