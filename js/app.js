@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211159',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211204',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -647,7 +647,7 @@ function applyTheme(mode){
   store.set('ssp_theme',mode);
   const dark=mode==='dark'||(mode==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.setAttribute('data-theme',dark?'dark':'light');
-  const meta=$('meta[name="theme-color"]');if(meta) meta.content=dark?'#0a1020':'#1428A0';
+  const meta=$('meta[name="theme-color"]');if(meta) meta.content=dark?'#0E121B':'#1B2A63';
 }
 function applySize(s){
   store.set('ssp_size',s);
