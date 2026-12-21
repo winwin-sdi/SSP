@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211410',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211420',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -288,10 +288,22 @@ function toggleFav(id){
   store.set('ssp_fav',Array.from(S.favs));vibrate([10]);
   if(S.page==='detail'&&S.curId===id) renderDetail(m,true);
   if(S.page==='dir') renderList();
-  renderFavs();
+  renderFavs();refit();
   if(S.onlyFav&&S.page==='dir') updateFilterBadge();
 }
 
+/* ── 회사명 한 줄 맞춤: 칸에 안 들어가면 글자를 12px까지 줄이고, 그래도 넘치면 … 처리 ── */
+function fitNames(root){
+  (root||document).querySelectorAll('.fit1').forEach(el=>{
+    if(!el.clientWidth) return;
+    el.style.fontSize='';
+    let s=parseFloat(getComputedStyle(el).fontSize);
+    while(el.scrollWidth>el.clientWidth+0.5&&s>12){s-=0.5;el.style.fontSize=s+'px';}
+  });
+}
+let fitT;
+function refit(){cancelAnimationFrame(fitT);fitT=requestAnimationFrame(()=>fitNames());}
+window.addEventListener('resize',()=>{clearTimeout(refit.t);refit.t=setTimeout(refit,120);});
 /* ════ 홈 ════ */
 const CIRC=2*Math.PI*38;
 function renderHome(){
@@ -319,7 +331,7 @@ function renderHome(){
   $('#home-left').innerHTML=`
     <div id="home-up"></div>
     <div id="home-favs"></div>`;
-  renderUpcoming();renderFavs();renderLeaders();renderMap();
+  renderUpcoming();renderFavs();renderLeaders();renderMap();refit();
   $('#home-note').textContent=(S.stale?'오프라인 · 마지막으로 저장된 데이터입니다. ':'')+(S.meta.updated?'데이터 기준일 '+S.meta.updated:'');
 }
 function renderUpcoming(){
@@ -334,7 +346,7 @@ function renderUpcoming(){
   $('#home-up').innerHTML=`<div class="stitle">다가오는 창립기념일<small>${small}</small></div>`+list.map(x=>`
     <button class="up-row ${x.m.dv.cls}" data-act="open" data-id="${x.m.id}" data-from="home">
       ${avatar(x.m,'s')}
-      <span class="ub"><b>${esc(x.m.company)}</b><span>${x.m.annLabel} · 창립 ${x.years}주년</span></span>
+      <span class="ub"><b class="fit1">${esc(x.m.company)}</b><span>${x.m.annLabel} · 창립 ${x.years}주년</span></span>
       ${ddayPill(x.days)}
     </button>`).join('')+moreBtn;
 }
@@ -345,7 +357,7 @@ function renderFavs(){
   el.innerHTML=`<div class="stitle">즐겨찾기<small>${list.length}개사</small></div>`+list.map(m=>`
     <button class="up-row ${m.dv.cls}" data-act="open" data-id="${m.id}" data-from="home">
       ${avatar(m,'s')}
-      <span class="ub"><b>${esc(m.company)}</b><span>${esc(m.ceo)} ${esc(m.displayTitle)}</span></span>
+      <span class="ub"><b class="fit1">${esc(m.company)}</b><span>${esc(m.ceo)} ${esc(m.displayTitle)}</span></span>
       <span class="pill pill-div">${esc(m.division)}</span>
     </button>`).join('');
 }
@@ -355,8 +367,7 @@ function renderLeaders(){
     const act=m?` role="button" tabindex="0" data-act="open" data-id="${m.id}" data-from="home" aria-label="${esc(l.company)} 상세 보기"`:'';
     return `<div class="lr ${l.chair?'chair':''} ${m?m.dv.cls:''}"${act}>
       ${m?avatar(m,'s'):`<div class="av av-s">${esc(initials(l.company))}</div>`}
-      <div class="lb"><b>${esc(l.company)}</b><span>${esc(l.name)}</span></div>
-      <div class="rt">${leaderPill(l)}<span class="tel-link" role="link" tabindex="0" data-act="call" data-v="${esc(l.tel)}">${esc(l.tel)}</span></div>
+      <div class="lc"><b class="fit1">${esc(l.company)}</b><div class="lm"><span class="ln">${esc(l.name)}</span>${leaderPill(l)}<span class="tel-link" role="link" tabindex="0" data-act="call" data-v="${esc(l.tel)}">${esc(l.tel)}</span></div></div>
       ${m?photoThumb(m):''}
     </div>`;
   }).join('');
@@ -502,7 +513,7 @@ function card(m,hint,toks){
   return `<article class="card mc ${m.dv.cls}" role="button" tabindex="0" data-act="open" data-id="${m.id}" data-from="dir" aria-label="${esc(m.company)} 상세 보기">
     ${avatar(m,'m')}
     <div class="mb">
-      <div class="nm">${hl(m.company,toks)}</div>
+      <div class="nm fit1">${hl(m.company,toks)}</div>
       <div class="sub"><span>${hl(m.ceo,toks)} ${esc(m.displayTitle)}</span>${rolePill(m)}</div>
       <div class="prod">${hl(m.products,toks)}</div>
       ${hint?`<div class="hint">${hl(hint,toks)}</div>`:''}
@@ -520,7 +531,7 @@ function renderList(){
   const f=activeFilters();
   $('#rc').innerHTML=`<span>${list.length}개사 표시</span>`+f.map(x=>`<span class="chip-x">${esc(x)}</span>`).join('');
   $('#ml').innerHTML=list.length?list.map(x=>card(x.m,x.hint,toks)).join(''):empty('search','검색 결과가 없습니다');
-  updateFilterBadge();renderDirMap();
+  updateFilterBadge();renderDirMap();refit();
   const ci=$('#si-clear');ci.hidden=!S.q;
 }
 function renderTabs(){
@@ -727,7 +738,7 @@ function applySize(s){
   store.set('ssp_size',s);
   if(s==='lg'||s==='xl') document.documentElement.setAttribute('data-size',s);
   else document.documentElement.removeAttribute('data-size');
-  requestAnimationFrame(moveUnderline);
+  requestAnimationFrame(moveUnderline);refit();
 }
 
 /* ════ 창립기념일 ════ */
@@ -761,6 +772,7 @@ function showPage(p){
   $$('.nb').forEach(b=>{if(b.dataset.v===key) b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(p==='dir') requestAnimationFrame(moveUnderline);
   if(p==='home') animateHome();
+  refit();
 }
 function showTab(p){vibrate([10]);showPage(p);}
 function setupHistory(){
@@ -942,7 +954,7 @@ const ACT={
   'photo':t=>{$('#lightbox-img').src=t.dataset.v;openModal('lightbox');},
   'close-lightbox':()=>closeModal('lightbox'),
   'map-region':t=>{S.q='';$('#si').value='';S.region=t.dataset.v;setDivision('전체',false);renderList();showTab('dir');},
-  'up-more':()=>{S.upAll=!S.upAll;renderUpcoming();},
+  'up-more':()=>{S.upAll=!S.upAll;renderUpcoming();refit();},
   'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,

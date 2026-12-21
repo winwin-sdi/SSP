@@ -436,6 +436,15 @@ html[data-theme="dark"] .btn-dark{background:var(--blue-2)}
 .adb{border-radius:var(--r-md);padding:14px 16px}
 .hero,.dh{border-radius:var(--r-lg)}
 
+/* 회사명 한 줄 표시 (글자 크기는 JS가 칸에 맞게 줄임 · 최소 12px) */
+.fit1{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;word-break:keep-all}
+.mc .nm{display:block;-webkit-line-clamp:none}
+.lr .lc{flex:1;min-width:0}
+.lr .lc b{display:block;font-size:var(--fs-md);font-weight:700;line-height:1.35}
+.lr .lm{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;margin-top:2px}
+.lr .lm .ln{font-size:var(--fs-sm);color:var(--dim)}
+.lr .lm .tel-link{margin-left:auto}
+@media (max-width:420px){.mc>.ph-s{display:none}}
 /* 목록 행 안의 글자 */
 .mc .nm,.lr .lb b,.up-row .ub b,.dc .dn b{font-size:var(--fs-md);font-weight:700;line-height:1.35}
 .mc .sub,.lr .lb span,.up-row .ub span{font-size:var(--fs-sm);color:var(--dim)}
@@ -591,9 +600,6 @@ html[data-theme="dark"] .btn-dark{background:var(--blue-2)}
   #home-leaders{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
   #home-leaders .lr{padding:8px 10px;gap:10px;margin-bottom:8px;min-height:56px}
   #home-leaders .lr .av-s{width:32px;height:32px}
-  #home-leaders .lr .lb b{font-size:var(--fs-sm);line-height:1.25;overflow-wrap:anywhere}
-  #home-leaders .lr .lb span{font-size:var(--fs-xs)}
-  #home-leaders .lr .rt{gap:2px}
   #home-leaders .lr .tel-link{font-size:var(--fs-xs)}
   #home-leaders .lr .ph-s{width:34px;height:40px;border-radius:8px}
   /* 목록 · 회칙 · 상세 · 더보기는 읽기 좋은 폭으로 */
