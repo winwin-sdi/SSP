@@ -614,14 +614,14 @@ header{background:color-mix(in srgb,var(--surface) 82%,transparent);-webkit-back
 .hbtn:active{transform:scale(.92)}
 .hbtn .ico{width:20px;height:20px}
 .badge{background:transparent;border:1px solid var(--border);color:var(--dim);font-weight:600}
-nav{box-shadow:none;background:color-mix(in srgb,var(--surface) 88%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}
+nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:var(--surface)}
 .nb{gap:2px}
 .nb::before{display:none}
 .nb .ico{width:24px;height:24px;box-sizing:content-box;padding:4px 20px;border-radius:999px;transition:background .2s,color .2s}
 .nb[aria-current="page"] .ico{background:var(--tint)}
 .nb .nl{font-size:var(--fs-xs)}
 @media (min-width:1024px){
-  nav{top:10px;height:40px;padding:4px;gap:2px;background:var(--surface2);border:1px solid var(--border);border-radius:999px;box-sizing:content-box}
+  nav{top:5px;height:36px;min-height:0;padding:4px;gap:2px;background:var(--surface2);border:1px solid var(--border);border-radius:999px;box-sizing:content-box}
   .nb{height:100%;padding:0 20px;border-radius:999px;transition:background .2s,color .2s,box-shadow .2s}
   .nb .ico{width:18px;height:18px;padding:0;background:none!important;border-radius:0}
   .nb .nl{font-size:var(--fs-sm)}
