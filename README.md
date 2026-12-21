@@ -100,10 +100,25 @@ GitHub → Actions → **Birthday Alert** → *Run workflow*
 
 ## 회원사 뉴스 (자동 수집)
 
-- `.github/workflows/news-update.yml` 이 매일 07:00·17:00(한국 시간)에 `scripts/fetch_news.py` 를 실행해 구글 뉴스에서 회원사 기사를 찾고, 결과를 `data/news.json` 에 저장합니다. 홈 화면 "회원사 뉴스"에 최신 5건(더 보기 시 20건)이 표시됩니다. 제목·언론사·날짜·링크만 저장합니다.
+- `.github/workflows/news-update.yml` 이 매일 17:00, 평일 08:00(한국 시간)에 `scripts/fetch_news.py` 를 실행해 구글 뉴스에서 회원사 기사를 찾고, 결과를 `data/news.json` 에 저장합니다. 홈 화면 "회원사 뉴스"에 최신 5건(더 보기 시 20건)이 표시됩니다. 제목·언론사·날짜·링크만 저장합니다.
 - **제외 규칙**은 `data/news_filter.json` 에서 고칩니다.
   - `competitors`: 이 단어(LG에너지솔루션, SK온 등)가 제목에 있으면 제외
   - `deal_words`: 납품·수주·공급계약·거래 등이 제목에 있으면 제외
 - 회사별 검색어를 바꾸려면 `members.json` 의 해당 회원사에 `"news_query": "\"회사명\" 배터리"` 를 추가하고, 뉴스가 필요 없으면 `"news": false` 를 추가합니다.
 - 처음 한 번은 GitHub → Actions → **News Update** → Run workflow 로 직접 실행해 보세요. 저장소 Settings → Actions → General → Workflow permissions 가 **Read and write** 여야 결과가 자동 저장됩니다.
 - 가입이나 키 발급은 필요 없습니다(구글 뉴스 RSS 사용). 수집은 GitHub 서버에서 실행되므로 사내망 접속과 무관합니다.
+
+## 회원사 뉴스 메일링 (선택)
+수집한 새 기사를 **지정한 사람에게만** 메일로 보냅니다. 평일(월~금) 아침 8시(한국 시간) 수집 직후 한 통의 요약 메일로 발송하며, 새 기사가 없으면 보내지 않습니다.
+
+1. GitHub 저장소 → Settings → Secrets and variables → Actions → **New repository secret**
+   - Name: NEWS_MAIL_TO
+   - Secret: 받을 사람 메일 주소를 쉼표로 구분해 입력 (예: @samsung.com,b@samsung.com)
+   - 생일 메일에서 쓰는 GMAIL_USER, GMAIL_APP_PASSWORD 는 그대로 사용합니다.
+2. 수신자는 숨은참조로 발송되어 서로의 주소가 보이지 않습니다. 주소는 저장소 파일에 적지 않습니다.
+3. 받는 사람을 바꾸려면 NEWS_MAIL_TO 값만 수정하면 됩니다. 비우면 발송이 중지됩니다.
+4. 테스트: Actions → News Update → **Run workflow**
+   - 	est_email 에 주소를 넣으면 그 한 곳으로만 샘플 메일이 갑니다. (실제 수신자에게는 가지 않고 발송 기록도 남기지 않음)
+   - dry_run 을 true 로 하면 발송 없이 보낼 기사 목록만 로그에 나옵니다.
+   - send_mail 을 true 로 하면 지금 바로 새 기사를 수신자에게 보냅니다.
+5. 이미 보낸 기사는 data/news_sent.json 에 기록되어 다시 보내지 않습니다. (자동 생성 파일이므로 업로드하지 마세요)
