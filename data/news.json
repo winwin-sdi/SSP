@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-21 18:10",
+ "updated": "2026-12-21 18:16",
  "items": [
-  {
-   "id": "m42",
-   "company": "(주)삼진엘앤디",
-   "title": "삼진엘앤디, 주식병합 일정 정정…신주 효력발생일 2027년 1월 23일",
-   "source": "파이낸스투데이",
-   "date": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNWlSRmV0WldRV1VhbGJvR3RGU3FUc1U2UnN5ZzVYenRsVk5PX3FDRmNXUHNSYXA4VG0ySW9hR2tPRnQ5S21ua1ZzckZIQjhzdmo3MmF3R3ctVkFGem1DVHg3UUZrd0EtcU1JSg?oc=5"
-  },
   {
    "id": "m10",
    "company": "성일하이텍(주)",
@@ -24,14 +16,6 @@
    "source": "한국신용신문",
    "date": "2026-12-21",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iN0VTTDdfbHZaZnRSVHRJeU5EU2YzbWtmRHhJZ21RZkJiYzMxX2JyRWtHUTZ6YmtTUi1ZTlFqZTZJTV9UVHZhdnFtU0NsMmg2Z3Z5T1ZuLUdlQnVnS0VMdVNmbTlIbDVCZ2Nn?oc=5"
-  },
-  {
-   "id": "m11",
-   "company": "솔브레인(주)",
-   "title": "솔브레인 주가 상승 중",
-   "source": "아시아뉴스통신",
-   "date": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBINTFEN3l1SWlWQ1VFUzJKOWpaRm5wUWZOZENDTXpybmJZb0x2OWo1bURza3RsUkNJTlZFcDNmdktDRmZoMmxhdG9iSWw2SzY5VFYtbmNwSVQ5TjZoclBLSDVFbC15VWpNYmdWR0x0ZU5TT2R2?oc=5"
   },
   {
    "id": "m11",
@@ -74,28 +58,12 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZUFTdEg5Vy1EcUd0Z240NHk4ZW1SU0VxZDZjSEl0VGRQYWVWR2tRUGVLYmZ0V2IycXl2ZlpXbXcwOXc0cTZnandtQlQ0cjRHbWpxQ3pSeDg2RzRxRkRlQg?oc=5"
   },
   {
-   "id": "m38",
-   "company": "(주)디케이티",
-   "title": "[Who Is ?] 이지열 디케이티 대표이사",
-   "source": "비즈니스포스트",
-   "date": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xN0NZVmlXYlR0cnphX1NPWlJjR0lJVHBTZHNneUJsVzRrU1FVa3kzVXRkU2ZIZXhGNXRXSkVJZXFoV2FzcGJxMmNvcFVEcFZTTlNHbDk5TnhfbDVRZ21QNmZpTW5uTHJlbWllcjRwR25xSVE?oc=5"
-  },
-  {
    "id": "m12",
    "company": "(주)SFA넥셀",
    "title": "SFA넥셀 새 수장에 김성현 전 LG화학 전무…\"신사업 속도\"",
    "source": "한국경제",
    "date": "2026-12-16",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY19odmhlelRZZnc1UWpfU0MxYmlhbnlCNFpGVVpiN2o4STRBZkYzRVZzS1JKTmlhMDBfM1VCMUhIb3BDZDk2MWJzZ085bWpEWTRFRVF6S0JjQQ?oc=5"
-  },
-  {
-   "id": "m38",
-   "company": "(주)디케이티",
-   "title": "[빅데이터로본다] 핸드셋 상장기업 2026년 12월 브랜드평판... 1위 PS일렉트로닉스, 2위 디케이티, 3위 영풍",
-   "source": "일간투데이",
-   "date": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MWWRTcDNaRFJhVmdzZ1RzSkhkZG0zdktmQnlYRFN6eXlQWmlxeUI3QmJvQjM5U0VfTEQ2SHh0Z2Q5TXRsQzY2VzZlWDNTdm5penJOQ1diQjdLS2tkWVJvTll1ay1VNl8xMnAw?oc=5"
   },
   {
    "id": "m12",
@@ -146,14 +114,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybWM5V0NTaDhnLVl6MWd6Uk1kNDFFa2dkVHA1VDVuUVJOTTA1X3VBUlFmVzlOeVNKQkxVallnWlFxSnFWNWJXOEt1bDV1dzVOT1dxTENxUkVNN0HSAWBBVV95cUxQMGZRQ2RXdGlTVDB6eTNPU3R6Q1VLdmNmX294a05yTDE0M29saE9NaWRldzluTWVhLThZcTB0LU9rdTlrQUdoN2RrVjI3emY0RnJ5QW5sdkQzMkg2eUJwQVo?oc=5"
   },
   {
-   "id": "m32",
-   "company": "(주)엠오티",
-   "title": "이차전지 조립 전문 엠오티 ‘천만불 수출의 탑’",
-   "source": "국제신문",
-   "date": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODBJWU5kdlpIQkprZzNJZndYQ25TN0NnZVF5TmxUSWZGM1psc183V1I1Y1VjUzRoVFRWT1BabEM2WXRGRzMxLTY4cy1lSW1wd1NtMlZjMWMyRVE4QjFpU3M4eHhIMTY1Q05nYmtITkhieFFPWWVmWThiNE9tTUVUUW9EOEcxOVA2YWVybXpR?oc=5"
-  },
-  {
    "id": "m19",
    "company": "(주)포스코퓨처엠",
    "title": "포스코퓨처엠 올해 임금교섭 잠정합의안 가결…포항 사업 경쟁력 강화 가속화 기대",
@@ -178,36 +138,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMnhiemFBcGZlUDJGUzlyU0UwbElvN1d3NVVfdlNyY3hYRV94SzFpVldxSGZIU195Ry12UmctZWtpS0xQNk5CX2g0TkxRZHRycnhNbHgzdVltQWNrakoyOEdEdmtZdw?oc=5"
   },
   {
-   "id": "m32",
-   "company": "(주)엠오티",
-   "title": "엠오티, 무역의 날 '1000만불 수출탑' 수상",
-   "source": "디일렉",
-   "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fQXpXdXA5emx2S18wemNzM1dEbXlBMExjM1BWVVdua0lxWHNETHJHX2xSaDN2ajdybDA4NkhjMk1aNTdSZTJlYzdFdE5MLThrVE1jTGFMOEFJLWNtR3VISWxsSW5Fdw?oc=5"
-  },
-  {
-   "id": "m32",
-   "company": "(주)엠오티",
-   "title": "엠오티, 무역의 날 '천만불 수출의 탑' 수상",
-   "source": "뉴시스",
-   "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HcHhhQkFKclVSWE13VzRtZzBjN3BxMTB1ZXlIamFxNHhVTERzZno2UkJLRGxiQW43a1VpY1ZsTUhUb20yYkUyb3IxUTRnblpjR09MR2x3V3dpNkluaEY1etIBeEFVX3lxTE8xQmpSalRtUWxIS0cxR3hCNWRGa2ZLYmxsUXpYZDhmT1hzcjVrYW1GY1lqRTZxLWtFdWtxd2NWeExpZlJEOHFkWjBPNEdVb1J4c2ZuRHZjNldZM29ZTGQza05VNXgxZ3I0T1hoNUZ0aVpCNzc0M2E3Tw?oc=5"
-  },
-  {
    "id": "m40",
    "company": "(주)보백씨엔에스",
    "title": "보백씨엔에스, 창사 14년 만에 매출 1000억원 돌파…글로벌 도약 시동",
    "source": "www.hidomin.com",
    "date": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6cUVCREE4R1RhOV9FVmNfRmJESGJCazdIQ3FGYlluMUZVRGE3cHAwMDNkS1BkRDFRNUlmQWlFQmR0X2JmZko5RWI5MEdpQ2ZaOXhtWWdUZDl6ZnNEVV9qZXZ2STRmMWxWX3c?oc=5"
-  },
-  {
-   "id": "m02",
-   "company": "더블유씨피(주)",
-   "title": "더블유씨피 6회차 CB 전환 가능 주식 109만주 늘어",
-   "source": "비건뉴스",
-   "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92MnpLdnVtQTZ3RVZGTTVrM3JfMmFKSXVpLThsaG5Ma0Fid2U0eGlXbTlOQS13N2hVRFNleUNZRWNPX3FXMF9uSUQzZE9zS19KelB5RFFNMlFHTXJ0bkRjSmIwWmdaZw?oc=5"
   },
   {
    "id": "m08",
@@ -240,14 +176,6 @@
    "source": "대한경제",
    "date": "2026-12-07",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wNFlLdXp0RS1iRXNwSF9vdWYxTlI5ZVhpTXVTdW9jQktwWkpuZ0JKNGg5dXZBSTR3OU1GanJUOGFGYTBwOS1XSlVySHRteDBuUGdBXzFzMHJUVWtiTFQtNXBGeWk5MlJKYnlBaW85MTdUVGc?oc=5"
-  },
-  {
-   "id": "m42",
-   "company": "(주)삼진엘앤디",
-   "title": "삼진엘앤디, 5대 1 주식병합 추진…발행주식총수 24,959,232주서 4,991,846주로",
-   "source": "파이낸스투데이",
-   "date": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aUEkwUUhZRGxycmNqbV94ZHNDYjJuXzJWb3pUY0QtcE1QRUV0NHNsWlVLbW1nYzZyZVdZZnFfajB4NC0yQU1yNmtjdjhhZ2hQY3o3LXo0ZzFiVjFkVVJaSlRCWE8yNkh5bXk3Yg?oc=5"
   },
   {
    "id": "m40",
@@ -364,18 +292,18 @@
   {
    "id": "m50",
    "company": "(주)한중엔시에스",
-   "title": "“한중엔시에스, 신제품 공백·비용 폭탄에 6개 분기 연속 적자 예고…순차입금 1370억 ‘재무 경고등’”",
-   "source": "뉴스퀘스트",
-   "date": "2026-11-20",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yaWYzWFpGdWRObFcxbGRhblNoVU5hRWNoSkRodUJlYzhOVlhsRllKR2VzaHlXaE5FOU41NFprZUZBMGRKNERQNHp5aGlkV29PWUs3S3djT3UwM2h1WXF1RW5mU2xIM1pTQzg2U3l4UQ?oc=5"
-  },
-  {
-   "id": "m50",
-   "company": "(주)한중엔시에스",
    "title": "한중엔시에스, 중소기업 경영혁신 대상서 중기부 장관상 수상",
    "source": "디일렉",
    "date": "2026-11-20",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EUUhrTVFCYVl2SmtiQVk3SGxHVFgxWGlrcFBWS0xtaXFMem1mMjhBT3BzWnZvZFo3U09ndzFXc1pGMWFUZzF4eHVkVXVxRGhBQWRIcHU3Y0NNeXA5TlhzcnQzNS1LZw?oc=5"
+  },
+  {
+   "id": "m50",
+   "company": "(주)한중엔시에스",
+   "title": "“한중엔시에스, 신제품 공백·비용 폭탄에 6개 분기 연속 적자 예고…순차입금 1370억 ‘재무 경고등’”",
+   "source": "뉴스퀘스트",
+   "date": "2026-11-20",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yaWYzWFpGdWRObFcxbGRhblNoVU5hRWNoSkRodUJlYzhOVlhsRllKR2VzaHlXaE5FOU41NFprZUZBMGRKNERQNHp5aGlkV29PWUs3S3djT3UwM2h1WXF1RW5mU2xIM1pTQzg2U3l4UQ?oc=5"
   },
   {
    "id": "m10",
@@ -418,14 +346,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80Q2JvTlNJT3JOUzhzeTNHYm5IR0hvY0ZRYUk2alRkUmpoZDNGbTd4ZHJzTTgyQ1AzYXZwWU53dFdwYlVkempXZFU2ZEpqb1gyd2FzVUxlRm5JNUt1c25Zd0pZQTl2X1VVZzZHY2lscS12QQ?oc=5"
   },
   {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템, 3분기 매출 196% 증가…영업이익 387억원 흑자전환",
-   "source": "한국경제",
-   "date": "2026-11-17",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fb3dyTmZMblAydWo4UzFiOVdybHdmZURBczVpMWM2Ml9xcUk1Z1ZVTUlYdndPWkZCZjRFbExMeUNNU3VCeEIzdEkzaFFNM0NiMW9jQ1lwNFp1QQ?oc=5"
-  },
-  {
    "id": "m46",
    "company": "(주)원익피앤이",
    "title": "원익피앤이, ISO 준법·부패방지 통합 인증 획득",
@@ -440,14 +360,6 @@
    "source": "데이터솜",
    "date": "2026-11-16",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nUnBNTDBFaVktY01GcE5BTUhIZEozYUhuUW04TmVJRjM3bEhLdHc3UlA5dGVPN1NGcnRpcW1GVTR6eWhlbWJ5cTllc05LN0puM1dWcFhURG1FczdUZGoydEhzSE9Uekw4bFljVdIBcEFVX3lxTFBOYXdRbUhUWFpHeEJXdkgyRGFTOEp6Q0pIeVlQMU5IeWV4emMwZUQ1cUdRcjZia3V3THdpV25Ka0VEQmw5cDBadVZaUFpqeWcxLURDWXlqLWZpZEdvSklkOVFCbC1tTUlNQ09aRkRvZWc?oc=5"
-  },
-  {
-   "id": "m38",
-   "company": "(주)디케이티",
-   "title": "디케이티 2026년 3분기 영업익 129억원 기록",
-   "source": "비건뉴스",
-   "date": "2026-11-16",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jWm42aXVBZEFHZ1dVTTFqZU9CUlliNldiMGF4OXh4UVJtQ28zUFg0MzJ0ZnZ3UVI2U0VzMUxKSUlRY0NrMFVFSjBxS2lqakt3TmdLM0V6MU1wZ2xpSkxwaUgtM24wQQ?oc=5"
   },
   {
    "id": "m12",
@@ -488,14 +400,6 @@
    "source": "블로터",
    "date": "2026-11-11",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40NEtfWFJPdXZmN1p3WHI0Rl93OGhrRjVWUVp6RW9MaHBlY045ZHlRV1E3SWFzVlN5WXZpZWFxelZ5TW5FQkk3am94WDdxTGdvVEF5ZmZTUEJqQS1wLXNtbW15QlozUERo0gFsQVVfeXFMT0duU0x5S1pGWm44TFZ6S0s0Tnd2RlktN1VxUE0zNG04MC1hSjg1V2xLel9CV2hteXd1XzBrSzZDdmlVMVV1MXhnQzZvQjRKV2F6TlZ3eEZoRFRqRHJyQXVvcHZmb254ZnpRMlhY?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템, 계열사 운영자금 600억 조달… 베트남 법인 재무 악화 맞물려 주목",
-   "source": "뉴스토마토",
-   "date": "2026-11-10",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10S1ZvTGlsd2VrSHViMEMwTVpWTkZBR2ZVYmNWVmtqdEdfOUtPLU9iZVdCRjJpQ3BZdE53ampNZDV3N0R3TkdaNkNucXhGSVR6MWRvWjNkUzNWT194MnFQNA?oc=5"
   },
   {
    "id": "m17",
@@ -544,14 +448,6 @@
    "source": "블로터",
    "date": "2026-11-05",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
-  },
-  {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "이노메트리, 휴머노이드 배터리 검사시장 공략…전담조직 신설",
-   "source": "전자신문",
-   "date": "2026-11-05",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4ZlRHYmJNQnc1T0g2NkRnR1hmaEFrLWhld0o1WXBJa3lyWkVWNWtZbERIbURoVktHdGpPVXRrQmhkYUxyNEdLazVsQ2pfZw?oc=5"
   },
   {
    "id": "m05",
@@ -608,22 +504,6 @@
    "source": "더스탁(The Stock)",
    "date": "2026-10-27",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYTkNLSmNNUHdZV0s5TTN2OFNjcWUwVFdBbDdpd1loRWJtTTNWVXBBSjNZVzJza05fTzNMa3d2TWxUdzhPVkVJYkY2Rmp3elJpS2pKWkJOdXFZNGN1SVljVmoybHdudjV0T0E?oc=5"
-  },
-  {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
-   "source": "머니투데이",
-   "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
-  },
-  {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
-   "source": "이투데이",
-   "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
   },
   {
    "id": "m49",
@@ -698,12 +578,12 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CdEZrUGJoU1NFVmwzdG9rVVg3ZkN4X3EzTGRjcktCc2JNTW45cGthcGtocXNJbWlZV2hoRkNIT2NqbHJuZDFJSHlWcGNfdw?oc=5"
   },
   {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "[더벨]서진시스템, \"비핵심 부문 사업 중단, 포트폴리오 재편\"",
-   "source": "머니투데이",
-   "date": "2026-09-30",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nUjZja1YyVWlTVTVzclgxeUNoMk05VVE2QkRpUzZWU01JUFktNzZSaG4tbVpyLXhDSHczM3dQa05rMUQ2OWpzWDZMZGlXbWRjQ2NfaHZGczJmZzBUMmpueFlqV0l4a19N0gFuQVVfeXFMTW5meHpRSHNFQTFoZTk0b1VqU2NQRkx5aGpmNTgxYTZyRl9hOEtwRE1oUUg2RzhpZVBHc0U0YXdHQ0FrQmhtelNNZ0ZXTUVnRDZlX3J5dWpjOVdZM19JZmxWMzBIRE5id1JEQ1RPMWc?oc=5"
+   "id": "m11",
+   "company": "솔브레인(주)",
+   "title": "[코스닥 기관] 파두·에코프로비엠· 솔브레인· ISC· 올릭스 쓸어 담았다",
+   "source": "핀포인트뉴스",
+   "date": "2026-09-28",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13WGJ2c2ZBN194dThKcGNDOU80RE5tQy1id1BudTFBUC1xN2FTeGphaFpBS3BreFZta2JCay1UWlFiVlg0ZkFTX3lZY3E5bTM4aENJVTVFRFlSLVVUTVVtY09MUkZCQVJYSm1rT1N1cUJpd1nSAXdBVV95cUxPLU5hQjIwbXhXclE2aURVSUl1Y1htUVFOa2p6cWMzWVhRSmowMkR0ZjJlVm51cVZGdnFMTkt6Nll3Qlk1NHowWFp4OUJfSjlWQWpRQzdkSGt5QzlaM25vU29tZEk1cHFRd1c5aFFxdjV1Q0lrYXl0RQ?oc=5"
   }
  ]
 }
