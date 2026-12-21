@@ -66,6 +66,21 @@ def short(name):
     return re.sub(r"\((주|유)\)|주식회사|㈜", "", name).strip()
 
 
+MARKET_TAG = re.compile(r"^\s*[\[(<【]\s*(코스닥|코스피|증시|시황|마감|장중|장마감|특징주|오늘의)")
+
+
+def is_roundup(title, own, names):
+    """여러 종목을 나열하는 시황·종목 소개성 기사인지 구조로 판단 (단어를 하나씩 추가하지 않아도 걸러짐)."""
+    if MARKET_TAG.search(title):                      # [코스닥 …] 같은 시황 태그로 시작
+        return True
+    if title.count("·") >= 3 or title.lower().count(" vs ") >= 2:   # A·B·C·D 나열, A vs B vs C
+        return True
+    others = [n for n in names if n != own and n in title]          # 다른 회원사 이름이 함께 나열
+    if others and title.count("·") >= 2:
+        return True
+    return False
+
+
 def fetch(q):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": q, "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
@@ -82,6 +97,7 @@ def main():
     skipw = [d.lower() for d in flt.get("skip_words", [])]
     skips = [d.lower() for d in flt.get("skip_sources", [])]
     data = json.loads(MEMBERS.read_text(encoding="utf-8"))
+    names = [short(x["company"]) for x in data["members"] if len(short(x["company"])) >= 3]
     since = datetime.now(KST) - timedelta(days=DAYS)
     items, seen, ok, fail = [], set(), 0, 0
 
@@ -119,6 +135,8 @@ def main():
             if any(s in source.lower() for s in skips):   # 신뢰도 낮은 출처 제외
                 continue
             if any(w in low for w in skipw):              # 주가·종목 추천성 제외
+                continue
+            if is_roundup(title, name, names):            # 종목 나열·시황성 구조 제외
                 continue
             if any(c in low for c in comp):             # 경쟁사 언급 제외
                 continue
