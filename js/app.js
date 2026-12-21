@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211147',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211154',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -314,7 +314,8 @@ function renderHome(){
     ${counts.map(c=>`<button class="dc ${c.d.cls}" data-act="goto-div" data-v="${c.d.name}" aria-label="${c.d.name} 분과 ${c.n}개사 보기">
       <span class="di">${icon(c.d.icon)}</span>
       <span class="dn"><b>${c.d.name} 분과</b><span>${esc(c.d.desc)}</span></span>
-      <span class="dco">${c.n}<small>개사 ›</small></span></button>`).join('')}
+      <span class="dco">${c.n}<small>개사 ›</small></span></button>`).join('')}`;
+  $('#home-left').innerHTML=`
     <div id="home-up"></div>
     <div id="home-favs"></div>
     <div class="stitle">회장단</div>
