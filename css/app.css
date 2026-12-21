@@ -861,3 +861,35 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   #page-home .hero .hdi{display:flex;align-items:center;gap:8px;white-space:nowrap}
   #page-home .hero .hdi b{margin-top:0;font-size:var(--fs-md)}
 }
+/* ═══ 홈 요약 카드(PC) 재디자인: 왼쪽 = 타이틀, 오른쪽 = 유리 질감 숫자 카드 4개 (전체 + 분과 3) ═══ */
+@media (min-width:1024px){
+  #page-home .hero{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"hk hst hdv" "ht hst hdv" "hs hst hdv" "bd bd bd";
+    justify-items:stretch;align-items:center;column-gap:12px;padding:30px 40px}
+  #page-home .hero .hk{grid-area:hk;justify-self:start;text-align:left;margin:0 0 10px;color:#E9D49A;letter-spacing:2.2px;font-size:var(--fs-xs)}
+  #page-home .hero .ht{grid-area:ht;justify-self:start;text-align:left;font-size:2.5rem;font-weight:800;letter-spacing:-1px;margin:0 0 10px;line-height:1.15}
+  #page-home .hero .hs{grid-area:hs;justify-self:start;justify-content:flex-start;margin:0;font-size:var(--fs-md);color:rgba(255,255,255,.72)}
+  #page-home .hero .hs::after{content:none}
+  #page-home .hero .hs::before{content:"";width:28px;height:2px;border-radius:2px;background:#E9D49A;margin-right:12px;flex:0 0 auto}
+  /* 숫자 카드 */
+  #page-home .hero .hst{grid-area:hst;justify-self:end;align-self:center;text-align:left;margin:0 0 0 24px;padding:0}
+  #page-home .hero .hsc.big{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:150px;text-align:left;
+    padding:16px 22px;border-radius:16px;background:linear-gradient(160deg,rgba(233,212,154,.20),rgba(233,212,154,.06));border:1px solid rgba(233,212,154,.45);position:relative}
+  #page-home .hero .hsc.big .sl{margin:0;font-size:var(--fs-sm);font-weight:700;color:#F3E3B4;letter-spacing:.3px}
+  #page-home .hero .hsc.big .sv{font-size:2.6rem;font-weight:800;letter-spacing:-1px;line-height:1}
+  #page-home .hero .hsc.big .sv span{font-size:var(--fs-md);margin-left:3px;opacity:.85}
+  #page-home .hero #hero-div{grid-area:hdv;width:auto;max-width:none;margin:0;padding:0;border:0}
+  #page-home .hero .hbar{display:none}
+  #page-home .hero .hdv{display:flex;gap:12px;margin:0}
+  #page-home .hero .hdi{flex:0 0 auto !important;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;min-width:132px;
+    padding:16px 20px 16px 22px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);position:relative;overflow:hidden;
+    transition:background .15s,transform .15s}
+  #page-home .hero .hdi:first-child{padding-left:22px}
+  #page-home .hero .hdi::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:#8FA8F0}
+  #page-home .hero .hdi.div-g::before{background:#6FD1BC}
+  #page-home .hero .hdi.div-p::before{background:#B9A6EE}
+  #page-home .hero .hdi:hover{background:rgba(255,255,255,.14);transform:translateY(-1px)}
+  #page-home .hero .hdn{font-size:var(--fs-sm);font-weight:600;color:rgba(255,255,255,.8)}
+  #page-home .hero .hdi b{margin:0;font-size:2.1rem;font-weight:800;letter-spacing:-.5px;line-height:1}
+  #page-home .hero .hdi b small{font-size:var(--fs-sm);font-weight:600;margin-left:3px;opacity:.75}
+  #page-home .hero #bday-banner-slot{grid-area:bd}
+}
