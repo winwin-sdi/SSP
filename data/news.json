@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 18:30",
+ "updated": "2026-12-21 18:50",
  "items": [
   {
    "id": "m10",
@@ -88,6 +88,22 @@
    "source": "디일렉",
    "date": "2026-12-15",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9veXBvZDhOTlFJQjBjYTczaEZaOHNWeEExSnVrYlJGOU5qTkZHel9TRWZDQ3FDZFhUN1BkMUhoZTRKSHJWZ0lVOE4yQTFYSFZ2aVFmTWI4R3NJdWd5YWhEZXNFcFhYUQ?oc=5"
+  },
+  {
+   "id": "m15",
+   "company": "(주)이엔에프테크놀로지",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
+   "source": "연합뉴스",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
+  },
+  {
+   "id": "m15",
+   "company": "(주)이엔에프테크놀로지",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
+   "source": "한국경제",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
   },
   {
    "id": "m21",
@@ -287,7 +303,7 @@
    "title": "포스코퓨처엠 \"차세대 음극재, 매달 수백건 테스트\"",
    "source": "한국경제",
    "date": "2026-11-23",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pS3F0UVdmWXh3Smo3bWhWeWdrcW03N2RJNHlMLTBZQkNYUTBzSGRfTVhNdVRfaUpZaW5kclY0cU5MTkFlb0paVmowVkNyaDlfSTIxV1BVV2xNUQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jbEJUY2xlSmdVQXpoRGFUeGFTSktMQ0tPYkdKUGNqblNOek02SHltX0VZWDg0bHpWRGxGUzYxQnZ1MWowemNkR1JKbmdHVnlmRzA3cG9fZHVHUQ?oc=5"
   },
   {
    "id": "m21",
@@ -536,6 +552,14 @@
    "source": "비건뉴스",
    "date": "2026-11-02",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VeXVCZ3hnYzE5ZEt6ZkhwOXl6Z3NGVlBtMmtRWHpNa2pXMWlqUkotX0lLM0l5YnBfMjJhOFZtNnB1THB0QWhsUEc2dFpLVkN1MnRYT0JsZlZVWGNHdUdVUzUxamRnQQ?oc=5"
+  },
+  {
+   "id": "m15",
+   "company": "(주)이엔에프테크놀로지",
+   "title": "이엔에프테크놀로지, 고순도 불산 매출↑...영업익 ‘역대 최대’",
+   "source": "금융소비자뉴스",
+   "date": "2026-10-29",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDdmlTbHFpcTlJdmVIRnlZQ0VmX0VFLWJaU2wtQU1WY2NaT0VfRW0wcGZNcjNlY3dxVWI1MGoyWHBnQWdHdWs5LWRfQWRwYUNRZW5kMkU1eWg4RkZaREN3SzVybkdhYVNLUWc?oc=5"
   },
   {
    "id": "m27",
