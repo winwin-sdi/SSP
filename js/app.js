@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211358',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211410',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -328,12 +328,15 @@ function renderUpcoming(){
   let list=arr.filter(x=>x.days<=CONFIG.UPCOMING_DAYS);
   let small='앞으로 '+CONFIG.UPCOMING_DAYS+'일 이내';
   if(!list.length){list=arr.slice(0,3);small='가장 가까운 순';}
+  const MAXUP=2,total=list.length,more=!S.upAll&&total>MAXUP;
+  if(more) list=list.slice(0,MAXUP);
+  const moreBtn=total>MAXUP?`<button class="up-more" data-act="up-more" aria-expanded="${!more}">${more?'외 '+(total-MAXUP)+'곳 더 보기':'접기'}</button>`:'';
   $('#home-up').innerHTML=`<div class="stitle">다가오는 창립기념일<small>${small}</small></div>`+list.map(x=>`
     <button class="up-row ${x.m.dv.cls}" data-act="open" data-id="${x.m.id}" data-from="home">
       ${avatar(x.m,'s')}
       <span class="ub"><b>${esc(x.m.company)}</b><span>${x.m.annLabel} · 창립 ${x.years}주년</span></span>
       ${ddayPill(x.days)}
-    </button>`).join('');
+    </button>`).join('')+moreBtn;
 }
 function renderFavs(){
   const el=$('#home-favs');if(!el) return;
@@ -939,6 +942,7 @@ const ACT={
   'photo':t=>{$('#lightbox-img').src=t.dataset.v;openModal('lightbox');},
   'close-lightbox':()=>closeModal('lightbox'),
   'map-region':t=>{S.q='';$('#si').value='';S.region=t.dataset.v;setDivision('전체',false);renderList();showTab('dir');},
+  'up-more':()=>{S.upAll=!S.upAll;renderUpcoming();},
   'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,
