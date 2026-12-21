@@ -53,7 +53,7 @@ html[data-size="xl"]{font-size:125%}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{background:#1B2A63;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html,body{height:100%;overflow:hidden}
-body{background:var(--bg);color:var(--text);font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;font-size:var(--fs-md);line-height:1.5}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:var(--fs-md);line-height:1.5}
 button{font-family:inherit;color:inherit;cursor:pointer;border:none;background:none;font-size:inherit}
 input{font-family:inherit;font-size:inherit;color:inherit}
 a{color:inherit}
