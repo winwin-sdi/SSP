@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211317',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211329',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -318,7 +318,7 @@ function renderHome(){
   $('#home-left').innerHTML=`
     <div id="home-up"></div>
     <div id="home-favs"></div>`;
-  renderUpcoming();renderFavs();renderLeaders();
+  renderUpcoming();renderFavs();renderLeaders();renderMap();
   $('#home-note').textContent=(S.stale?'오프라인 · 마지막으로 저장된 데이터입니다. ':'')+(S.meta.updated?'데이터 기준일 '+S.meta.updated:'');
 }
 function renderUpcoming(){
@@ -356,6 +356,27 @@ function renderLeaders(){
       ${m?photoThumb(m):''}
     </div>`;
   }).join('');
+}
+/* ── 회원사 위치 지도 (전화 지역번호 기준 · 외부 지도 서비스 없이 내장 SVG) ── */
+const MAP_OUTLINE=[[128.37,38.62],[128.55,38.30],[128.65,38.15],[128.95,37.78],[129.10,37.60],[129.20,37.38],[129.42,37.05],[129.45,36.75],[129.43,36.40],[129.50,36.15],[129.58,36.05],[129.45,35.85],[129.45,35.55],[129.30,35.38],[129.20,35.15],[129.05,35.05],[128.85,35.08],[128.65,35.07],[128.50,34.92],[128.30,34.90],[128.05,34.95],[127.85,34.90],[127.72,34.75],[127.60,34.72],[127.45,34.55],[127.30,34.45],[127.05,34.45],[126.80,34.42],[126.55,34.30],[126.35,34.45],[126.30,34.70],[126.35,34.85],[126.30,35.05],[126.45,35.25],[126.45,35.45],[126.55,35.62],[126.60,35.85],[126.75,35.98],[126.55,36.10],[126.50,36.35],[126.45,36.55],[126.15,36.75],[126.40,36.95],[126.62,36.90],[126.75,37.00],[126.80,37.15],[126.65,37.30],[126.60,37.45],[126.45,37.60],[126.25,37.65],[126.45,37.80],[126.70,37.80],[126.75,37.95],[127.05,38.10],[127.30,38.30],[127.60,38.28],[127.95,38.30],[128.15,38.40]];
+const MAP_POS={'서울':[126.98,37.56],'경기':[127.45,37.25],'인천':[126.5,37.45],'강원':[128.3,37.75],'충남':[126.85,36.55],'대전':[127.38,36.3],'충북':[127.8,36.75],'세종':[127.28,36.5],'부산':[129.05,35.17],'울산':[129.3,35.55],'대구':[128.58,35.85],'경북':[128.9,36.35],'경남':[128.3,35.35],'전남':[126.95,34.85],'광주':[126.85,35.16],'전북':[127.1,35.75],'제주':[126.55,33.38]};
+function renderMap(){
+  const el=$('#home-map');if(!el) return;
+  const cnt={};S.members.forEach(m=>{cnt[m.region]=(cnt[m.region]||0)+1;});
+  const X=lon=>((lon-125.9)*48.6+4).toFixed(1),Y=lat=>((38.75-lat)*60+4).toFixed(1);
+  const land=MAP_OUTLINE.map((p,i)=>(i?'L':'M')+X(p[0])+' '+Y(p[1])).join('')+'Z';
+  const jeju=`<ellipse cx="${X(126.55)}" cy="${Y(33.38)}" rx="${(0.36*48.6).toFixed(1)}" ry="${(0.15*60).toFixed(1)}"/>`;
+  const bubbles=Object.keys(MAP_POS).filter(r=>cnt[r]).sort((a,b)=>cnt[b]-cnt[a]).map(r=>{
+    const n=cnt[r],rad=(6.5+2*Math.sqrt(n)).toFixed(1);
+    return `<g class="mp-b" data-act="map-region" data-v="${r}" role="button" tabindex="0" aria-label="${r} ${n}개사 보기"><circle cx="${X(MAP_POS[r][0])}" cy="${Y(MAP_POS[r][1])}" r="${rad}"/><text x="${X(MAP_POS[r][0])}" y="${(+Y(MAP_POS[r][1])+4.6).toFixed(1)}" text-anchor="middle">${n}</text></g>`;
+  }).join('');
+  const rows=Object.entries(cnt).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'ko')).map(([r,n])=>
+    `<button class="mp-row" data-act="map-region" data-v="${r}"><span class="mp-dot${r==='기타'?' etc':''}"></span><span class="mp-nm">${r==='기타'?'기타 (대표번호 등)':r}</span><b>${n}</b></button>`).join('');
+  el.innerHTML=`<div class="stitle">회원사 위치<small>전화 지역번호 기준</small></div>
+    <div class="map-card">
+      <svg class="mp-svg" viewBox="0 0 190 352" role="img" aria-label="대한민국 지도에 표시한 지역별 회원사 수"><g class="mp-land"><path d="${land}"/>${jeju}</g>${bubbles}</svg>
+      <div class="mp-list">${rows}</div>
+    </div>`;
 }
 function animateHome(){
   const segs=$$('#donut circle[data-len]');if(!segs.length) return;
@@ -867,6 +888,7 @@ const ACT={
   'share':t=>shareMember(S.byId[t.dataset.id]),
   'photo':t=>{$('#lightbox-img').src=t.dataset.v;openModal('lightbox');},
   'close-lightbox':()=>closeModal('lightbox'),
+  'map-region':t=>{S.q='';$('#si').value='';S.region=t.dataset.v;setDivision('전체',false);renderList();showTab('dir');},
   'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,
