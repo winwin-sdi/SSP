@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211347',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211354',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -361,25 +361,75 @@ function renderLeaders(){
 /* ── 회원사 위치 지도 (전화 지역번호 기준 · 외부 지도 서비스 없이 내장 SVG) ── */
 const MAP_OUTLINE=[[128.37,38.62],[128.55,38.30],[128.65,38.15],[128.95,37.78],[129.10,37.60],[129.20,37.38],[129.42,37.05],[129.45,36.75],[129.43,36.40],[129.50,36.15],[129.58,36.05],[129.45,35.85],[129.45,35.55],[129.30,35.38],[129.20,35.15],[129.05,35.05],[128.85,35.08],[128.65,35.07],[128.50,34.92],[128.30,34.90],[128.05,34.95],[127.85,34.90],[127.72,34.75],[127.60,34.72],[127.45,34.55],[127.30,34.45],[127.05,34.45],[126.80,34.42],[126.55,34.30],[126.35,34.45],[126.30,34.70],[126.35,34.85],[126.30,35.05],[126.45,35.25],[126.45,35.45],[126.55,35.62],[126.60,35.85],[126.75,35.98],[126.55,36.10],[126.50,36.35],[126.45,36.55],[126.15,36.75],[126.40,36.95],[126.62,36.90],[126.75,37.00],[126.80,37.15],[126.65,37.30],[126.60,37.45],[126.45,37.60],[126.25,37.65],[126.45,37.80],[126.70,37.80],[126.75,37.95],[127.05,38.10],[127.30,38.30],[127.60,38.28],[127.95,38.30],[128.15,38.40]];
 const MAP_POS={'서울':[126.98,37.56],'경기':[127.45,37.25],'인천':[126.5,37.45],'강원':[128.3,37.75],'충남':[126.85,36.55],'대전':[127.38,36.3],'충북':[127.8,36.75],'세종':[127.28,36.5],'부산':[129.05,35.17],'울산':[129.3,35.55],'대구':[128.58,35.85],'경북':[128.9,36.35],'경남':[128.3,35.35],'전남':[126.95,34.85],'광주':[126.85,35.16],'전북':[127.1,35.75],'제주':[126.55,33.38]};
+const MAP_X=lon=>+((lon-125.9)*48.6+4).toFixed(1),MAP_Y=lat=>+((38.75-lat)*60+4).toFixed(1);
+function mapLand(){
+  const land=MAP_OUTLINE.map((p,i)=>(i?'L':'M')+MAP_X(p[0])+' '+MAP_Y(p[1])).join('')+'Z';
+  const jeju=`<ellipse cx="${MAP_X(126.55)}" cy="${MAP_Y(33.38)}" rx="${(0.36*48.6).toFixed(1)}" ry="${(0.15*60).toFixed(1)}"/>`;
+  return `<g class="mp-land"><path d="${land}"/>${jeju}</g>`;
+}
+/* 지역별 회원사 수 + 분과별 구성 */
+function regionStats(){
+  const st={};
+  S.members.forEach(m=>{
+    const o=st[m.region]||(st[m.region]={n:0,div:{}});
+    o.n++;o.div[m.division]=(o.div[m.division]||0)+1;
+  });
+  return st;
+}
+/* 원 하나를 분과 구성 비율의 링으로 그림 (회원사가 많은 지역은 구성이 한눈에 보임) */
+function ringBubble(r,cx,cy,o,extra){
+  const rad=6.5+2*Math.sqrt(o.n),sw=4.2,rm=rad-sw/2,C=2*Math.PI*rm;
+  let off=0;
+  const arcs=DIVS.filter(d=>o.div[d.name]).map(d=>{
+    const len=o.div[d.name]/o.n*C;
+    const s=`<circle class="${d.cls}" cx="${cx}" cy="${cy}" r="${rm.toFixed(2)}" fill="none" stroke-width="${sw}" stroke-dasharray="${len.toFixed(2)} ${(C-len).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 ${cx} ${cy})" style="stroke:var(--solid)"/>`;
+    off+=len;return s;
+  }).join('');
+  return `<g class="mp-b${extra||''}" data-act="map-region" data-v="${r}" role="button" tabindex="0" aria-label="${r} ${o.n}개사 보기"><circle class="mp-bg" cx="${cx}" cy="${cy}" r="${rad.toFixed(1)}"/>${arcs}<text x="${cx}" y="${(cy+4.6).toFixed(1)}" text-anchor="middle">${o.n}</text></g>`;
+}
 function renderMap(){
   const el=$('#home-map');if(!el) return;
-  const cnt={};S.members.forEach(m=>{cnt[m.region]=(cnt[m.region]||0)+1;});
-  const X=lon=>((lon-125.9)*48.6+4).toFixed(1),Y=lat=>((38.75-lat)*60+4).toFixed(1);
-  const land=MAP_OUTLINE.map((p,i)=>(i?'L':'M')+X(p[0])+' '+Y(p[1])).join('')+'Z';
-  const jeju=`<ellipse cx="${X(126.55)}" cy="${Y(33.38)}" rx="${(0.36*48.6).toFixed(1)}" ry="${(0.15*60).toFixed(1)}"/>`;
-  const bubbles=Object.keys(MAP_POS).filter(r=>cnt[r]).sort((a,b)=>cnt[b]-cnt[a]).map(r=>{
-    const n=cnt[r],rad=(6.5+2*Math.sqrt(n)).toFixed(1);
-    return `<g class="mp-b" data-act="map-region" data-v="${r}" role="button" tabindex="0" aria-label="${r} ${n}개사 보기"><circle cx="${X(MAP_POS[r][0])}" cy="${Y(MAP_POS[r][1])}" r="${rad}"/><text x="${X(MAP_POS[r][0])}" y="${(+Y(MAP_POS[r][1])+4.6).toFixed(1)}" text-anchor="middle">${n}</text></g>`;
-  }).join('');
-  const rows=Object.entries(cnt).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'ko')).map(([r,n])=>
-    `<button class="mp-row" data-act="map-region" data-v="${r}"><span class="mp-dot${r==='기타'?' etc':''}"></span><span class="mp-nm">${r}</span><b>${n}</b></button>`).join('');
+  const st=regionStats();
+  const bubbles=Object.keys(MAP_POS).filter(r=>st[r]).sort((a,b)=>st[b].n-st[a].n).map(r=>ringBubble(r,MAP_X(MAP_POS[r][0]),MAP_Y(MAP_POS[r][1]),st[r])).join('');
+  const rows=Object.entries(st).sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0],'ko')).map(([r,o])=>
+    `<button class="mp-row" data-act="map-region" data-v="${r}"><span class="mp-nm">${r}</span><b>${o.n}</b></button>`).join('');
+  const legend=DIVS.map(d=>`<span class="mp-lg ${d.cls}"><i></i>${d.name}</span>`).join('');
   el.innerHTML=`<div class="stitle">회원사 위치</div>
     <div class="map-card">
-      <svg class="mp-svg" viewBox="0 0 190 352" role="img" aria-label="대한민국 지도에 표시한 지역별 회원사 수"><g class="mp-land"><path d="${land}"/>${jeju}</g>${bubbles}</svg>
-      <div class="mp-list">${rows}</div>
+      <svg class="mp-svg" viewBox="0 0 190 352" role="img" aria-label="대한민국 지도에 표시한 지역별 회원사 수">${mapLand()}${bubbles}</svg>
+      <div class="mp-side"><div class="mp-list">${rows}</div><div class="mp-legend">${legend}</div></div>
     </div>`;
 }
-function animateHome(){
+/* 회원사 목록: 지역을 고르면 지도 + 회원사별 점을 함께 표시 */
+function renderDirMap(){
+  const el=$('#dir-map');if(!el) return;
+  const reg=S.region,pos=MAP_POS[reg];
+  if(reg==='전체'||!pos){el.hidden=true;el.innerHTML='';return;}
+  const st=regionStats(),o=st[reg];
+  if(!o){el.hidden=true;el.innerHTML='';return;}
+  const members=S.members.filter(m=>m.region===reg).sort((a,b)=>nameKey(a.company).localeCompare(nameKey(b.company),'ko'));
+  const shown=new Set(visible().list.map(x=>x.m.id));
+  const cx=MAP_X(pos[0]),cy=MAP_Y(pos[1]),n=members.length;
+  const step=n>1?Math.min(10,38/Math.sqrt(n)):0;
+  const dots=members.map((m,i)=>{
+    const a=i*2.399963,rr=step*Math.sqrt(i+.5)*(n>1?1:0);
+    const x=(cx+rr*Math.cos(a)).toFixed(1),y=(cy+rr*Math.sin(a)).toFixed(1);
+    return `<circle class="md ${m.dv.cls}${shown.has(m.id)?'':' dim'}" cx="${x}" cy="${y}" r="4.6" data-act="open" data-id="${m.id}" data-from="dir" role="button" tabindex="0" aria-label="${esc(m.company)} 상세 보기"><title>${esc(m.company)}</title></circle>`;
+  }).join('');
+  const others=Object.keys(MAP_POS).filter(r=>r!==reg&&st[r]).map(r=>`<circle class="mp-ctx" cx="${MAP_X(MAP_POS[r][0])}" cy="${MAP_Y(MAP_POS[r][1])}" r="3"/>`).join('');
+  const half=84,vx=Math.max(0,Math.min(190-2*half,cx-half)),vy=Math.max(0,Math.min(352-2*half,cy-half));
+  const brk=DIVS.filter(d=>o.div[d.name]).map(d=>`<span class="mp-lg ${d.cls}"><i></i>${d.name} <b>${o.div[d.name]}</b></span>`).join('');
+  el.hidden=false;
+  el.innerHTML=`<div class="dm-card">
+    <svg class="dm-svg" viewBox="${vx.toFixed(1)} ${vy.toFixed(1)} ${2*half} ${2*half}" role="img" aria-label="${reg} 지역 회원사 위치">${mapLand()}${others}<circle class="mp-halo" cx="${cx}" cy="${cy}" r="${(14+step*Math.sqrt(n)).toFixed(1)}"/>${dots}</svg>
+    <div class="dm-info">
+      <div class="dm-title">${reg}<b>${n}개사</b></div>
+      <div class="mp-legend col">${brk}</div>
+      <p class="dm-note">점 하나가 회원사 1곳입니다. 지역 안의 위치는 실제 주소가 아니라 임의 배치이며, 점을 누르면 상세로 이동합니다.</p>
+      <button class="btn btn-ghost dm-reset" data-act="f-region" data-v="전체">전체 지역 보기</button>
+    </div>
+  </div>`;
+}function animateHome(){
   const segs=$$('#donut circle[data-len]');if(!segs.length) return;
   const total=S.members.length;
   const gen=parseInt(String(S.meta.term).replace(/\D/g,''),10)||0;
@@ -468,7 +518,7 @@ function renderList(){
   const f=activeFilters();
   $('#rc').innerHTML=`<span>${list.length}개사 표시</span>`+f.map(x=>`<span class="chip-x">${esc(x)}</span>`).join('');
   $('#ml').innerHTML=list.length?list.map(x=>card(x.m,x.hint,toks)).join(''):empty('search','검색 결과가 없습니다');
-  updateFilterBadge();
+  updateFilterBadge();renderDirMap();
   const ci=$('#si-clear');ci.hidden=!S.q;
 }
 function renderTabs(){
