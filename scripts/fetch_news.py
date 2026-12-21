@@ -31,7 +31,7 @@ OUT = ROOT / "data" / "news.json"
 KST = timezone(timedelta(hours=9))
 DAYS = 45          # 최근 며칠 이내 기사만
 PER_COMPANY = 3    # 회사당 최대 건수
-TOTAL = 60         # 전체 최대 건수
+TOTAL = 150        # 전체 최대 건수
 
 DEFAULT_FILTER = {
     "competitors": [
@@ -39,8 +39,15 @@ DEFAULT_FILTER = {
         "SK이노베이션", "파나소닉", "CATL", "BYD",
     ],
     "deal_words": [
-        "납품", "수주", "공급계약", "공급 계약", "계약 체결", "거래", "거래처", "공급 체결", "공급권",
+        "납품", "수주", "공급계약", "공급 계약", "계약 체결", "계약", "단일판매", "거래", "거래처",
+        "공급 체결", "공급권", "공급 확대", "설비 공급", "장비 공급", "고객사",
     ],
+    # 주가 띄우기·종목 추천성 기사 (제목에 있으면 제외)
+    "skip_words": [
+        "특징주", "추천주", "목표가", "장중수급", "상한가", "순매수", "리포트 브리핑", "종목 포커스", "수혜주", "테마 상승",
+    ],
+    # 신뢰도 낮은 출처 (출처 이름에 포함되면 제외)
+    "skip_sources": ["블로그차트", "프리미엄콘텐츠", "TradingView", "Traders Union", "moneystorm"],
 }
 
 
@@ -71,6 +78,8 @@ def main():
     flt = load_filter()
     comp = [c.lower() for c in flt["competitors"]]
     deals = [d.lower() for d in flt["deal_words"]]
+    skipw = [d.lower() for d in flt.get("skip_words", [])]
+    skips = [d.lower() for d in flt.get("skip_sources", [])]
     data = json.loads(MEMBERS.read_text(encoding="utf-8"))
     since = datetime.now(KST) - timedelta(days=DAYS)
     items, seen, ok, fail = [], set(), 0, 0
@@ -100,7 +109,12 @@ def main():
             if not title or not link.startswith("http"):
                 continue
             low = title.lower()
-            if name.lower() not in low:                 # 제목에 회사명이 없으면 관련성 낮음
+            # 제목에 회사명이 있어야 함 (앞 글자가 한글·영문이면 다른 회사 이름의 일부로 보고 제외: 인베스텍 ≠ 베스텍)
+            if not re.search(r"(?<![0-9A-Za-z가-힣])" + re.escape(name.lower()), low):
+                continue
+            if any(s in source.lower() for s in skips):   # 신뢰도 낮은 출처 제외
+                continue
+            if any(w in low for w in skipw):              # 주가·종목 추천성 제외
                 continue
             if any(c in low for c in comp):             # 경쟁사 언급 제외
                 continue
@@ -118,7 +132,8 @@ def main():
             seen.add(key)
             items.append({
                 "id": m["id"], "company": m["company"], "title": title,
-                "source": source, "date": dt.strftime("%Y-%m-%d"), "ts": int(dt.timestamp()), "link": link,
+                "source": (urllib.parse.urlparse(source).hostname or source) if source.startswith("http") else source,
+                "date": dt.strftime("%Y-%m-%d"), "ts": int(dt.timestamp()), "link": link,
             })
             got += 1
             if got >= PER_COMPANY:
