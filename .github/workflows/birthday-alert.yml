@@ -1,1 +1,36 @@
-C:\Personal Folder\SSP수첩\GitHub업로드용\.github\workflows\birthday-alert.yml
+name: Birthday Alert
+
+on:
+  schedule:
+    - cron: '0 21 * * *'   # 매일 21:00 UTC = 한국 시간 다음 날 06:00
+  workflow_dispatch:
+    inputs:
+      test_email:
+        description: '테스트로 실제 메일 양식을 받아볼 이메일 주소 (비워두면 평소처럼 오늘 날짜 기준으로만 발송)'
+        required: false
+        default: ''
+      dry_run:
+        description: '실제 발송 없이 오늘 발송 대상만 확인 (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: read
+
+jobs:
+  birthday-check:
+    runs-on: ubuntu-latest
+    steps:
+      # 회원사 정보(data/members.json)와 발송 스크립트를 가져옵니다.
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check and send birthday email
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TEST_EMAIL: ${{ github.event.inputs.test_email }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
+          ADMIN_EMAILS: mcsh.kim@samsung.com,sy11.jung@samsung.com,doosh@samsung.com
+          APP_URL: https://winwin-sdi.github.io/SSP/
+        run: python3 scripts/birthday_alert.py
