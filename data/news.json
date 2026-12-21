@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 18:22",
+ "updated": "2026-12-21 18:30",
  "items": [
   {
    "id": "m10",
@@ -90,36 +90,12 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9veXBvZDhOTlFJQjBjYTczaEZaOHNWeEExSnVrYlJGOU5qTkZHel9TRWZDQ3FDZFhUN1BkMUhoZTRKSHJWZ0lVOE4yQTFYSFZ2aVFmTWI4R3NJdWd5YWhEZXNFcFhYUQ?oc=5"
   },
   {
-   "id": "m15",
-   "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
-   "source": "연합뉴스",
-   "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
-  },
-  {
-   "id": "m15",
-   "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
-   "source": "한국경제",
-   "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
-  },
-  {
    "id": "m21",
    "company": "한화모멘텀(주)",
    "title": "'매출 반토막' 한화모멘텀, 700억 수혈",
    "source": "비즈워치",
    "date": "2026-12-14",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWYV83bVVKWmwwNE51ajduLWwxTmd3elh4QXNySEFSV0lpaXlaNU1JY0NQaXNWbkVMaW9tekNkZXdOZTlYMDQzcFhzQlVRVlJjNlJFNnVRNjJ0T0piU3h6Ym9TYWJLMGRrTDllcA?oc=5"
-  },
-  {
-   "id": "m11",
-   "company": "솔브레인(주)",
-   "title": "[코스닥 외국인] 하나마이크론 유진테크 이오테크닉스 솔브레인 '줍줍'",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzclR1SElSbkdTOU5mSVFral85X1lrWDltYnZpeXpuV0FmQzlXRXNlcDM1NVpZU21OVGxmeVhBWjFjc2ZFRGlmU19tbnVKa2NkZEFNS2h6UHN4M043Nm5mT1o2bi0xTTVFc2Y3dHJhOUlBS3PSAXdBVV95cUxNcV9SNGd1U1NWQmFOMWdNRGgtZ2pWcUM0SFpKbzV3ckZ0RjBVNkxINUpEWi15anFHQUp1TUJucUhLMmdhZDBzcFVscURORkV5ZGRnVUFFaHhFYkoyWExtRGRDY29tN0RoZGZDaXNFNjViOVRPMF9OOA?oc=5"
   },
   {
    "id": "m13",
@@ -226,6 +202,14 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wNFlLdXp0RS1iRXNwSF9vdWYxTlI5ZVhpTXVTdW9jQktwWkpuZ0JKNGg5dXZBSTR3OU1GanJUOGFGYTBwOS1XSlVySHRteDBuUGdBXzFzMHJUVWtiTFQtNXBGeWk5MlJKYnlBaW85MTdUVGc?oc=5"
   },
   {
+   "id": "m11",
+   "company": "솔브레인(주)",
+   "title": "솔브레인 나눔재단, 공주시에 2천만원 상당 김장김치 기탁",
+   "source": "일간투데이",
+   "date": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FMTkzbmtlajYwcnNOMVdBMHhYTXVabzNLR3l2UGNhUGZySHFtVUJ1UFV2Z2pqXzFYY2U1ak9LR3FuT0V2cHVXQnNqM2lzZnZuNDhDTUhMcDI0cVFsZ2RBWURRcl9udjIzVW5N?oc=5"
+  },
+  {
    "id": "m40",
    "company": "(주)보백씨엔에스",
    "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
@@ -314,6 +298,14 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1OXhyeVFpR0tTUEhJQjJ5Ukh2ZEhEWTZWZEpYby1JamdTN0RGdTFwWVNRUlVHMV92b2ZnTzN4T2V3WXhjdnBpUk5kSEZXbnVpelB2eGsxRG5vMldIaWl2ZFRHeWdiTFRxdjFtX3hB0gFyQVVfeXFMT3lYRzNEODBseEZZU1o3ZHR0cVlkaFEzYmtSQnhabERPTjJMUWFTRXFHdWdrN0NQOWJKcVpyN3BhNkRxWWtUb2x6VV9TZzhnbTFUMnJZc3lUSG1ONTBOOXJmZ05EMG8yOVZwa2lYWS1tM0N3?oc=5"
   },
   {
+   "id": "m10",
+   "company": "성일하이텍(주)",
+   "title": "폐배터리 재활용 성장성은 유효…성일하이텍, 금속 가격 하락 넘을까",
+   "source": "핀포인트뉴스",
+   "date": "2026-11-22",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tSk5WR05yUnZqSDhXRzc1aXNia01rRmNwQmx1UjBLSzYzM055ZjI2Smk1ODlZYzVna0g3ME0yT25OMVNoUXRWOFBjVGx2MVd3SHoycGNrRW5MMWdERWp4QnEzT0w5dUFvQzNiT08xRU82ZknSAXdBVV95cUxNeG4wTTFhZ2UwMzhIWWt0S3ZQQVU1aFR0d0ZUaFVLdkd4TWk2TWFwQlRJZkVmN3QtVFVlelVraVNBdzZBSlRKbnVYVmw2eEdRZHZweF9PdjNQVEVvcDctajZ6Wm96R0t5WFFEa0MyeThiXzBBemh3SQ?oc=5"
+  },
+  {
    "id": "m16",
    "company": "(주)천보",
    "title": "충주 이차전지 산업 날개 달았다, 천보신소재 395억 투자",
@@ -340,18 +332,18 @@
   {
    "id": "m50",
    "company": "(주)한중엔시에스",
-   "title": "한중엔시에스, 중소기업 경영혁신 대상서 중기부 장관상 수상",
-   "source": "디일렉",
-   "date": "2026-11-20",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EUUhrTVFCYVl2SmtiQVk3SGxHVFgxWGlrcFBWS0xtaXFMem1mMjhBT3BzWnZvZFo3U09ndzFXc1pGMWFUZzF4eHVkVXVxRGhBQWRIcHU3Y0NNeXA5TlhzcnQzNS1LZw?oc=5"
-  },
-  {
-   "id": "m50",
-   "company": "(주)한중엔시에스",
    "title": "“한중엔시에스, 신제품 공백·비용 폭탄에 6개 분기 연속 적자 예고…순차입금 1370억 ‘재무 경고등’”",
    "source": "뉴스퀘스트",
    "date": "2026-11-20",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yaWYzWFpGdWRObFcxbGRhblNoVU5hRWNoSkRodUJlYzhOVlhsRllKR2VzaHlXaE5FOU41NFprZUZBMGRKNERQNHp5aGlkV29PWUs3S3djT3UwM2h1WXF1RW5mU2xIM1pTQzg2U3l4UQ?oc=5"
+  },
+  {
+   "id": "m50",
+   "company": "(주)한중엔시에스",
+   "title": "한중엔시에스, 중소기업 경영혁신 대상서 중기부 장관상 수상",
+   "source": "디일렉",
+   "date": "2026-11-20",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EUUhrTVFCYVl2SmtiQVk3SGxHVFgxWGlrcFBWS0xtaXFMem1mMjhBT3BzWnZvZFo3U09ndzFXc1pGMWFUZzF4eHVkVXVxRGhBQWRIcHU3Y0NNeXA5TlhzcnQzNS1LZw?oc=5"
   },
   {
    "id": "m10",
@@ -498,14 +490,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WWmVYemgtWGQtM0NRc3k1UDJuVFZoOXNKNWJ5b1Z4TXRzdkJkMTI2RFI3clVqM3lnVV8tcFpTT3RTYms2Um1EZkVtMVQ4bFZoZXA2eWU5U2hQSkN5cEhUOG0wdE1Fdw?oc=5"
   },
   {
-   "id": "m10",
-   "company": "성일하이텍(주)",
-   "title": "김형덕 성일하이텍 상무 \"내년 말 LFP 습식제련 파일럿 가동“",
-   "source": "철강금속신문",
-   "date": "2026-11-05",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DdmFDakdSY0VmcXo1UlFGLWZtUEN4TXVDWTZEeHV1ell6RWxvQzdlaTE3Z0NYcHd1cHQwdUl5R1pDTWhDR0ZJYjdwT1RfVVRrZEZUT00xblBRRnF6a0VQWmJoSWxsb0NuM3c?oc=5"
-  },
-  {
    "id": "m26",
    "company": "(주)상아프론테크",
    "title": "상아프론테크, 600억 CB 상환 막바지…미국 법인 3분기부터 이익",
@@ -552,14 +536,6 @@
    "source": "비건뉴스",
    "date": "2026-11-02",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VeXVCZ3hnYzE5ZEt6ZkhwOXl6Z3NGVlBtMmtRWHpNa2pXMWlqUkotX0lLM0l5YnBfMjJhOFZtNnB1THB0QWhsUEc2dFpLVkN1MnRYT0JsZlZVWGNHdUdVUzUxamRnQQ?oc=5"
-  },
-  {
-   "id": "m15",
-   "company": "(주)이엔에프테크놀로지",
-   "title": "이엔에프테크놀로지, 고순도 불산 매출↑...영업익 ‘역대 최대’",
-   "source": "금융소비자뉴스",
-   "date": "2026-10-29",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDdmlTbHFpcTlJdmVIRnlZQ0VmX0VFLWJaU2wtQU1WY2NaT0VfRW0wcGZNcjNlY3dxVWI1MGoyWHBnQWdHdWs5LWRfQWRwYUNRZW5kMkU1eWg4RkZaREN3SzVybkdhYVNLUWc?oc=5"
   },
   {
    "id": "m27",
