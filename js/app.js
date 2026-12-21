@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211154',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211159',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -317,10 +317,7 @@ function renderHome(){
       <span class="dco">${c.n}<small>개사 ›</small></span></button>`).join('')}`;
   $('#home-left').innerHTML=`
     <div id="home-up"></div>
-    <div id="home-favs"></div>
-    <div class="stitle">회장단</div>
-    <div id="home-leaders"></div>
-    <div class="note-line" id="home-note"></div>`;
+    <div id="home-favs"></div>`;
   renderUpcoming();renderFavs();renderLeaders();
   $('#home-note').textContent=(S.stale?'오프라인 · 마지막으로 저장된 데이터입니다. ':'')+(S.meta.updated?'데이터 기준일 '+S.meta.updated:'');
 }

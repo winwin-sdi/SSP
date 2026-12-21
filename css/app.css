@@ -411,6 +411,14 @@ html[data-theme="dark"] .btn-dark{background:var(--blue-2)}
   .art .ab,.ch .ct2{font-size:var(--fs-lg)}
 }
 
+/* 모바일/태블릿 홈 순서: 소개 → 차트·분과 → 창립기념일·즐겨찾기 → 회장단 */
+#home-col-l{display:contents}
+#page-home.active{display:flex;flex-direction:column}
+#page-home .hero{order:1;flex-shrink:0}
+#page-home #home-body{order:2}
+#page-home #home-left{order:3}
+#page-home #home-lead-wrap{order:4}
+
 /* ── 큰 PC 화면 (≥1024px): 폭 확장 · 상단 메뉴 · 홈 2단 ── */
 @media (min-width:1024px){
   #app{max-width:1180px}
@@ -424,10 +432,24 @@ html[data-theme="dark"] .btn-dark{background:var(--blue-2)}
   .page{padding-bottom:32px}
   #toast{bottom:32px}
   /* 홈: 왼쪽 소개 카드 고정 + 오른쪽 내용 */
-  #page-home.active{display:grid;grid-template-columns:minmax(340px,420px) 1fr;grid-template-rows:max-content max-content;align-content:start;align-items:start;gap:0 12px;padding:0 8px 32px}
-  #page-home .hero{grid-column:1;grid-row:1;margin:16px 0 0 8px}
-  #page-home #home-left{grid-column:1;grid-row:2;padding:0 0 0 8px}
-  #page-home #home-body{grid-column:2;grid-row:1 / span 2;padding:0 8px 0 0}
+  /* 왼쪽: 소개 · 창립기념일 · 즐겨찾기 / 오른쪽: 차트 · 분과 · 회장단(2열 소형) */
+  #page-home.active{display:grid;grid-template-columns:minmax(340px,400px) 1fr;grid-template-rows:max-content 1fr;align-content:start;align-items:start;gap:0 12px;padding:0 8px 32px}
+  #page-home #home-col-l{display:block;grid-column:1;grid-row:1 / span 2}
+  #page-home .hero{margin:16px 0 0 8px}
+  #page-home #home-left{padding:0 0 0 8px}
+  #page-home #home-body{grid-column:2;grid-row:1;padding:0 8px 0 0}
+  #page-home #home-lead-wrap{grid-column:2;grid-row:2;padding:0 8px 0 0}
+  #page-home #home-body .chart-wrap{padding-top:10px;padding-bottom:10px}
+  #page-home #home-body .dc{padding-top:8px;padding-bottom:8px;margin-bottom:6px}
+  #home-lead-wrap .stitle{margin:12px 0 8px}
+  #home-leaders{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+  #home-leaders .lr{padding:6px 8px;gap:8px;margin-bottom:5px}
+  #home-leaders .lr .av-s{width:32px;height:32px}
+  #home-leaders .lr .lb b{font-size:var(--fs-sm);line-height:1.25;overflow-wrap:anywhere}
+  #home-leaders .lr .lb span{font-size:var(--fs-xs)}
+  #home-leaders .lr .rt{gap:2px}
+  #home-leaders .lr .tel-link{font-size:var(--fs-xs)}
+  #home-leaders .lr .ph-s{width:34px;height:40px;border-radius:8px}
   /* 목록 · 회칙 · 상세 · 더보기는 읽기 좋은 폭으로 */
   #page-detail>*,#page-rules>*,#page-more>*{max-width:780px;margin-left:auto;margin-right:auto}
   #page-detail .p16,#page-rules .p16,#page-more .p16{width:100%}
