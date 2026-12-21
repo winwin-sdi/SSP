@@ -696,3 +696,6 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 
 /* 지도 카드 위쪽 여백 축소 (PC) */
 @media (min-width:1024px){ #page-home .map-card{align-items:flex-start;padding-top:10px} #page-home .mp-svg{flex:0 0 58%;width:58%;max-width:300px} #page-home .mp-side,#page-home .mp-list{align-self:center} }
+
+/* 지도 버블 지역명 */
+.mp-b text.mp-rn{font-size:8.5px;font-weight:600;fill:var(--dim);paint-order:stroke;stroke:var(--tint);stroke-width:2.5px;stroke-linejoin:round}

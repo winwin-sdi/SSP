@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211752',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211819',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -538,13 +538,18 @@ function regionStats(){
 /* 원 하나를 분과 구성 비율의 링으로 그림 (회원사가 많은 지역은 구성이 한눈에 보임) */
 function ringBubble(r,cx,cy,o,extra){
   const rad=6.5+2*Math.sqrt(o.n),sw=4.2,rm=rad-sw/2,C=2*Math.PI*rm;
+  /* 지역명 위치: 기본은 원 아래, 겹치는 곳만 위(t)·오른쪽(r) */
+  const side=({'서울':'t','경북':'t','경기':'r','대구':'r'})[r]||'b';
+  let lx=cx,ly=+(cy+rad+10).toFixed(1),la='middle';
+  if(side==='t') ly=+(cy-rad-3).toFixed(1);
+  if(side==='r'){lx=+(cx+rad+2).toFixed(1);ly=+(cy+3).toFixed(1);la='start';}
   let off=0;
   const arcs=DIVS.filter(d=>o.div[d.name]).map(d=>{
     const len=o.div[d.name]/o.n*C;
     const s=`<circle class="${d.cls}" cx="${cx}" cy="${cy}" r="${rm.toFixed(2)}" fill="none" stroke-width="${sw}" stroke-dasharray="${len.toFixed(2)} ${(C-len).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 ${cx} ${cy})" style="stroke:var(--solid)"/>`;
     off+=len;return s;
   }).join('');
-  return `<g class="mp-b${extra||''}" data-act="map-region" data-v="${r}" role="button" tabindex="0" aria-label="${r} ${o.n}개사 보기"><circle class="mp-bg" cx="${cx}" cy="${cy}" r="${rad.toFixed(1)}"/>${arcs}<text x="${cx}" y="${(cy+4.6).toFixed(1)}" text-anchor="middle">${o.n}</text></g>`;
+  return `<g class="mp-b${extra||''}" data-act="map-region" data-v="${r}" role="button" tabindex="0" aria-label="${r} ${o.n}개사 보기"><circle class="mp-bg" cx="${cx}" cy="${cy}" r="${rad.toFixed(1)}"/>${arcs}<text x="${cx}" y="${(cy+4.6).toFixed(1)}" text-anchor="middle">${o.n}</text><text class="mp-rn" x="${lx}" y="${ly}" text-anchor="${la}">${r}</text></g>`;
 }
 function renderMap(){
   const el=$('#home-map');if(!el) return;
