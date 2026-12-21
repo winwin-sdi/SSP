@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612211819',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612211835',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -444,7 +444,7 @@ function renderNewsHome(){
   const N=5,list=S.newsAll?all.slice(0,20):all.slice(0,N);
   const md=d=>{const a=String(d||'').split('-');return a.length>2?(+a[1])+'.'+(+a[2]):'';};
   const more=all.length>3?`<button class="up-more" data-act="news-more" aria-expanded="${S.newsAll}">${S.newsAll?'접기':'뉴스 더 보기'}</button>`:'';
-  el.innerHTML=`<div class="stitle">회원사 뉴스<small>${S.newsAt?esc(S.newsAt.slice(0,10))+' 갱신':'최근 기사'}</small></div>`
+  el.innerHTML=`<div class="stitle">회원사 뉴스<small>${S.newsAt?esc(S.newsAt.slice(0,16))+' 갱신':'최근 기사'}</small></div>`
     +`<div class="news-list${S.newsAll?' all':''}">`+list.map(n=>`<a class="news-row" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(n.title)}</b><span>${esc(shortName(n.company))}${n.source?' · '+esc(n.source):''} · ${md(n.date)}</span></a>`).join('')+`</div>`+more;
 }
 /* ════ 홈 ════ */

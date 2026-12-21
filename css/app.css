@@ -707,3 +707,12 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 /* PC 글자 크기 축소 (사용자가 더보기에서 고른 크기 설정은 그대로 우선 적용) */
 @media (min-width:768px){ html{font-size:100%} }
 @media (min-width:1024px){ html{font-size:93.75%} }
+
+/* 홈(PC): 왼쪽·오른쪽 사이 그라데이션 경계선 */
+@media (min-width:1024px){
+  #page-home #home-col-r{position:relative}
+  #page-home{column-gap:24px !important}
+  #page-home #home-col-r::before{content:"";position:absolute;left:-13px;top:18px;bottom:8px;width:2px;border-radius:2px;pointer-events:none;
+    background:linear-gradient(to bottom,transparent 0,color-mix(in srgb,var(--accent) 40%,var(--border)) 14%,color-mix(in srgb,var(--accent) 16%,var(--border)) 50%,color-mix(in srgb,var(--accent) 40%,var(--border)) 86%,transparent 100%);
+    box-shadow:0 0 10px color-mix(in srgb,var(--accent) 14%,transparent)}
+}
