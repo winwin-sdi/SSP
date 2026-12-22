@@ -930,3 +930,8 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   #page-home .hero .hst{margin-left:20px}
   #page-home .hero .hdv{gap:10px}
 }
+/* 전체 회원사 카드: 황금색 테두리 제거 → 다른 카드와 같은 테두리, 배경만 살짝 더 밝게 */
+@media (min-width:1024px){
+  #page-home .hero .hsc.big{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22)}
+  #page-home .hero .hsc.big .sl{color:rgba(255,255,255,.9)}
+}
