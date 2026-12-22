@@ -1004,3 +1004,7 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 /* 홈 탭: 벌집 제거, 선택 탭은 남색 그라데이션만 */
 .htabs{background-image:none}
 .htabs button.on,.htabs button.on:hover{background-color:#1B2A63;background-image:linear-gradient(155deg,#1B2A63 0%,#2B4399 100%);background-size:auto;background-position:0 0;background-repeat:no-repeat}
+
+/* 홈 탭 사이 구분선 (선택된 탭 양옆에서는 숨김) */
+.htabs button+button::before{content:"";position:absolute;left:-3.5px;top:26%;bottom:26%;width:1px;background:#C9CFDD;pointer-events:none}
+.htabs button.on::before,.htabs button.on+button::before{display:none}
