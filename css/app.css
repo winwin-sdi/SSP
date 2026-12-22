@@ -935,3 +935,10 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   #page-home .hero .hsc.big{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22)}
   #page-home .hero .hsc.big .sl{color:rgba(255,255,255,.9)}
 }
+/* 요약 카드 맨 위 황금색 가는 선 제거 */
+.hero::after{content:none !important}
+/* 회장단: 회장 카드도 다른 카드와 같은 흰색 바탕·테두리로 통일 */
+.lr.chair{background:var(--surface);border-color:var(--border);box-shadow:none}
+.lr.chair .av{--dbg:var(--dbg-default,var(--surface2));--dbr:var(--border);--ac:var(--accent)}
+/* 회장단 직책 표시(회장·감사 등)를 부회장·총무와 같은 회색 계열로 통일 (분과장은 분과 색 유지) */
+#home-leaders .pill-gold,#home-leaders .pill-red,#home-leaders .pill-blue{background:var(--slate-bg);color:var(--slate);border:0}
