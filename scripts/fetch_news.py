@@ -16,6 +16,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -35,6 +36,8 @@ KST = timezone(timedelta(hours=9))
 DAYS = 90          # 최근 며칠 이내 기사만
 PER_COMPANY = 3    # 회사당 최대 건수
 TOTAL = 150        # 전체 최대 건수
+REQUEST_GAP = 1.8  # 회사별 검색 사이 대기(초) · 너무 빠르면 구글이 429로 막음
+RETRY_WAITS = [10, 25, 45]   # 429 등으로 실패했을 때 다시 시도하기 전 대기(초)
 
 DEFAULT_FILTER = {
     "competitors": [
@@ -89,8 +92,20 @@ def fetch(q):
         {"q": q, "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
     )
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (SSP-news-bot)"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return ET.fromstring(r.read())
+    # 429(요청 과다)·일시적 서버 오류는 잠시 쉬었다가 다시 시도 (최대 3번 재시도)
+    for wait in RETRY_WAITS + [None]:
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return ET.fromstring(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or wait is None:
+                raise
+            print("  (HTTP %d · %d초 후 재시도)" % (e.code, wait))
+            time.sleep(wait)
+        except (urllib.error.URLError, TimeoutError):
+            if wait is None:
+                raise
+            time.sleep(wait)
 
 
 def main():
@@ -107,6 +122,7 @@ def main():
     seen, mail_seen = set(), set()
     all_seen, mail_all_seen = [], []
     ok, fail = 0, 0
+    failed_ids = set()   # 끝까지 검색에 실패한 회원사 (이전 기사를 그대로 유지)
 
     for m in data["members"]:
         if m.get("news") is False:
@@ -120,6 +136,7 @@ def main():
             ok += 1
         except Exception as e:
             fail += 1
+            failed_ids.add(m["id"])
             print("실패:", name, e)
             continue
         got, mail_got = 0, 0
@@ -178,12 +195,29 @@ def main():
                     got += 1
             if got >= PER_COMPANY and mail_got >= PER_COMPANY:
                 break
-        time.sleep(1.0)
+        time.sleep(REQUEST_GAP)
 
     print("검색 성공 %d · 실패 %d · 수집 %d건" % (ok, fail, len(items)))
     if ok == 0:  # 전부 실패하면 기존 파일을 지우지 않음
         print("모든 검색이 실패해 기존 news.json 을 유지합니다.")
         return 1
+    # 검색에 실패한 회사는 이전 news.json 의 기사를 그대로 가져와 화면에서 사라지지 않게 함
+    if failed_ids and OUT.exists():
+        try:
+            old = json.loads(OUT.read_text(encoding="utf-8")).get("items", [])
+        except Exception:
+            old = []
+        kept = 0
+        for o in old:
+            if o.get("id") in failed_ids:
+                try:
+                    o["ts"] = int(datetime.strptime(o["date"], "%Y-%m-%d").replace(tzinfo=KST).timestamp())
+                except Exception:
+                    continue
+                items.append(dict(o))
+                mail_items.append(dict(o))
+                kept += 1
+        print("검색 실패 회사 %d곳의 이전 기사 %d건을 유지했습니다." % (len(failed_ids), kept))
     updated = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
     for lst, path in ((items, OUT), (mail_items, MAIL_OUT)):
         lst.sort(key=lambda x: x["ts"], reverse=True)
