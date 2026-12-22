@@ -23,6 +23,8 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+from news_dedupe import is_dup
+
 ROOT = Path(__file__).resolve().parent.parent
 MEMBERS = ROOT / "data" / "members.json"
 FILTER = ROOT / "data" / "news_filter.json"
@@ -99,7 +101,7 @@ def main():
     data = json.loads(MEMBERS.read_text(encoding="utf-8"))
     names = [short(x["company"]) for x in data["members"] if len(short(x["company"])) >= 3]
     since = datetime.now(KST) - timedelta(days=DAYS)
-    items, seen, ok, fail = [], set(), 0, 0
+    items, seen, all_seen, ok, fail = [], set(), [], 0, 0
 
     for m in data["members"]:
         if m.get("news") is False:
@@ -152,11 +154,17 @@ def main():
             if key in seen:
                 continue
             seen.add(key)
-            items.append({
+            item = {
                 "id": m["id"], "company": m["company"], "title": title,
                 "source": (urllib.parse.urlparse(source).hostname or source) if source.startswith("http") else source,
                 "date": dt.strftime("%Y-%m-%d"), "ts": int(dt.timestamp()), "link": link,
-            })
+            }
+            # 같은 사건을 제목만 다르게 쓴 기사는 한 건만 (이미 뺀 기사와도 비교)
+            dup = any(is_dup(item, o) for o in all_seen)
+            all_seen.append(item)
+            if dup:
+                continue
+            items.append(item)
             got += 1
             if got >= PER_COMPANY:
                 break

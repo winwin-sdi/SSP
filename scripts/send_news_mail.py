@@ -25,8 +25,10 @@ import sys
 from datetime import datetime, timedelta, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
-from difflib import SequenceMatcher\nfrom html import escape
+from html import escape
 from pathlib import Path
+
+from news_dedupe import is_dup
 
 KST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
@@ -57,18 +59,24 @@ def load_sent():
     return []
 
 
-def norm_title(item):\n    return re.sub(r"\W+", "", item.get("title", "")).lower()\n\n\ndef is_dup(a, b):\n    """같은 기사 판정: 링크 동일 / 제목 앞부분 동일 / 제목이 매우 유사"""\n    if a.get("link") == b.get("link"):\n        return True\n    ta, tb = norm_title(a), norm_title(b)\n    if not ta or not tb:\n        return False\n    if ta[:40] == tb[:40] or ta in tb or tb in ta:\n        return True\n    return SequenceMatcher(None, ta, tb).ratio() >= 0.8\n\n\ndef pick_items(news_items, sent_keys, test_mode):
+def pick_items(news_items, sent_keys, test_mode):
     since = (datetime.now(KST) - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%d")
     done = set(sent_keys)
     picked = []
+    seen = []
     for it in news_items:
         if not str(it.get("link", "")).startswith("http"):
             continue
         if it.get("date", "") < since:
             continue
         if not test_mode and key_of(it) in done:
+            seen.append(it)                    # 이미 보낸 기사도 비교 대상 (다른 언론사의 같은 소식 재발송 방지)
             continue
-        if any(is_dup(it, p) for p in picked):   # 중복 기사는 한 건만\n            continue\n        picked.append(it)
+        dup = any(is_dup(it, s) for s in seen)  # 같은 사건의 중복 기사는 한 건만
+        seen.append(it)                         # 뺀 기사도 비교 대상에 남김
+        if dup:
+            continue
+        picked.append(it)
     return picked[:MAX_ITEMS]
 
 
