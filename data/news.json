@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 15:27",
+ "updated": "2026-12-22 15:33",
  "items": [
   {
    "id": "m06",
@@ -72,14 +72,6 @@
    "source": "비즈니스포스트",
    "date": "2026-12-17",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xN0NZVmlXYlR0cnphX1NPWlJjR0lJVHBTZHNneUJsVzRrU1FVa3kzVXRkU2ZIZXhGNXRXSkVJZXFoV2FzcGJxMmNvcFVEcFZTTlNHbDk5TnhfbDVRZ21QNmZpTW5uTHJlbWllcjRwR25xSVE?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "SFA넥셀 새 수장에 김성현 전 LG화학 전무…\"신사업 속도\"",
-   "source": "한국경제",
-   "date": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY19odmhlelRZZnc1UWpfU0MxYmlhbnlCNFpGVVpiN2o4STRBZkYzRVZzS1JKTmlhMDBfM1VCMUhIb3BDZDk2MWJzZ085bWpEWTRFRVF6S0JjQQ?oc=5"
   },
   {
    "id": "m13",
@@ -194,14 +186,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
   },
   {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
-   "source": "technovalue.com",
-   "date": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
-  },
-  {
    "id": "m11",
    "company": "솔브레인(주)",
    "title": "[포토] 솔브레인 나눔재단, 공주 취약계층에 김장김치 880박스 전달",
@@ -228,10 +212,10 @@
   {
    "id": "m45",
    "company": "(주)아이티엠반도체",
-   "title": "아이티엠반도체 \"종속회사에 335억원 출자\"",
-   "source": "연합뉴스",
-   "date": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJWC1TWDNWdld5QkFHcHloY3ZxNDFNR0VqR0pGM09JSWJEYUFVQ3dwdkgwMEl3c3l3M1ZGTTNhV3gtaEVXbHZLcXFvMkZFRkt0TnBDZU81c3RrWEHSAWBBVV95cUxQazhQOU5vOUVIblNiU1JfaFB5cEo0NndFWmtBbGNXN05uQlpzeWVOQU45UjRBVmVxbTlhV3lUZVZXSndwbkFodTR2Z2Z3T1A2QXFoanV3cDhodXRpdFFnSVg?oc=5"
+   "title": "아이티엠반도체 룰루랄라… 태성·하나기술까지 전자장비주 러브콜 봇물",
+   "source": "핀포인트뉴스",
+   "date": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oWjVHQnFzZEJhOW8yVHM4eVVyNDZiS19fUm5ZZnNTOEU2bXNyM1BNaE5VSjVYTncweEFtNm5fa1hCeU9Qd1FfXzR0eUwxVTU0SVJ5V1dkZW1XeXlBNlJoZ21WSVBzcEtEOVRVblJJR0pDbkXSAXdBVV95cUxOUjFSQ3FjRDhaYVo0dHRIUGRwNm94SFVXTVpOZ0Z5b2t3eFNId3MwaDNvX1RHV3JjbnFXZ1c0bkFWaDIyMl9SZmJBR2hsOWpSek5tbnVkdVRsakptNlZpWllTWm5VYjBWbzFEdW9tb1hDNnJsUHFuZw?oc=5"
   },
   {
    "id": "m45",
@@ -402,22 +386,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jWm42aXVBZEFHZ1dVTTFqZU9CUlliNldiMGF4OXh4UVJtQ28zUFg0MzJ0ZnZ3UVI2U0VzMUxKSUlRY0NrMFVFSjBxS2lqakt3TmdLM0V6MU1wZ2xpSkxwaUgtM24wQQ?oc=5"
   },
   {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템, 매출 1조 돌파…영업익 흑자전환",
-   "source": "디일렉",
-   "date": "2026-11-16",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "SFA넥셀 3분기 매출 33% 감소...순손실 전환",
-   "source": "Tbc.co.kr",
-   "date": "2026-11-13",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQblQyOG9ONlpuTmdWN3FZUGMwRlE5N1NvbWc5UDFKTXdDZDdocDRqZGVQZFlERkN1UGQ0TFlwc0xOZkJVRjhkR1U0bzFYdWRSTjJFS0FxemdSUkRYQjBuR0JCdU92Z0RpSGh2Ql9STU1FVXBKZkVfWFpscmVRTUZoU3ZDMzE3dw?oc=5"
-  },
-  {
    "id": "m17",
    "company": "(주)켐트로스",
    "title": "켐트로스, 반도체 소재 매출 185% 급증…3분기 최대 실적",
@@ -456,14 +424,6 @@
    "source": "데일리바이트",
    "date": "2026-11-10",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVko2ZG1MZ2g5ZnF1bDVlOGp5XzBzbG93V3AwZlNSMHhPWXNBZFREYkVFa1I3S2FmZGZPd1E5OTMwWmFwQ0xlU2tXdHk4ZTRZbFJnS1ZOaTdwdk9yUkVwSHFsNHNoaDVzMFQyRVp2Q1RWaU5Mb0xiVmhUemxBM3NuUm9HUzVaUkZySE9NSEppcW9kNi1HcHc?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템, 계열사 운영자금 600억 조달… 베트남 법인 재무 악화 맞물려 주목",
-   "source": "뉴스토마토",
-   "date": "2026-11-10",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10S1ZvTGlsd2VrSHViMEMwTVpWTkZBR2ZVYmNWVmtqdEdfOUtPLU9iZVdCRjJpQ3BZdE53ampNZDV3N0R3TkdaNkNucXhGSVR6MWRvWjNkUzNWT194MnFQNA?oc=5"
   },
   {
    "id": "m17",
@@ -562,6 +522,14 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYTkNLSmNNUHdZV0s5TTN2OFNjcWUwVFdBbDdpd1loRWJtTTNWVXBBSjNZVzJza05fTzNMa3d2TWxUdzhPVkVJYkY2Rmp3elJpS2pKWkJOdXFZNGN1SVljVmoybHdudjV0T0E?oc=5"
   },
   {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
+   "source": "머니투데이",
+   "date": "2026-10-26",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
+  },
+  {
    "id": "m49",
    "company": "(주)파인엠텍",
    "title": "아이폰 듀오 품질 논란에...파인엠텍 \"당사 부품, 결함과 무관\"",
@@ -578,6 +546,14 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUh4YUY0X2t0WV9UNWRBUG1xbUUwRl9pdTRJYzBsZTdBZnVhLUgwY0lKcUJlSzdzUWNqamNxMElTR3o2MWRjUko3d0s1dGxnNW9nSW13Q1VWSmIybHRDQmxyb1ZJUnlGVm94aV9fUEhUbUNfeUFJM28wOUI3c0lJVlU2Mm1iUQ?oc=5"
   },
   {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "[데스크가 만났습니다]이갑수 이노메트리 대표, “안 보이는 내부를 본다…배터리 넘어 반도체까지”",
+   "source": "전자신문",
+   "date": "2026-10-20",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJUjlhS2p4TXQ1NWRMU3JlbGNxM0htdjN6LUZOV2ROTWVjRTRPeksxeWxvdHNza2M0c3h5a0Q3YVhnOF9XSVBIZVVjeXJjdw?oc=5"
+  },
+  {
    "id": "m04",
    "company": "동원시스템즈(주)",
    "title": "동원시스템즈, 험난한 밸류업…신사업 육성 속도전",
@@ -592,6 +568,14 @@
    "source": "한국경제",
    "date": "2026-10-14",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52SE5oWEh5X1hwVmZEUXFqLTRzeTItUUw5dDJRQ2NQd05scVg0TE1JSUVTdXlqZE1MV3lMT2x2cWpmQk5mVTVqdWxPR3dMLXV2eUZrYlAxd1dpZw?oc=5"
+  },
+  {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "“보이지 않는 배터리 결함 잡는다” 이노메트리, 검사 장비 첨단기지로 도약",
+   "source": "전기신문",
+   "date": "2026-10-14",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11ZHFIR21GcWdxRjJwTmJtU2JBdE13ck9NcXFvclZqeHJEajhZS1JoeWdRMWpzaEVDZmtGMEZubVlUV3l3cGswQUc5UjhLM21jVDMzLUtSdE5IWFBjZVZ0SnFHQkJGTkE1eDR4cNIBcEFVX3lxTFAzWGlCbm9kN3duU1pmLXJ5TThpTDFmSHZmNy1iejdSUUxVWGt3ZzVZT05uMFRxUlBhOVFXWmZ4X0MydERobEFMNHprYkhvVEVjZXZRMWZpRkt1NzM4VDFGamxmSWFtQVhRVEJaUlJsTWc?oc=5"
   },
   {
    "id": "m31",
@@ -640,14 +624,6 @@
    "source": "전자신문",
    "date": "2026-10-02",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CdEZrUGJoU1NFVmwzdG9rVVg3ZkN4X3EzTGRjcktCc2JNTW45cGthcGtocXNJbWlZV2hoRkNIT2NqbHJuZDFJSHlWcGNfdw?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "[더벨]서진시스템, \"비핵심 부문 사업 중단, 포트폴리오 재편\"",
-   "source": "머니투데이",
-   "date": "2026-09-30",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nUjZja1YyVWlTVTVzclgxeUNoMk05VVE2QkRpUzZWU01JUFktNzZSaG4tbVpyLXhDSHczM3dQa05rMUQ2OWpzWDZMZGlXbWRjQ2NfaHZGczJmZzBUMmpueFlqV0l4a19N0gFuQVVfeXFMTW5meHpRSHNFQTFoZTk0b1VqU2NQRkx5aGpmNTgxYTZyRl9hOEtwRE1oUUg2RzhpZVBHc0U0YXdHQ0FrQmhtelNNZ0ZXTUVnRDZlX3J5dWpjOVdZM19JZmxWMzBIRE5id1JEQ1RPMWc?oc=5"
   }
  ]
 }
