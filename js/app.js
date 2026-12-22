@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612221404',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612221811',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -454,7 +454,7 @@ function renderHome(){
   $('#home-body').innerHTML='';
   const hd=$('#hero-div');
   if(hd) hd.innerHTML=`<div class="hbar" aria-hidden="true">${counts.map(c=>`<i class="${c.d.cls}" style="flex:${c.n||0}"></i>`).join('')}</div>`
-    +`<div class="hdv">${counts.map(c=>`<button class="hdi ${c.d.cls}" style="flex:${c.n||1}" data-act="goto-div" data-v="${c.d.name}" aria-label="${c.d.name} 분과 ${c.n}개사 보기"><span class="hdn"><span class="hdd"></span>${c.d.name}</span><b>${c.n}<small>개사</small></b></button>`).join('')}</div>`;
+    +`<div class="hdv">${counts.map(c=>`<button class="hdi ${c.d.cls}" style="flex:${c.n||1}" data-act="goto-div" data-v="${c.d.name}" aria-label="${c.d.name} 분과 ${c.n}개사 보기"><span class="hdn"><span class="hdd"></span>${c.d.name}</span><b id="cnt-div-${c.d.cls}">${c.n}<small>개사</small></b></button>`).join('')}</div>`;
   $('#home-top').innerHTML=`<div id="home-install"></div><div id="home-notice"></div>`;
   $('#home-left').innerHTML=`
     <div id="home-up"></div>
@@ -578,9 +578,12 @@ function renderDirMap(){
   </div>`;
 }function animateHome(){
   const total=S.members.length;
-  const targets=[['cnt-company',total,'개사']];
+  const targets=[['cnt-company',total,'개사','span']];
+  document.querySelectorAll('#hero-div .hdi b[id^="cnt-div-"]').forEach(b=>{
+    targets.push([b.id,parseInt(b.textContent,10)||0,'개사','small']);
+  });
   const setCounts=p=>{
-    targets.forEach(t=>{const el=document.getElementById(t[0]);if(el) el.innerHTML=Math.round(t[1]*p)+'<span>'+t[2]+'</span>';});
+    targets.forEach(t=>{const el=document.getElementById(t[0]);if(el) el.innerHTML=Math.round(t[1]*p)+'<'+t[3]+'>'+t[2]+'</'+t[3]+'>';});
   };
   if(reduceMotion()){setCounts(1);return;}
   const t0=performance.now(),dur=1100;
