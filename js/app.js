@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612221811',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612221820',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -491,6 +491,19 @@ function renderFavs(){
     </button>`).join('');
 }
 function renderLeaders(){
+  const pg=$('#page-home'),mem=S.homeTab==='members';
+  if(pg) pg.classList.toggle('home-mem',mem);
+  document.querySelectorAll('.htabs [data-act="home-tab"]').forEach(b=>{const on=b.dataset.v===(mem?'members':'leaders');b.classList.toggle('on',on);b.setAttribute('aria-selected',on);});
+  const hc=$('#htab-cnt');if(hc) hc.textContent=S.members.length;
+  if(mem){
+    $('#home-leaders').innerHTML=S.members.slice().sort((a,b)=>nameKey(a.company).localeCompare(nameKey(b.company),'ko')).map(m=>
+      `<div class="lr ${m.dv.cls}" role="button" tabindex="0" data-act="open" data-id="${m.id}" data-from="home" aria-label="${esc(m.company)} 상세 보기">
+      ${avatar(m,'s')}
+      <div class="lc"><b class="fit1">${esc(m.company)}</b><div class="lm"><span class="ln">${esc(m.ceo||'')}</span><span class="pill pill-div ${m.dv.cls}">${esc(m.dv.name)}</span>${m.tel?`<span class="tel-link" role="link" tabindex="0" data-act="call" data-v="${esc(m.tel)}">${esc(m.tel)}</span>`:''}</div></div>
+      ${photoThumb(m)}
+    </div>`).join('');
+    return;
+  }
   $('#home-leaders').innerHTML=S.leaders.map(l=>{
     const m=l.m;
     const act=m?` role="button" tabindex="0" data-act="open" data-id="${m.id}" data-from="home" aria-label="${esc(l.company)} 상세 보기"`:'';
@@ -1097,6 +1110,7 @@ const ACT={
   'hsearch':()=>{showTab('dir');setTimeout(()=>{const i=$('#si');if(i)i.focus();},120);},
   'up-more':()=>{S.upAll=!S.upAll;renderUpcoming();refit();},
   'news-more':()=>{S.newsAll=!S.newsAll;renderNewsHome();},
+  'home-tab':t=>{S.homeTab=t.dataset.v==='members'?'members':'leaders';renderLeaders();refit();},
   'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,

@@ -942,3 +942,13 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 .lr.chair .av{--dbg:var(--dbg-default,var(--surface2));--dbr:var(--border);--ac:var(--accent)}
 /* 회장단 직책 표시(회장·감사 등)를 부회장·총무와 같은 회색 계열로 통일 (분과장은 분과 색 유지) */
 #home-leaders .pill-gold,#home-leaders .pill-red,#home-leaders .pill-blue{background:var(--slate-bg);color:var(--slate);border:0}
+
+/* 홈 오른쪽: 회장단 / 회원사 탭 */
+.htabs{display:flex;gap:6px;margin:12px 0 10px;border-bottom:1px solid var(--border)}
+.htabs button{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:6px 4px 8px;margin-right:14px;font:inherit;font-size:var(--fs-md);font-weight:700;color:var(--dim);cursor:pointer}
+.htabs button small{font-size:var(--fs-xs);font-weight:600;color:var(--dim);margin-left:2px}
+.htabs button.on{color:var(--text);border-bottom-color:var(--navy,#1B2A63)}
+#page-home.home-mem #home-news{display:none}
+@media (min-width:1024px){ #page-home #home-lead-wrap .htabs{margin-top:16px} }
+@media (min-width:1024px){#home-leaders{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
+#home-leaders .lr .lm .pill{white-space:nowrap}
