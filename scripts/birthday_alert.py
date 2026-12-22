@@ -45,6 +45,7 @@ def build_mail(company, name, title, years):
     today_kr = f"{now.year}년 {now.month}월 {now.day}일 ({WEEK[now.weekday()]})"
     p = 'style="margin:0 0 22px 0;font-size:17px;color:#1E2433;line-height:1.9;letter-spacing:-.2px;word-break:keep-all"'
     preheader = f"{company} 창립 {years}주년을 축하드립니다"
+    hive = escape(APP_URL.rstrip("/") + "/img/hive-tile.png")   # 헤더 벌집 무늬 (수첩 사이트의 이미지, 안 보이면 남색 그라데이션만)
     wm = escape(APP_URL.rstrip("/") + "/img/anniv-watermark.png")   # 본문 뒤 연한 인장 (수첩 사이트에 올린 이미지를 불러옴, 안 보이면 흰 배경)
     html = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -58,7 +59,7 @@ def build_mail(company, name, title, years):
 <tr><td align="center" style="padding:28px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;border-radius:14px;overflow:hidden;font-family:{FONT}">
 
-  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(160deg,#141F4D,#27408F);padding:30px 28px 30px 32px">
+  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(160deg,#141F4D,#27408F);padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:30px 28px 30px 32px;background-image:url('{hive}');background-repeat:repeat;background-size:28px 49px">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
       <td valign="middle" style="padding-right:12px">
         <div style="font-size:11px;letter-spacing:2px;color:#E3C98E;font-weight:700;line-height:1.5">SAMSUNG SDI<br>PARTNERS ASSOCIATION</div>
@@ -68,15 +69,15 @@ def build_mail(company, name, title, years):
         <div style="font-size:13px;color:#9FACD6;margin-top:8px;line-height:1.6">{escape(today_kr)}</div>
       </td>
 
-    </tr></table>
+    </tr></table>  </td></tr></table>
   </td></tr>
   <tr><td height="3" style="height:3px;line-height:3px;font-size:1px;background:#B08D4C">&nbsp;</td></tr>
 
   <tr><td bgcolor="#FFFFFF" style="padding:32px 36px 8px 36px;background-color:#FFFFFF;background-image:url('{wm}');background-repeat:no-repeat;background-position:center 55%;background-size:260px 260px">
-    <p style="margin:0 0 22px 0;font-size:19px;font-weight:800;color:{NAVY};letter-spacing:-.3px;line-height:1.6;word-break:keep-all">{n}, 안녕하세요.<br>SSP 협의회입니다.</p>
-    <p {p}>오늘 귀사의 창립 <strong style="color:{NAVY}">{years}주년</strong>을<br>진심으로 축하드립니다.</p>
-    <p {p}>삼성SDI의 협력사로서<br>변함없이 함께해 주신 덕분에<br>SSP 회원사 모두가 든든했습니다.<br>깊이 감사드립니다.</p>
-    <p {p}>앞으로도 건강하시고,<br>귀사의 발전을 늘 응원하겠습니다.</p>
+    <p {p}>{n}께,</p>
+    <p {p}>창립 <strong style="color:{NAVY}">{years}주년</strong>을 진심으로 축하드립니다.</p>
+    <p {p}>삼성SDI의 협력사로 함께해 주셔서 감사합니다.<br>덕분에 SDI와 SSP 회원사 모두가<br>든든했습니다.</p>
+    <p {p}>귀사의 다음 걸음은 어떤 모습일지<br>벌써부터 기대됩니다.<br>늘 응원합니다.</p>
   </td></tr>
 
   <tr><td style="padding:8px 36px 0 36px">
@@ -98,10 +99,10 @@ def build_mail(company, name, title, years):
 </td></tr></table>
 </body></html>"""
     text = (
-        f"{title_name}, 안녕하세요.\nSSP 협의회입니다.\n\n"
-        f"오늘 귀사의 창립 {years}주년을\n진심으로 축하드립니다.\n\n"
-        f"삼성SDI의 협력사로서\n변함없이 함께해 주신 덕분에\nSSP 회원사 모두가 든든했습니다.\n깊이 감사드립니다.\n\n"
-        "앞으로도 건강하시고,\n귀사의 발전을 늘 응원하겠습니다.\n\n"
+        f"{title_name}께,\n\n"
+        f"창립 {years}주년을 진심으로 축하드립니다.\n\n"
+        "삼성SDI의 협력사로 함께해 주셔서 감사합니다.\n덕분에 SDI와 SSP 회원사 모두가\n든든했습니다.\n\n"
+        "귀사의 다음 걸음은 어떤 모습일지\n벌써부터 기대됩니다.\n늘 응원합니다.\n\n"
         f"제12기 SSP 드림\n{APP_URL}\n"
     )
     return html, text

@@ -105,6 +105,7 @@ WEEK = ["월", "화", "수", "목", "금", "토", "일"]
 
 def build_mail(items, updated):
     app = escape(APP_URL)
+    hive = escape(APP_URL.rstrip("/") + "/img/hive-tile.png")   # 헤더 벌집 무늬 (수첩 사이트의 이미지, 안 보이면 남색 그라데이션만)
     by_company = {}
     for it in items:
         by_company.setdefault(it["company"], []).append(it)
@@ -150,7 +151,7 @@ def build_mail(items, updated):
 <tr><td align="center" style="padding:28px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;border-radius:14px;overflow:hidden;font-family:{FONT}">
 
-  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(160deg,#141F4D,#27408F);padding:30px 28px 30px 32px">
+  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(160deg,#141F4D,#27408F);padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:30px 28px 30px 32px;background-image:url('{hive}');background-repeat:repeat;background-size:28px 49px">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
       <td valign="middle" style="padding-right:12px">
         <div style="font-size:11px;letter-spacing:2px;color:#E3C98E;font-weight:700;line-height:1.5">SAMSUNG SDI<br>PARTNERS ASSOCIATION</div>
@@ -171,7 +172,7 @@ def build_mail(items, updated):
           </td>
         </tr></table>
       </td>
-    </tr></table>
+    </tr></table>  </td></tr></table>
   </td></tr>
   <tr><td height="3" style="height:3px;line-height:3px;font-size:1px;background:#B08D4C">&nbsp;</td></tr>
 
