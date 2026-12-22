@@ -25,7 +25,6 @@ from pathlib import Path
 KST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "members.json"
-
 APP_URL = os.environ.get("APP_URL", "https://winwin-sdi.github.io/SSP/").strip()
 ADMINS = [a.strip() for a in os.environ.get("ADMIN_EMAILS", "").split(",") if a.strip()]
 TEST_EMAIL = os.environ.get("TEST_EMAIL", "").strip()
@@ -33,37 +32,77 @@ DRY_RUN = os.environ.get("DRY_RUN", "").strip() == "1"
 TEST_SAMPLE_COMPANY = "(주)서진시스템"
 
 
+NAVY = "#1B2A63"   # 회원사 뉴스 메일(send_news_mail.py)과 같은 색·글꼴
+FONT = "'Pretendard','Pretendard Variable','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',-apple-system,'Segoe UI',Arial,sans-serif"
+WEEK = ["월", "화", "수", "목", "금", "토", "일"]
+
+
 def build_mail(company, name, title, years):
     title_name = f"{name} {title}님"
-    c, n, t = escape(company), escape(title_name), escape(title)
+    c, n = escape(company), escape(title_name)
     app = escape(APP_URL)
-    html = f"""<div style="font-family:sans-serif;max-width:520px;margin:0 auto">
-  <div style="background:linear-gradient(160deg,#0a1628,#1428A0);border-radius:16px;padding:20px 20px;text-align:center;margin-bottom:12px">
-    <div style="font-size:11px;letter-spacing:3px;color:rgba(255,255,255,.55);margin-bottom:10px;font-weight:500;white-space:nowrap">SAMSUNG SDI PARTNERS ASSOCIATION</div>
-    <div style="width:40px;height:1px;background:rgba(255,255,255,.3);margin:0 auto 14px"></div>
-    <div style="font-size:26px;font-weight:900;color:#fff;margin-bottom:8px;letter-spacing:-1px;line-height:1.3">창립 {years}주년을<br>축하드립니다</div>
-    <div style="font-size:13px;color:rgba(255,255,255,.65);margin-top:8px;letter-spacing:.5px">{c}</div>
-  </div>
-  <div style="background:#fff;border-radius:12px;padding:32px 28px;margin-bottom:12px;border:1px solid #e2e8f0">
-    <p style="margin:0 0 20px 0;font-size:15px;font-weight:700;color:#1e293b">{n},</p>
-    <p style="margin:0 0 18px 0;font-size:15px;color:#334155;line-height:1.9">안녕하십니까. SSP(삼성SDI 파트너사 협의회)입니다.</p>
-    <p style="margin:0 0 18px 0;font-size:15px;color:#334155;line-height:1.9">오늘 귀사의 창립 <strong style="color:#1428A0">{years}주년</strong>을 진심으로 축하드립니다.</p>
-    <p style="margin:0 0 18px 0;font-size:15px;color:#334155;line-height:1.9">그동안 삼성SDI와 함께 동반성장의 길을 걸어오신 {t}님의 노고에 깊이 감사드립니다.</p>
-    <p style="margin:0 0 18px 0;font-size:15px;color:#334155;line-height:1.9">앞으로도 공존공영의 정신으로 더욱 굳건한 파트너십을 이어가기를 기대합니다.</p>
-    <p style="margin:0;font-size:15px;color:#334155;line-height:1.9">귀사의 무궁한 발전을 기원합니다.</p>
-  </div>
-  <div style="background:#eff6ff;border-radius:12px;padding:20px 24px;text-align:center;border:1px solid #bfdbfe">
-    <div style="font-size:16px;color:#1428A0;font-weight:800;margin-bottom:6px">제12기 SSP 드림</div>
-    <div style="font-size:12px;color:#64748b;letter-spacing:.5px">Samsung SDI Partners Association</div>
-    <div style="margin-top:10px"><a href="{app}" style="font-size:12px;color:#1428A0;text-decoration:underline">{app}</a></div>
-  </div>
-</div>"""
+    now = datetime.now(KST)
+    today_kr = f"{now.year}년 {now.month}월 {now.day}일 ({WEEK[now.weekday()]})"
+    p = 'style="margin:0 0 22px 0;font-size:17px;color:#1E2433;line-height:1.9;letter-spacing:-.2px;word-break:keep-all"'
+    preheader = f"{company} 창립 {years}주년을 축하드립니다"
+    wm = escape(APP_URL.rstrip("/") + "/img/anniv-watermark.png")   # 본문 뒤 연한 인장 (수첩 사이트에 올린 이미지를 불러옴, 안 보이면 흰 배경)
+    html = f"""<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>창립기념일 축하</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
+<style>@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");</style></head>
+<body style="margin:0;padding:0;background:#EEF0F4;font-family:{FONT}">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#EEF0F4;font-size:1px">{escape(preheader)}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EEF0F4" style="background:#EEF0F4">
+<tr><td align="center" style="padding:28px 12px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;border-radius:14px;overflow:hidden;font-family:{FONT}">
+
+  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(160deg,#141F4D,#27408F);padding:30px 28px 30px 32px">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td valign="middle" style="padding-right:12px">
+        <div style="font-size:11px;letter-spacing:2px;color:#E3C98E;font-weight:700;line-height:1.5">SAMSUNG SDI<br>PARTNERS ASSOCIATION</div>
+        <div style="font-size:34px;font-weight:800;color:#FFFFFF;letter-spacing:-.8px;line-height:1.3;margin-top:14px;word-break:keep-all">{c}</div>
+        <div style="width:44px;height:2px;line-height:2px;font-size:1px;background:#B08D4C;margin:14px 0 14px 0">&nbsp;</div>
+        <div style="font-size:20px;font-weight:700;color:#E3C98E;letter-spacing:-.3px;line-height:1.4">창립 {years}주년을 축하드립니다</div>
+        <div style="font-size:13px;color:#9FACD6;margin-top:8px;line-height:1.6">{escape(today_kr)}</div>
+      </td>
+
+    </tr></table>
+  </td></tr>
+  <tr><td height="3" style="height:3px;line-height:3px;font-size:1px;background:#B08D4C">&nbsp;</td></tr>
+
+  <tr><td bgcolor="#FFFFFF" style="padding:32px 36px 8px 36px;background-color:#FFFFFF;background-image:url('{wm}');background-repeat:no-repeat;background-position:center 55%;background-size:260px 260px">
+    <p style="margin:0 0 22px 0;font-size:19px;font-weight:800;color:{NAVY};letter-spacing:-.3px;line-height:1.6;word-break:keep-all">{n}, 안녕하세요.<br>SSP 협의회입니다.</p>
+    <p {p}>오늘 귀사의 창립 <strong style="color:{NAVY}">{years}주년</strong>을<br>진심으로 축하드립니다.</p>
+    <p {p}>삼성SDI의 협력사로서<br>변함없이 함께해 주신 덕분에<br>SSP 회원사 모두가 든든했습니다.<br>깊이 감사드립니다.</p>
+    <p {p}>앞으로도 건강하시고,<br>귀사의 발전을 늘 응원하겠습니다.</p>
+  </td></tr>
+
+  <tr><td style="padding:8px 36px 0 36px">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td style="padding-top:16px;border-top:2px solid {NAVY}">
+        <div style="font-size:19px;font-weight:800;color:{NAVY};letter-spacing:-.3px">제12기 SSP 드림</div>
+        <div style="font-size:14px;color:#8A93A6;margin-top:6px">Samsung SDI Partners Association</div>
+      </td>
+    </tr></table>
+  </td></tr>
+
+  <tr><td align="center" style="padding:34px 36px 6px 36px">
+    <a href="{app}" style="display:inline-block;background:{NAVY};color:#FFFFFF;font-size:16px;font-weight:700;text-decoration:none;padding:14px 32px;border-radius:999px;letter-spacing:-.2px">제12기 SSP 수첩 열기</a>
+  </td></tr>
+
+  <tr><td height="30" style="height:30px;line-height:30px;font-size:1px">&nbsp;</td></tr>
+
+</table>
+</td></tr></table>
+</body></html>"""
     text = (
-        f"{title_name},\n\n안녕하십니까. SSP(삼성SDI 파트너사 협의회)입니다.\n\n"
-        f"오늘 귀사의 창립 {years}주년을 진심으로 축하드립니다.\n\n"
-        f"그동안 삼성SDI와 함께 동반성장의 길을 걸어오신 {title}님의 노고에 깊이 감사드립니다.\n\n"
-        "앞으로도 공존공영의 정신으로 더욱 굳건한 파트너십을 이어가기를 기대합니다.\n\n"
-        f"귀사의 무궁한 발전을 기원합니다.\n\n제12기 SSP 드림\n{APP_URL}\n"
+        f"{title_name}, 안녕하세요.\nSSP 협의회입니다.\n\n"
+        f"오늘 귀사의 창립 {years}주년을\n진심으로 축하드립니다.\n\n"
+        f"삼성SDI의 협력사로서\n변함없이 함께해 주신 덕분에\nSSP 회원사 모두가 든든했습니다.\n깊이 감사드립니다.\n\n"
+        "앞으로도 건강하시고,\n귀사의 발전을 늘 응원하겠습니다.\n\n"
+        f"제12기 SSP 드림\n{APP_URL}\n"
     )
     return html, text
 
@@ -107,7 +146,6 @@ def main():
     sender = os.environ["GMAIL_USER"]
     password = os.environ["GMAIL_APP_PASSWORD"]
     failures = []
-
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
         smtp.login(sender, password)
         for m in celebs:
