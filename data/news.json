@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-22 06:56",
+ "updated": "2026-12-22 12:41",
  "items": [
+  {
+   "id": "m06",
+   "company": "디아이동일(주)",
+   "title": "섬유강자 디아이동일, 로봇업계 ‘출사표’",
+   "source": "문화일보",
+   "date": "2026-12-22",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84WkgydWhST0lVYWk5TlI3M0puSWNtM2YyXy0yeHZOcjJXM0h3YW9VZm56ZkttTXBueXNKd2xGdHBJOHJ0UTFUMzhlbThrN3B4?oc=5"
+  },
   {
    "id": "m18",
    "company": "코스모신소재(주)",
-   "title": "충주시보건소·코스모신소재, 걷기 챌린지로 건강도 챙기고 나눔도 실천",
-   "source": "메가충청뉴스",
+   "title": "충주시보건소·코스모신소재, 걷기 챌린지로 169만원 기부",
+   "source": "충북일보",
    "date": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTWDUwUEszNWRqaVVxWVp0cEkwVXNuMUg4OFNwaTNWcTQzSTd5cElxYXg2aFFLTEdpWHJpQVBMeWxjN3FPamI5dno0NVRqMXFXVVFwSUwzMTdOc1VuZi00anRCckhmWENIQVJPVQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lb3dQYlUtdXlDYkxXejZFUk9VVTdpai1JUkVvR2x2LTBYazZDbzhZaERFRENyWVRwMVFPLTZsVThRVllaczNUNTRJTTNQWWxxYXd3M0NuWEgtbllhR0czajVB?oc=5"
   },
   {
    "id": "m11",
@@ -40,14 +48,6 @@
    "source": "동행일보",
    "date": "2026-12-19",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wd2xDZDJXN3F5bEdVcnhDMDhZNHVYbUpLUjhpNHpRZVk3R2xvRVZXWFhUX3RNZnBPSWpIeXFZTlVaREtKakl3d3BBVm1sT2Y5MW5SZlBwaTg0a0pFQWRPbURjZTFYenRE?oc=5"
-  },
-  {
-   "id": "m06",
-   "company": "디아이동일(주)",
-   "title": "디아이동일, 로봇 위탁생산 합작법인 디아이로보틱스에 26억9000만원 출자",
-   "source": "디지털투데이",
-   "date": "2026-12-18",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mc2E1Zk1CSk5NOXhlVzc4dllaVUtPLVhhRHJjOXNfLW1PS0hsNmlKX1BteVJUa19iMWdmSm5NNjFfV1o0TGJlS0RvcnhSYWZUM1hWX0ZybEs1V2xyak12SlM3N0d5WDZJSWtqYlpqR1c1bnZIZlY1UFhoWQ?oc=5"
   },
   {
    "id": "m06",
@@ -106,6 +106,14 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MWWRTcDNaRFJhVmdzZ1RzSkhkZG0zdktmQnlYRFN6eXlQWmlxeUI3QmJvQjM5U0VfTEQ2SHh0Z2Q5TXRsQzY2VzZlWDNTdm5penJOQ1diQjdLS2tkWVJvTll1ay1VNl8xMnAw?oc=5"
   },
   {
+   "id": "m45",
+   "company": "(주)아이티엠반도체",
+   "title": "[딜 인사이드] PEF 끌어들인 NICE의 셈법 I 아이티엠반도체①",
+   "source": "블로터",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wM2FyREdlMzVQUG8tN043NEIxTGtmam81cmdRa3ZpS1FOZGFxb0VsTnhlWERXbVEya1poR2doc0lHdXh5N19hMk9zQmxyNzJ0QW1fbFVpREJFWUhRNW5aZ3Bla3dGV21l0gFsQVVfeXFMT1hLaklnM2JXdHpmWEoyUXdvaUo4OG1lNFFqWkxSZWNzenpCd3BnMVgzaWlmc0xIYV83cjIxQ1diS3laZ25PSXVIbTNFTW5kU3RRcmRaN0tKOUJBMFBDa3gzTGZDT2U2VTR4ZnNW?oc=5"
+  },
+  {
    "id": "m12",
    "company": "(주)SFA넥셀",
    "title": "SFA넥셀, 김성현 신임 대표이사 선임",
@@ -138,28 +146,20 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWYV83bVVKWmwwNE51ajduLWwxTmd3elh4QXNySEFSV0lpaXlaNU1JY0NQaXNWbkVMaW9tekNkZXdOZTlYMDQzcFhzQlVRVlJjNlJFNnVRNjJ0T0piU3h6Ym9TYWJLMGRrTDllcA?oc=5"
   },
   {
+   "id": "m13",
+   "company": "(주)에코프로비엠",
+   "title": "\"150억 흑자\" vs \"116억 적자\"…에코프로비엠 전망 엇갈린 이유",
+   "source": "한국경제",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NMlIzbmZCUXVMZUhuRjN0ajNTc0Vjc3BxNURmM1R3ZGVnQjJqYXF0OFgxZnJOak1KQ1NDbk8xc0VqWlNSMjRHdnFGdUE4ai1jQzc1Slg0dmh2dw?oc=5"
+  },
+  {
    "id": "m21",
    "company": "한화모멘텀(주)",
    "title": "한화모멘텀, 700억원 주주배정 유상증자 결정",
    "source": "연합뉴스",
    "date": "2026-12-11",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybWM5V0NTaDhnLVl6MWd6Uk1kNDFFa2dkVHA1VDVuUVJOTTA1X3VBUlFmVzlOeVNKQkxVallnWlFxSnFWNWJXOEt1bDV1dzVOT1dxTENxUkVNN0HSAWBBVV95cUxQMGZRQ2RXdGlTVDB6eTNPU3R6Q1VLdmNmX294a05yTDE0M29saE9NaWRldzluTWVhLThZcTB0LU9rdTlrQUdoN2RrVjI3emY0RnJ5QW5sdkQzMkg2eUJwQVo?oc=5"
-  },
-  {
-   "id": "m32",
-   "company": "(주)엠오티",
-   "title": "이차전지 조립 전문 엠오티 ‘천만불 수출의 탑’",
-   "source": "국제신문",
-   "date": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODBJWU5kdlpIQkprZzNJZndYQ25TN0NnZVF5TmxUSWZGM1psc183V1I1Y1VjUzRoVFRWT1BabEM2WXRGRzMxLTY4cy1lSW1wd1NtMlZjMWMyRVE4QjFpU3M4eHhIMTY1Q05nYmtITkhieFFPWWVmWThiNE9tTUVUUW9EOEcxOVA2YWVybXpR?oc=5"
-  },
-  {
-   "id": "m13",
-   "company": "(주)에코프로비엠",
-   "title": "에코프로비엠, 캐나다 양극재 공장 공사 중단 1년 반…에코프로 측 \"퀘벡 입지 유지\"",
-   "source": "글로벌이코노믹",
-   "date": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDBKNEEwX1FtZWhqcDNUQjJUWlZuZjVhVXEwTGdSY05ZeVRrREE4WGd4N3BkWjNhR3N3WXNNeGdMMXlkMXZ5b1B2RDhtemh1Qkl4SnBlZXF6ekZORGNsTnozeHFHNTBwWWktMGhpaDFCLUtKeGNuMlNfczNGLVhwa1ZR?oc=5"
   },
   {
    "id": "m19",
@@ -188,10 +188,10 @@
   {
    "id": "m32",
    "company": "(주)엠오티",
-   "title": "엠오티, 무역의 날 '1000만불 수출탑' 수상",
-   "source": "디일렉",
+   "title": "엠오티, 무역의 날 '천만불 수출의 탑' 수상",
+   "source": "뉴시스",
    "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fQXpXdXA5emx2S18wemNzM1dEbXlBMExjM1BWVVdua0lxWHNETHJHX2xSaDN2ajdybDA4NkhjMk1aNTdSZTJlYzdFdE5MLThrVE1jTGFMOEFJLWNtR3VISWxsSW5Fdw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HcHhhQkFKclVSWE13VzRtZzBjN3BxMTB1ZXlIamFxNHhVTERzZno2UkJLRGxiQW43a1VpY1ZsTUhUb20yYkUyb3IxUTRnblpjR09MR2x3V3dpNkluaEY1etIBeEFVX3lxTE8xQmpSalRtUWxIS0cxR3hCNWRGa2ZLYmxsUXpYZDhmT1hzcjVrYW1GY1lqRTZxLWtFdWtxd2NWeExpZlJEOHFkWjBPNEdVb1J4c2ZuRHZjNldZM29ZTGQza05VNXgxZ3I0T1hoNUZ0aVpCNzc0M2E3Tw?oc=5"
   },
   {
    "id": "m40",
@@ -200,6 +200,14 @@
    "source": "www.hidomin.com",
    "date": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6cUVCREE4R1RhOV9FVmNfRmJESGJCazdIQ3FGYlluMUZVRGE3cHAwMDNkS1BkRDFRNUlmQWlFQmR0X2JmZko5RWI5MEdpQ2ZaOXhtWWdUZDl6ZnNEVV9qZXZ2STRmMWxWX3c?oc=5"
+  },
+  {
+   "id": "m32",
+   "company": "(주)엠오티",
+   "title": "엠오티, 제63회 무역의 날 ‘1000만불 수출의 탑’ 수상",
+   "source": "인더스트리뉴스",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pNlhDYlBFNEVoeU4tbUQ3NmhIWk1ncjRZQ1l6dVVOckN1S29WY01yazdTVkdNRlFIamdTbUdtcXNwVTlxcmoxaVNlNXBZdmJqbTJwazNnVGtqLTBBSko1Zkh5NllTOFBuVEt3TEVtdE81Zw?oc=5"
   },
   {
    "id": "m32",
@@ -276,26 +284,10 @@
   {
    "id": "m45",
    "company": "(주)아이티엠반도체",
-   "title": "아이티엠반도체 \"종속회사에 335억원 출자\"",
-   "source": "연합뉴스",
-   "date": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJWC1TWDNWdld5QkFHcHloY3ZxNDFNR0VqR0pGM09JSWJEYUFVQ3dwdkgwMEl3c3l3M1ZGTTNhV3gtaEVXbHZLcXFvMkZFRkt0TnBDZU81c3RrWEHSAWBBVV95cUxQazhQOU5vOUVIblNiU1JfaFB5cEo0NndFWmtBbGNXN05uQlpzeWVOQU45UjRBVmVxbTlhV3lUZVZXSndwbkFodTR2Z2Z3T1A2QXFoanV3cDhodXRpdFFnSVg?oc=5"
-  },
-  {
-   "id": "m45",
-   "company": "(주)아이티엠반도체",
    "title": "자본잠식 아이티엠반도체, 에이치PE ‘구원투수’ 등판하나",
    "source": "뉴스톱",
    "date": "2026-11-27",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiSUlEX0h6em9nTDA4SXJwLUFSdldLdEIzaTZmWWV4eWRTZGxlX0Z6RDhRbE5ISWRfN1FpdGJHMUpENXlPSHg5dDcyd1VpSUxPSHBGY1B6eUlrVTJXaFE?oc=5"
-  },
-  {
-   "id": "m49",
-   "company": "(주)파인엠텍",
-   "title": "삼성에 애플, 여기에 ESS까지…파인엠텍, 실적 터졌는데 주가는 5000원대",
-   "source": "뉴스퀘스트",
-   "date": "2026-11-25",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qa3d5TW9TM29WQ2cwel9nelRxZXg5YjhiMmJYNnN4NmdVMWUwRmJtWTlldlp3TE5td29QREFZVFozQUhRUkFuMFd6S2ZPNFdobWVRdWo0cnJic0JiTS1Xc3FzejNHVlJpSE5PeFVwYw?oc=5"
   },
   {
    "id": "m04",
@@ -530,14 +522,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
   },
   {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "이노메트리, 휴머노이드 배터리 검사시장 공략…전담조직 신설",
-   "source": "전자신문",
-   "date": "2026-11-05",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4ZlRHYmJNQnc1T0g2NkRnR1hmaEFrLWhld0o1WXBJa3lyWkVWNWtZbERIbURoVktHdGpPVXRrQmhkYUxyNEdLazVsQ2pfZw?oc=5"
-  },
-  {
    "id": "m05",
    "company": "동화일렉트로라이트(주)",
    "title": "동화일렉트로라이트, K-BIC소듐 배터리 실증 연구 참여",
@@ -586,28 +570,20 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYTkNLSmNNUHdZV0s5TTN2OFNjcWUwVFdBbDdpd1loRWJtTTNWVXBBSjNZVzJza05fTzNMa3d2TWxUdzhPVkVJYkY2Rmp3elJpS2pKWkJOdXFZNGN1SVljVmoybHdudjV0T0E?oc=5"
   },
   {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
-   "source": "머니투데이",
-   "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
-  },
-  {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
-   "source": "이투데이",
-   "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
-  },
-  {
    "id": "m49",
    "company": "(주)파인엠텍",
    "title": "아이폰 듀오 품질 논란에...파인엠텍 \"당사 부품, 결함과 무관\"",
    "source": "디일렉",
    "date": "2026-10-26",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96a2lUcThrRTV2bS1CZ0RURjlyaUNwZGFxUEhkOU51R285SkNFRGNjeG1TMEt6UjUtQjhIUmdfYmd3ZWtXcTRfVG9JdmdqSDI1aWZQNEpMb05RT0xhcnJLUUVSX3ZVQQ?oc=5"
+  },
+  {
+   "id": "m49",
+   "company": "(주)파인엠텍",
+   "title": "파인엠텍, 아이폰 듀오 부품 결함설 일축⋯\"근거 없는 책임론 법적 대응\"",
+   "source": "아이뉴스24",
+   "date": "2026-10-26",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJOHU0TFJ1WkFBZ2Zmc1BXMHZoTy15YnFKTW8zUUFFOGg4b3pFbXhObUxRM0NDOW5nYjBmNENKQ0FpbTA5bmM1VklHaw?oc=5"
   },
   {
    "id": "m17",
