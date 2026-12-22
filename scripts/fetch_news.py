@@ -87,6 +87,14 @@ def is_roundup(title, own, names):
     return False
 
 
+CAPTION_END = re.compile(r"[가-힣]다\.\s*$|제공\s*$")
+
+
+def is_caption(title):
+    """기사 제목이 아니라 사진 설명 문장인지 판단: '~했다.'처럼 마침표로 끝나는 문장, 또는 '○○ 제공'으로 끝나는 제목"""
+    return bool(CAPTION_END.search(title.strip()))
+
+
 def fetch(q):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": q, "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
@@ -161,6 +169,8 @@ def main():
             if any(w in low for w in skipw):              # 주가·종목 추천성 제외
                 continue
             if is_roundup(title, name, names):            # 종목 나열·시황성 구조 제외
+                continue
+            if is_caption(title):                         # 사진 설명 문장형 제목 제외
                 continue
             if any(d in low for d in deals):            # 거래·납품 실적성 제외 (웹·메일 공통)
                 continue
