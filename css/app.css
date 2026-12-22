@@ -893,3 +893,40 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   #page-home .hero .hdi b small{font-size:var(--fs-sm);font-weight:600;margin-left:3px;opacity:.75}
   #page-home .hero #bday-banner-slot{grid-area:bd}
 }
+/* 요약 카드(PC) 다듬기: 카드 높이 통일 · 빈 공간 줄이기 · 숫자/단위 간격 · 영문 문구 한 줄 */
+@media (min-width:1024px){
+  #page-home .hero .hk{white-space:nowrap}
+  #page-home .hero .ht{font-size:2.8rem}
+  #page-home .hero .hst{margin-left:32px}
+  #page-home .hero .hsc.big,#page-home .hero .hdi{box-sizing:border-box;height:108px;justify-content:center}
+  #page-home .hero .hsc.big{min-width:176px;padding:0 24px}
+  #page-home .hero .hdi{min-width:152px;padding:0 24px 0 26px;gap:10px}
+  #page-home .hero .hsc.big .sv{font-size:2.7rem}
+  #page-home .hero .hdi b{font-size:2.3rem}
+  #page-home .hero .hsc.big .sv span,#page-home .hero .hdi b small{margin-left:2px;letter-spacing:0}
+}
+@media (min-width:1024px) and (max-width:1279.98px){
+  #page-home .hero{padding:26px 28px}
+  #page-home .hero .hk{letter-spacing:1.2px;font-size:.68rem}
+  #page-home .hero .ht{font-size:2.1rem}
+  #page-home .hero .hst{margin-left:16px}
+  #page-home .hero .hdv{gap:10px}
+  #page-home .hero .hsc.big,#page-home .hero .hdi{height:96px}
+  #page-home .hero .hsc.big{min-width:136px;padding:0 18px}
+  #page-home .hero .hdi{min-width:112px;padding:0 16px 0 20px}
+  #page-home .hero .hsc.big .sv{font-size:2.2rem}
+  #page-home .hero .hdi b{font-size:1.8rem}
+}
+/* 요약 카드(PC): 제목 폭만큼만 쓰고 나머지는 숫자 카드가 균등하게 채움 → 가운데 빈 공간 제거 */
+@media (min-width:1024px){
+  #page-home .hero{grid-template-columns:max-content minmax(0,1fr) minmax(0,3fr);column-gap:12px}
+  #page-home .hero .hst{justify-self:stretch;margin-left:36px}
+  #page-home .hero .hsc.big{min-width:0;width:100%}
+  #page-home .hero #hero-div{justify-self:stretch}
+  #page-home .hero .hdv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  #page-home .hero .hdi{min-width:0;width:100%}
+}
+@media (min-width:1024px) and (max-width:1279.98px){
+  #page-home .hero .hst{margin-left:20px}
+  #page-home .hero .hdv{gap:10px}
+}
