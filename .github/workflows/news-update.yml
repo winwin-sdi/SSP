@@ -2,7 +2,7 @@ name: News Update
 
 on:
   schedule:
-    - cron: '0 23 * * 0-4'  # 한국 시간 월~금 08:00 (뉴스 수집 + 뉴스 메일 발송)
+    - cron: '17 23 * * 0-4'  # 한국 시간 월~금 08:17 (뉴스 수집 + 뉴스 메일 발송)
     - cron: '0 8 * * *'    # 한국 시간 17:00 (뉴스 수집만)
   workflow_dispatch:
     inputs:
@@ -37,7 +37,7 @@ jobs:
       # 수신자 주소는 저장소에 적지 않고 Secret(NEWS_MAIL_TO)에서만 읽습니다.
       - name: Send news mail
         if: >-
-          (github.event_name == 'schedule' && github.event.schedule == '0 23 * * 0-4') ||
+          (github.event_name == 'schedule' && github.event.schedule == '17 23 * * 0-4') ||
           (github.event_name == 'workflow_dispatch' &&
             (github.event.inputs.send_mail == 'true' || github.event.inputs.test_email != '' || github.event.inputs.dry_run == 'true'))
         env:
