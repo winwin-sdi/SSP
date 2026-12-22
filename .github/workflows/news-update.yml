@@ -26,6 +26,7 @@ permissions:
 jobs:
   news:
     runs-on: ubuntu-latest
+    timeout-minutes: 15   # 구글 뉴스가 막혀도 15분 안에는 반드시 끝나도록
     steps:
       - name: Checkout
         uses: actions/checkout@v4
