@@ -869,7 +869,7 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   #page-home .hero .ht{grid-area:ht;justify-self:start;text-align:left;font-size:2.5rem;font-weight:800;letter-spacing:-1px;margin:0 0 10px;line-height:1.15}
   #page-home .hero .hs{grid-area:hs;justify-self:start;justify-content:flex-start;margin:0;font-size:var(--fs-md);color:rgba(255,255,255,.72)}
   #page-home .hero .hs::after{content:none}
-  #page-home .hero .hs::before{content:"";width:28px;height:2px;border-radius:2px;background:#E9D49A;margin-right:12px;flex:0 0 auto}
+  #page-home .hero .hs::before{content:none}
   /* 숫자 카드 */
   #page-home .hero .hst{grid-area:hst;justify-self:end;align-self:center;text-align:left;margin:0 0 0 24px;padding:0}
   #page-home .hero .hsc.big{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:150px;text-align:left;

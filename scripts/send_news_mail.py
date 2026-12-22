@@ -25,7 +25,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
-from html import escape
+from difflib import SequenceMatcher\nfrom html import escape
 from pathlib import Path
 
 KST = timezone(timedelta(hours=9))
@@ -57,7 +57,7 @@ def load_sent():
     return []
 
 
-def pick_items(news_items, sent_keys, test_mode):
+def norm_title(item):\n    return re.sub(r"\W+", "", item.get("title", "")).lower()\n\n\ndef is_dup(a, b):\n    """같은 기사 판정: 링크 동일 / 제목 앞부분 동일 / 제목이 매우 유사"""\n    if a.get("link") == b.get("link"):\n        return True\n    ta, tb = norm_title(a), norm_title(b)\n    if not ta or not tb:\n        return False\n    if ta[:40] == tb[:40] or ta in tb or tb in ta:\n        return True\n    return SequenceMatcher(None, ta, tb).ratio() >= 0.8\n\n\ndef pick_items(news_items, sent_keys, test_mode):
     since = (datetime.now(KST) - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%d")
     done = set(sent_keys)
     picked = []
@@ -68,13 +68,13 @@ def pick_items(news_items, sent_keys, test_mode):
             continue
         if not test_mode and key_of(it) in done:
             continue
-        picked.append(it)
+        if any(is_dup(it, p) for p in picked):   # 중복 기사는 한 건만\n            continue\n        picked.append(it)
     return picked[:MAX_ITEMS]
 
 
 NAVY = "#1B2A63"
 GOLD = "#B08D4C"
-FONT = "'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',-apple-system,'Segoe UI',Arial,sans-serif"
+FONT = "'Pretendard','Pretendard Variable','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',-apple-system,'Segoe UI',Arial,sans-serif"
 WEEK = ["월", "화", "수", "목", "금", "토", "일"]
 
 
@@ -97,9 +97,9 @@ def build_mail(items, updated):
             line = "" if n == 0 else "border-top:1px solid #EEF0F5;"
             rows.append(
                 f'<tr><td style="padding:14px 0;{line}">'
-                f'<a href="{escape(it["link"])}" style="font-size:15px;font-weight:600;color:#1E2433;'
+                f'<a href="{escape(it["link"])}" style="font-size:17px;font-weight:600;color:#1E2433;'
                 f'text-decoration:none;line-height:1.55;letter-spacing:-.2px">{t}</a>'
-                f'<div style="font-size:12px;color:#8A93A6;margin-top:5px;letter-spacing:0">'
+                f'<div style="font-size:14px;color:#8A93A6;margin-top:6px;letter-spacing:0">'
                 f'{s}<span style="color:#C9CFDB"> &nbsp;|&nbsp; </span>{escape(md)}</div>'
                 f'</td></tr>'
             )
@@ -108,8 +108,8 @@ def build_mail(items, updated):
             f'<tr><td style="padding:26px 36px 0 36px">'
             f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">'
             f'<tr><td style="padding-bottom:10px;border-bottom:2px solid {NAVY}">'
-            f'<span style="font-size:16px;font-weight:800;color:{NAVY};letter-spacing:-.3px">{escape(company)}</span>'
-            f'<span style="font-size:12px;font-weight:600;color:{GOLD};padding-left:8px">{len(arr)}</span>'
+            f'<span style="font-size:19px;font-weight:800;color:{NAVY};letter-spacing:-.3px">{escape(company)}</span>'
+            f'<span style="font-size:14px;font-weight:600;color:{GOLD};padding-left:8px">{len(arr)}</span>'
             f'</td></tr>'
             + "".join(rows)
             + "</table></td></tr>"
@@ -118,55 +118,52 @@ def build_mail(items, updated):
     preheader = f"{today_kr} · 회원사 새 기사 {len(items)}건"
     html = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light"><title>회원사 뉴스</title></head>
+<meta name="color-scheme" content="light"><title>회원사 뉴스</title>\n<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
+<style>@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");</style></head>
 <body style="margin:0;padding:0;background:#EEF0F4;font-family:{FONT}">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#EEF0F4;font-size:1px">{escape(preheader)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EEF0F4" style="background:#EEF0F4">
 <tr><td align="center" style="padding:28px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;border-radius:14px;overflow:hidden;font-family:{FONT}">
 
-  <tr><td bgcolor="{NAVY}" style="background:{NAVY};background-image:linear-gradient(160deg,#141F4D,#27408F);padding:38px 36px 32px 36px;text-align:center">
-    <div style="font-size:11px;letter-spacing:3.5px;color:{GOLD};font-weight:700">SAMSUNG SDI PARTNERS ASSOCIATION</div>
-    <div style="width:28px;height:1px;background:{GOLD};margin:14px auto 16px auto;line-height:1px;font-size:1px">&nbsp;</div>
-    <div style="font-size:28px;font-weight:800;color:#FFFFFF;letter-spacing:-.8px;line-height:1.2">회원사 뉴스</div>
-    <div style="font-size:13px;color:#B9C3E6;margin-top:10px;letter-spacing:.2px">{escape(today_kr)}</div>
-  </td></tr>
-  <tr><td height="3" style="height:3px;line-height:3px;font-size:1px;background:{GOLD}">&nbsp;</td></tr>
-
-  <tr><td style="padding:24px 36px 0 36px">
-    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F6F7FA" style="background:#F6F7FA;border-radius:10px">
-    <tr>
-      <td align="center" width="50%" style="padding:14px 8px;border-right:1px solid #E3E6EE">
-        <div style="font-size:22px;font-weight:800;color:{NAVY};line-height:1.2">{len(items)}</div>
-        <div style="font-size:11px;color:#8A93A6;margin-top:3px;letter-spacing:.5px">새 기사</div>
+  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(160deg,#141F4D,#27408F);padding:30px 28px 30px 32px">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+      <td valign="middle" style="padding-right:12px">
+        <div style="font-size:11px;letter-spacing:2px;color:#E3C98E;font-weight:700;line-height:1.5">SAMSUNG SDI<br>PARTNERS ASSOCIATION</div>
+        <div style="font-size:32px;font-weight:800;color:#FFFFFF;letter-spacing:-.8px;line-height:1.2;margin-top:10px">회원사 뉴스</div>
+        <div style="font-size:14px;color:#C9D2F0;margin-top:12px;line-height:1.6">{escape(today_kr)}</div>
+        <div style="font-size:13px;color:#9FACD6;margin-top:2px;line-height:1.6">뉴스 업데이트 {escape(updated)}</div>
       </td>
-      <td align="center" width="50%" style="padding:14px 8px">
-        <div style="font-size:22px;font-weight:800;color:{NAVY};line-height:1.2">{len(by_company)}</div>
-        <div style="font-size:11px;color:#8A93A6;margin-top:3px;letter-spacing:.5px">회원사</div>
+      <td valign="middle" width="240" style="width:240px">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+          <td width="108" align="left" bgcolor="#2B3F87" style="width:108px;background:#2B3F87;border:1px solid #4A5FA6;border-left:3px solid #8FA3FF;border-radius:14px;padding:14px 14px">
+            <div style="font-size:13px;color:#C9D2F0;font-weight:600">새 기사</div>
+            <div style="font-size:30px;font-weight:800;color:#FFFFFF;line-height:1.2;margin-top:4px">{len(items)}<span style="font-size:13px;font-weight:600;color:#C9D2F0">건</span></div>
+          </td>
+          <td width="16" style="width:16px;font-size:1px;line-height:1px">&nbsp;</td>
+          <td width="108" align="left" bgcolor="#2B3F87" style="width:108px;background:#2B3F87;border:1px solid #4A5FA6;border-left:3px solid #5FD4B0;border-radius:14px;padding:14px 14px">
+            <div style="font-size:13px;color:#C9D2F0;font-weight:600">회원사</div>
+            <div style="font-size:30px;font-weight:800;color:#FFFFFF;line-height:1.2;margin-top:4px">{len(by_company)}<span style="font-size:13px;font-weight:600;color:#C9D2F0">개사</span></div>
+          </td>
+        </tr></table>
       </td>
     </tr></table>
   </td></tr>
+  <tr><td height="3" style="height:3px;line-height:3px;font-size:1px;background:#B08D4C">&nbsp;</td></tr>
 
   {''.join(blocks)}
 
   <tr><td align="center" style="padding:34px 36px 6px 36px">
-    <a href="{app}" style="display:inline-block;background:{NAVY};color:#FFFFFF;font-size:14px;font-weight:700;text-decoration:none;padding:13px 30px;border-radius:999px;letter-spacing:-.2px">제12기 SSP 수첩 열기</a>
+    <a href="{app}" style="display:inline-block;background:{NAVY};color:#FFFFFF;font-size:16px;font-weight:700;text-decoration:none;padding:14px 32px;border-radius:999px;letter-spacing:-.2px">제12기 SSP 수첩 열기</a>
   </td></tr>
 
-  <tr><td style="padding:26px 36px 30px 36px">
-    <div style="height:1px;background:#E8EBF1;line-height:1px;font-size:1px">&nbsp;</div>
-    <div style="font-size:11.5px;color:#9AA2B4;line-height:1.8;text-align:center;padding-top:16px">
-      뉴스 수집 {escape(updated)} · 기사 제목과 링크만 모아 보내드립니다.<br>
-      수신을 원치 않으시면 담당자에게 알려주세요.<br>
-      <span style="color:{GOLD};letter-spacing:1px;font-weight:700">SSP 협의회</span>
-    </div>
-  </td></tr>
+  <tr><td height="30" style="height:30px;line-height:30px;font-size:1px">&nbsp;</td></tr>
 
 </table>
 </td></tr></table>
 </body></html>"""
     text = (f"[SSP] 회원사 뉴스 {today} · 새 기사 {len(items)}건\n\n" + "\n".join(text_lines)
-            + f"\n\n제12기 SSP 수첩: {APP_URL}\n수신을 원치 않으시면 담당자에게 알려주세요.\n")
+            + f"\n\n제12기 SSP 수첩: {APP_URL}\n뉴스 업데이트: {updated}\n")
     return html, text
 
 
