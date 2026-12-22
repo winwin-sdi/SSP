@@ -43,7 +43,16 @@ RECIPIENTS = [a.strip() for a in os.environ.get("NEWS_MAIL_TO", "").replace(";",
 TEST_EMAIL = os.environ.get("TEST_EMAIL", "").strip()
 DRY_RUN = os.environ.get("DRY_RUN", "").strip() == "1"
 
-RECENT_DAYS = 7     # 처음 보낼 때나 기록이 없을 때, 최근 며칠 이내 기사만
+TEST_DAYS = 7       # 테스트 발송 때만 최근 며칠 이내 기사로 샘플을 만듦
+
+
+def recent_days(test_mode, now=None):
+    """메일에 담을 기사의 최대 경과 일수.
+    평일 아침 메일 기준으로 '직전 메일 이후' 기사만 보냅니다: 화~금은 어제 날짜부터, 월요일은 금요일(주말 포함)부터."""
+    if test_mode:
+        return TEST_DAYS
+    now = now or datetime.now(KST)
+    return 3 if now.weekday() == 0 else 1
 MAX_ITEMS = 30      # 한 통에 담을 최대 기사 수
 KEEP_SENT = 600     # 발송 기록 보관 개수
 
@@ -68,7 +77,7 @@ def load_sent():
 
 
 def pick_items(news_items, sent_keys, test_mode):
-    since = (datetime.now(KST) - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%d")
+    since = (datetime.now(KST) - timedelta(days=recent_days(test_mode))).strftime("%Y-%m-%d")
     done = set(sent_keys)
     picked = []
     seen = []
