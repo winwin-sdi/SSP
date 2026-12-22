@@ -17,6 +17,7 @@ SSP 수첩 · 회원사 뉴스 메일링
   TEST_EMAIL       값이 있으면 이 주소로만 최근 기사 샘플을 보냄 (발송 기록은 남기지 않음)
   DRY_RUN=1        실제 발송 없이 대상 기사와 수신자 수만 출력
 """
+import hashlib
 import json
 import os
 import re
@@ -32,7 +33,9 @@ from news_dedupe import is_dup
 
 KST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
-NEWS = ROOT / "data" / "news.json"
+NEWS_WEB = ROOT / "data" / "news.json"             # 웹(회원사용)
+NEWS_INTERNAL = ROOT / "data" / "news_internal.json"   # 메일용(내부용, 경쟁사 기사 포함) · fetch_news.py 가 같은 작업 안에서 만듦
+NEWS = NEWS_INTERNAL if NEWS_INTERNAL.exists() else NEWS_WEB
 SENT = ROOT / "data" / "news_sent.json"
 
 APP_URL = os.environ.get("APP_URL", "https://winwin-sdi.github.io/SSP/").strip()
@@ -48,6 +51,11 @@ KEEP_SENT = 600     # 발송 기록 보관 개수
 def key_of(item):
     """기사 식별 키 (제목 앞부분 기준 · fetch_news.py 의 중복 제거와 같은 방식)"""
     return re.sub(r"\W+", "", item.get("title", ""))[:40]
+
+
+def sent_id(item):
+    """발송 기록에 저장하는 값. 제목 원문(경쟁사 기사 포함)이 저장소에 남지 않도록 해시로 저장합니다."""
+    return hashlib.sha1(key_of(item).encode("utf-8")).hexdigest()[:16]
 
 
 def load_sent():
@@ -69,7 +77,7 @@ def pick_items(news_items, sent_keys, test_mode):
             continue
         if it.get("date", "") < since:
             continue
-        if not test_mode and key_of(it) in done:
+        if not test_mode and (sent_id(it) in done or key_of(it) in done):   # 예전 기록(제목 키)도 인식
             seen.append(it)                    # 이미 보낸 기사도 비교 대상 (다른 언론사의 같은 소식 재발송 방지)
             continue
         dup = any(is_dup(it, s) for s in seen)  # 같은 사건의 중복 기사는 한 건만
@@ -228,7 +236,7 @@ def main():
     print("뉴스 메일을 발송했습니다.")
 
     if not test_mode:   # 성공했을 때만 '보낸 기사'로 기록 (실패하면 다음 실행 때 다시 시도)
-        keys = (sent_keys + [key_of(i) for i in items])[-KEEP_SENT:]
+        keys = (sent_keys + [sent_id(i) for i in items])[-KEEP_SENT:]
         SENT.write_text(json.dumps({"keys": keys}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 0
 

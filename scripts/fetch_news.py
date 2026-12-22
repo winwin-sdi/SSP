@@ -28,7 +28,8 @@ from news_dedupe import is_dup
 ROOT = Path(__file__).resolve().parent.parent
 MEMBERS = ROOT / "data" / "members.json"
 FILTER = ROOT / "data" / "news_filter.json"
-OUT = ROOT / "data" / "news.json"
+OUT = ROOT / "data" / "news.json"                 # 웹(회원사용) · 저장소에 올라감
+MAIL_OUT = ROOT / "data" / "news_internal.json"   # 메일(내부용, 경쟁사 기사 포함) · 저장소에 올리지 않음
 
 KST = timezone(timedelta(hours=9))
 DAYS = 90          # 최근 며칠 이내 기사만
@@ -101,15 +102,19 @@ def main():
     data = json.loads(MEMBERS.read_text(encoding="utf-8"))
     names = [short(x["company"]) for x in data["members"] if len(short(x["company"])) >= 3]
     since = datetime.now(KST) - timedelta(days=DAYS)
-    items, seen, all_seen, ok, fail = [], set(), [], 0, 0
+    # 웹(회원사용)과 메일(내부 임직원용)을 따로 모읍니다. 메일용은 경쟁사 언급 기사를 제외하지 않습니다.
+    items, mail_items = [], []
+    seen, mail_seen = set(), set()
+    all_seen, mail_all_seen = [], []
+    ok, fail = 0, 0
 
     for m in data["members"]:
         if m.get("news") is False:
             continue
         name = short(m["company"])
         base = m.get("news_query") or '"%s"' % name
-        # 검색 단계에서도 대표 경쟁사는 빼고(-), 최근 기간으로 한정
-        q = base + " when:%dd" % DAYS + "".join(' -"%s"' % c for c in flt["competitors"][:4])
+        # 최근 기간으로 한정 (경쟁사 기사는 검색에서 빼지 않고 아래에서 웹용만 걸러냄)
+        q = base + " when:%dd" % DAYS
         try:
             root = fetch(q)
             ok += 1
@@ -117,7 +122,7 @@ def main():
             fail += 1
             print("실패:", name, e)
             continue
-        got = 0
+        got, mail_got = 0, 0
         for it in root.iter("item"):
             title = (it.findtext("title") or "").strip()
             link = (it.findtext("link") or "").strip()
@@ -140,10 +145,9 @@ def main():
                 continue
             if is_roundup(title, name, names):            # 종목 나열·시황성 구조 제외
                 continue
-            if any(c in low for c in comp):             # 경쟁사 언급 제외
+            if any(d in low for d in deals):            # 거래·납품 실적성 제외 (웹·메일 공통)
                 continue
-            if any(d in low for d in deals):            # 거래·납품 실적성 제외
-                continue
+            is_comp = any(c in low for c in comp)       # 경쟁사 언급: 웹에서만 제외, 메일에는 포함
             try:
                 dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST)
             except Exception:
@@ -151,22 +155,28 @@ def main():
             if dt < since:
                 continue
             key = re.sub(r"\W+", "", title)[:40]
-            if key in seen:
-                continue
-            seen.add(key)
             item = {
                 "id": m["id"], "company": m["company"], "title": title,
                 "source": (urllib.parse.urlparse(source).hostname or source) if source.startswith("http") else source,
                 "date": dt.strftime("%Y-%m-%d"), "ts": int(dt.timestamp()), "link": link,
             }
-            # 같은 사건을 제목만 다르게 쓴 기사는 한 건만 (이미 뺀 기사와도 비교)
-            dup = any(is_dup(item, o) for o in all_seen)
-            all_seen.append(item)
-            if dup:
-                continue
-            items.append(item)
-            got += 1
-            if got >= PER_COMPANY:
+            # 메일용 (내부 임직원용: 경쟁사 기사 포함) · 같은 사건은 한 건만
+            if mail_got < PER_COMPANY and key not in mail_seen:
+                mail_seen.add(key)
+                mdup = any(is_dup(item, o) for o in mail_all_seen)
+                mail_all_seen.append(item)
+                if not mdup:
+                    mail_items.append(item)
+                    mail_got += 1
+            # 웹용 (회원사용: 경쟁사 기사 제외) · 같은 사건은 한 건만
+            if not is_comp and got < PER_COMPANY and key not in seen:
+                seen.add(key)
+                dup = any(is_dup(item, o) for o in all_seen)
+                all_seen.append(item)
+                if not dup:
+                    items.append(item)
+                    got += 1
+            if got >= PER_COMPANY and mail_got >= PER_COMPANY:
                 break
         time.sleep(1.0)
 
@@ -174,11 +184,16 @@ def main():
     if ok == 0:  # 전부 실패하면 기존 파일을 지우지 않음
         print("모든 검색이 실패해 기존 news.json 을 유지합니다.")
         return 1
-    items.sort(key=lambda x: x["ts"], reverse=True)
-    for x in items:
-        x.pop("ts")
-    out = {"updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"), "items": items[:TOTAL]}
-    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    updated = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
+    for lst, path in ((items, OUT), (mail_items, MAIL_OUT)):
+        lst.sort(key=lambda x: x["ts"], reverse=True)
+        res = []
+        for x in lst[:TOTAL]:
+            y = dict(x)
+            y.pop("ts")
+            res.append(y)
+        path.write_text(json.dumps({"updated": updated, "items": res}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("웹용 %d건 · 메일용 %d건 (경쟁사 기사 포함, 저장소에는 올리지 않음)" % (len(items), len(mail_items)))
     return 0
 
 
