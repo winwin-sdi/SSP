@@ -1008,3 +1008,10 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 /* 홈 탭 사이 구분선 (선택된 탭 양옆에서는 숨김) */
 .htabs button+button::before{content:"";position:absolute;left:-3.5px;top:26%;bottom:26%;width:1px;background:#C9CFDD;pointer-events:none}
 .htabs button.on::before,.htabs button.on+button::before{display:none}
+
+/* 아주 좁은 화면(320px대)에서 '회원사 뉴스 + 새 기사 숫자'가 버튼을 넘치지 않게 */
+@media (max-width:359px){
+  .htabs{gap:4px;padding:3px}
+  .htabs button{padding:9px 2px;font-size:var(--fs-sm)}
+  .htabs .nbadge{margin-left:3px;min-width:16px;height:16px;padding:0 4px;font-size:10px;line-height:16px}
+}
