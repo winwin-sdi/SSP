@@ -948,7 +948,8 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 .htabs button{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:6px 4px 8px;margin-right:14px;font:inherit;font-size:var(--fs-md);font-weight:700;color:var(--dim);cursor:pointer}
 .htabs button small{font-size:var(--fs-xs);font-weight:600;color:var(--dim);margin-left:2px}
 .htabs button.on{color:var(--text);border-bottom-color:var(--navy,#1B2A63)}
-/* 회원사 탭에서도 뉴스는 항상 목록 아래에 표시 */
+/* 회원사 탭: 명단만 표시 (뉴스는 '회원사 뉴스' 탭에서) */
+#page-home.home-mem #home-news{display:none}
 @media (min-width:1024px){ #page-home #home-lead-wrap .htabs{margin-top:16px} }
 @media (min-width:1024px){#home-leaders{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 #home-leaders .lr .lm .pill{white-space:nowrap}
@@ -975,3 +976,19 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 #page-home #home-lead-wrap{order:5}
 #page-home #home-news{order:6}
 @media (min-width:1024px){#page-home #home-lead-wrap{order:1}#page-home #home-news{order:2}}
+
+/* 홈 탭(회장단 · 회원사 · 회원사 뉴스): 연한 회색 막대 + 선택 탭 남색 (벌집 제거, 크기 유지) */
+.htabs{position:relative;display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;width:max-content;max-width:100%;gap:4px;margin:10px 0;padding:3px;border:1px solid var(--border);border-radius:11px;overflow:visible;
+  background:var(--surface2,#F1F3F8);box-shadow:none}
+.htabs::before{content:none}
+.htabs button{position:relative;z-index:1;min-width:84px;padding:6px 14px;border-radius:8px;background:transparent;color:var(--dim);font-size:var(--fs-sm);font-weight:700;box-shadow:none;white-space:nowrap}
+.htabs button:hover{background:rgba(255,255,255,.85);color:var(--text)}
+.htabs button.on,.htabs button.on:hover{background:#1B2A63;color:#fff;box-shadow:0 2px 6px rgba(27,42,99,.28)}
+#page-home.home-newsonly #home-leaders{display:none}
+
+/* 홈 탭: 화면 폭을 꽉 채우는 3등분 탭 + 새 기사 표시 */
+.htabs{display:flex;width:100%;gap:6px;margin:12px 0 12px;padding:4px;border-radius:12px}
+.htabs button{flex:1 1 0;min-width:0;padding:9px 8px;font-size:var(--fs-md);border-radius:9px}
+.htabs .nbadge{display:inline-block;min-width:18px;height:18px;margin-left:6px;padding:0 5px;border-radius:9px;background:#D64545;color:#fff;font:700 11px/18px inherit;font-style:normal;text-align:center;vertical-align:1px}
+.htabs button.on .nbadge{background:#fff;color:#1B2A63}
+@media (min-width:1024px){ #page-home #home-lead-wrap .htabs{margin-top:16px} }

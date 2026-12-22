@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612221835',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612230738',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -437,15 +437,36 @@ function renderInstallCard(){
 }
 
 /* ════ 회원사 뉴스 (data/news.json · Actions가 하루 2번 갱신) ════ */
+/* 새 기사 표시: 마지막으로 "회원사 뉴스" 탭을 본 뒤 추가된 기사 수 (처음 방문 시에는 기준만 저장) */
+function initHomeTab(){
+  if(S.homeTab) return;
+  let v='';try{v=sessionStorage.getItem('ssp_home_tab')||'';}catch(e){}
+  S.homeTab=(v==='members'||v==='news')?v:'leaders';
+}
+function updateNewsBadge(){
+  initHomeTab();
+  const btn=document.querySelector('.htabs [data-v="news"]');if(!btn) return;
+  const links=(S.news||[]).filter(n=>/^https?:\/\//.test(n.link||'')).slice(0,20).map(n=>n.link);
+  let b=btn.querySelector('.nbadge');
+  if(!links.length){if(b) b.remove();return;}
+  let seen=store.get('ssp_news_seen',null);
+  if(!Array.isArray(seen)||S.homeTab==='news'){store.set('ssp_news_seen',links);seen=links;}
+  const n=links.filter(l=>seen.indexOf(l)<0).length;
+  if(n>0){
+    if(!b){b=document.createElement('i');b.className='nbadge';btn.appendChild(b);}
+    b.textContent=n>9?'9+':String(n);b.setAttribute('aria-label','새 기사 '+n+'건');
+  }else if(b) b.remove();
+}
 function renderNewsHome(){
+  updateNewsBadge();
   const el=$('#home-news');if(!el) return;
   const all=(S.news||[]).filter(n=>/^https?:\/\//.test(n.link||''));
-  if(!all.length){el.innerHTML='';return;}
-  const N=5,list=S.newsAll?all.slice(0,20):all.slice(0,N);
+  if(!all.length){el.innerHTML=S.homeTab==='news'?`<div class="stitle">회원사 뉴스</div><div class="note-line">표시할 뉴스가 아직 없습니다.</div>`:'';return;}
+  const nOnly=S.homeTab==='news',N=5,showAll=S.newsAll||nOnly,list=showAll?all.slice(0,20):all.slice(0,N);
   const md=d=>{const a=String(d||'').split('-');return a.length>2?(+a[1])+'.'+(+a[2]):'';};
-  const more=all.length>3?`<button class="up-more" data-act="news-more" aria-expanded="${S.newsAll}">${S.newsAll?'접기':'뉴스 더 보기'}</button>`:'';
+  const more=(all.length>3&&!nOnly)?`<button class="up-more" data-act="news-more" aria-expanded="${S.newsAll}">${S.newsAll?'접기':'뉴스 더 보기'}</button>`:'';
   el.innerHTML=`<div class="stitle">회원사 뉴스<small>${S.newsAt?esc(S.newsAt.slice(0,16))+' 갱신':'최근 기사'}</small></div>`
-    +`<div class="news-list${S.newsAll?' all':''}">`+list.map(n=>`<a class="news-row" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(n.title)}</b><span>${esc(shortName(n.company))}${n.source?' · '+esc(n.source):''} · ${md(n.date)}</span></a>`).join('')+`</div>`+more;
+    +`<div class="news-list${showAll?' all':''}">`+list.map(n=>`<a class="news-row" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(n.title)}</b><span>${esc(shortName(n.company))}${n.source?' · '+esc(n.source):''} · ${md(n.date)}</span></a>`).join('')+`</div>`+more;
 }
 /* ════ 홈 ════ */
 function renderHome(){
@@ -491,9 +512,11 @@ function renderFavs(){
     </button>`).join('');
 }
 function renderLeaders(){
-  const pg=$('#page-home'),mem=S.homeTab==='members';
-  if(pg) pg.classList.toggle('home-mem',mem);
-  document.querySelectorAll('.htabs [data-act="home-tab"]').forEach(b=>{const on=b.dataset.v===(mem?'members':'leaders');b.classList.toggle('on',on);b.setAttribute('aria-selected',on);});
+  initHomeTab();
+  const pg=$('#page-home'),mode=S.homeTab,mem=mode==='members';
+  if(pg){pg.classList.toggle('home-mem',mem);pg.classList.toggle('home-newsonly',mode==='news');}
+  document.querySelectorAll('.htabs [data-act="home-tab"]').forEach(b=>{const on=b.dataset.v===mode;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);});
+  if(mode==='news'){$('#home-leaders').innerHTML='';return;}
   if(mem){
     $('#home-leaders').innerHTML=S.members.slice().sort((a,b)=>nameKey(a.company).localeCompare(nameKey(b.company),'ko')).map(m=>
       `<div class="lr ${m.dv.cls}" role="button" tabindex="0" data-act="open" data-id="${m.id}" data-from="home" aria-label="${esc(m.company)} 상세 보기">
@@ -1109,7 +1132,7 @@ const ACT={
   'hsearch':()=>{showTab('dir');setTimeout(()=>{const i=$('#si');if(i)i.focus();},120);},
   'up-more':()=>{S.upAll=!S.upAll;renderUpcoming();refit();},
   'news-more':()=>{S.newsAll=!S.newsAll;renderNewsHome();},
-  'home-tab':t=>{S.homeTab=t.dataset.v==='members'?'members':'leaders';renderLeaders();refit();},
+  'home-tab':t=>{S.homeTab=['members','news'].includes(t.dataset.v)?t.dataset.v:'leaders';try{sessionStorage.setItem('ssp_home_tab',S.homeTab);}catch(e){}renderLeaders();renderNewsHome();refit();},
   'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,
