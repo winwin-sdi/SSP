@@ -948,7 +948,7 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 .htabs button{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:6px 4px 8px;margin-right:14px;font:inherit;font-size:var(--fs-md);font-weight:700;color:var(--dim);cursor:pointer}
 .htabs button small{font-size:var(--fs-xs);font-weight:600;color:var(--dim);margin-left:2px}
 .htabs button.on{color:var(--text);border-bottom-color:var(--navy,#1B2A63)}
-#page-home.home-mem #home-news{display:none}
+/* 회원사 탭에서도 뉴스는 항상 목록 아래에 표시 */
 @media (min-width:1024px){ #page-home #home-lead-wrap .htabs{margin-top:16px} }
 @media (min-width:1024px){#home-leaders{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 #home-leaders .lr .lm .pill{white-space:nowrap}
@@ -960,3 +960,18 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 .htabs button.on{background:var(--navy,#1B2A63);color:#fff;box-shadow:0 2px 6px rgba(27,42,99,.28)}
 .htabs button:focus-visible{outline:2px solid #6B7FD6;outline-offset:2px}
 @media (min-width:1024px){ #page-home #home-lead-wrap .htabs{margin-top:16px} }
+
+/* 회장단 / 회원사 탭 — 상단 요약 카드와 같은 네이비 + 벌집 패턴, 크기 축소 */
+.htabs{position:relative;display:flex;width:max-content;max-width:100%;gap:4px;margin:10px 0 10px;padding:3px;border:0;border-radius:11px;overflow:hidden;
+  background:radial-gradient(120% 140% at 100% 0%,rgba(110,142,255,.34) 0,rgba(110,142,255,0) 60%),linear-gradient(155deg,#0F1941 0%,#1B2A63 55%,#2B4399 100%);
+  box-shadow:0 6px 14px -8px rgba(15,25,65,.6),inset 0 1px 0 rgba(255,255,255,.14)}
+.htabs::before{content:"";position:absolute;inset:0;pointer-events:none;background-size:20px 35px;opacity:.9;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49' viewBox='0 0 28 49'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.11'%3E%3Cpath d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5zM3 17.9v12.7l10.99 6.34 11-6.35V17.9l-11-6.34L3 17.9zM0 15l12.98-7.5V0h-2v6.35L0 12.69v2.3zm0 18.5L12.98 41v8h-2v-6.85L0 35.81v-2.3zM15 0v7.5L27.99 15H28v-2.31h-.01L17 6.35V0h-2zm0 49v-8l12.99-7.5H28v2.31h-.01L17 42.15V49h-2z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.htabs button{position:relative;z-index:1;flex:0 0 auto;min-width:84px;padding:6px 16px;border-radius:8px;background:transparent;color:rgba(255,255,255,.72);font-size:var(--fs-sm);font-weight:700;box-shadow:none}
+.htabs button:hover{background:rgba(255,255,255,.14);color:#fff}
+.htabs button.on{background:#fff;color:#1B2A63;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.htabs button.on:hover{background:#fff;color:#1B2A63}
+@media (min-width:1024px){ #page-home #home-lead-wrap .htabs{margin-top:14px} }
+#page-home #home-lead-wrap{order:5}
+#page-home #home-news{order:6}
+@media (min-width:1024px){#page-home #home-lead-wrap{order:1}#page-home #home-news{order:2}}
