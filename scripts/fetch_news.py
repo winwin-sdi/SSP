@@ -37,7 +37,11 @@ DAYS = 90          # 최근 며칠 이내 기사만
 PER_COMPANY = 3    # 회사당 최대 건수
 TOTAL = 150        # 전체 최대 건수
 REQUEST_GAP = 1.8  # 회사별 검색 사이 대기(초) · 너무 빠르면 구글이 429로 막음
-RETRY_WAITS = [10, 25, 45]   # 429 등으로 실패했을 때 다시 시도하기 전 대기(초)
+RETRY_WAITS = [10, 20]       # 429 등으로 실패했을 때 다시 시도하기 전 대기(초)
+RETRY_BUDGET = 120           # 한 번 실행 전체에서 재시도에 쓸 수 있는 대기 시간 상한(초)
+MAX_RUNTIME = 330            # 검색 단계 전체 시간 상한(초) · 넘으면 남은 회사는 이전 기사 유지
+BLOCK_LIMIT = 4              # 연속으로 이만큼 실패하면 구글이 막은 것으로 보고 남은 검색을 중단
+_retry_spent = 0
 
 DEFAULT_FILTER = {
     "competitors": [
@@ -100,23 +104,30 @@ def fetch(q):
         {"q": q, "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
     )
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (SSP-news-bot)"})
-    # 429(요청 과다)·일시적 서버 오류는 잠시 쉬었다가 다시 시도 (최대 3번 재시도)
+    # 429(요청 과다)·일시적 서버 오류는 잠시 쉬었다가 다시 시도하되, 전체 재시도 대기 시간에 상한을 둠
+    global _retry_spent
     for wait in RETRY_WAITS + [None]:
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
                 return ET.fromstring(r.read())
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503, 504) or wait is None:
+            if e.code not in (429, 500, 502, 503, 504) or wait is None or _retry_spent + wait > RETRY_BUDGET:
                 raise
             print("  (HTTP %d · %d초 후 재시도)" % (e.code, wait))
+            _retry_spent += wait
             time.sleep(wait)
         except (urllib.error.URLError, TimeoutError):
-            if wait is None:
+            if wait is None or _retry_spent + wait > RETRY_BUDGET:
                 raise
+            _retry_spent += wait
             time.sleep(wait)
 
 
 def main():
+    try:
+        sys.stdout.reconfigure(line_buffering=True)   # Actions 로그에 진행 상황이 바로 보이게
+    except Exception:
+        pass
     flt = load_filter()
     comp = [c.lower() for c in flt["competitors"]]
     deals = [d.lower() for d in flt["deal_words"]]
@@ -131,19 +142,30 @@ def main():
     all_seen, mail_all_seen = [], []
     ok, fail = 0, 0
     failed_ids = set()   # 끝까지 검색에 실패한 회원사 (이전 기사를 그대로 유지)
+    started, streak, stopped = time.time(), 0, False
 
     for m in data["members"]:
         if m.get("news") is False:
             continue
         name = short(m["company"])
+        if not stopped and (streak >= BLOCK_LIMIT or time.time() - started > MAX_RUNTIME):
+            stopped = True
+            print("검색 중단: %s — 남은 회사는 이전 기사를 유지합니다." % (
+                "연속 실패(구글 요청 제한)" if streak >= BLOCK_LIMIT else "시간 상한 초과"))
+        if stopped:
+            fail += 1
+            failed_ids.add(m["id"])
+            continue
         base = m.get("news_query") or '"%s"' % name
         # 최근 기간으로 한정 (경쟁사 기사는 검색에서 빼지 않고 아래에서 웹용만 걸러냄)
         q = base + " when:%dd" % DAYS
         try:
             root = fetch(q)
             ok += 1
+            streak = 0
         except Exception as e:
             fail += 1
+            streak += 1
             failed_ids.add(m["id"])
             print("실패:", name, e)
             continue
