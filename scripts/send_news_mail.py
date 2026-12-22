@@ -125,7 +125,6 @@ def build_mail(items, updated):
             f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">'
             f'<tr><td style="padding-bottom:10px;border-bottom:2px solid {NAVY}">'
             f'<span style="font-size:19px;font-weight:800;color:{NAVY};letter-spacing:-.3px">{escape(company)}</span>'
-            f'<span style="font-size:14px;font-weight:600;color:{GOLD};padding-left:8px">{len(arr)}</span>'
             f'</td></tr>'
             + "".join(rows)
             + "</table></td></tr>"
