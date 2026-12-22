@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 15:56",
+ "updated": "2026-12-22 17:07",
  "items": [
   {
    "id": "m06",
@@ -74,12 +74,12 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10Vk9jM3VyR1BzQzZMTGxqSkhIWW1GeTlOZUljSFUzXzUzSnpDS0phb0FxZFo1RFVrbXhfNlNmb2xqUHJYZDZZdGRFZjc5ZmFrWWVsWmJSZWVtV1VfaDhOeC1BLUVUOVMwdGQ1SmFvSkVNSE5FQ0ZSZHhHQdIBgAFBVV95cUxPbVhjcWhEek0wbXdLcFBXck5mYkhWbFRzUFpmS0pDdDg0TzJvcUlrR1gtTng2NnZyeURuQlRMall3THZXSEhnbE9USlBDS2l6OHhiaFN5NldoLVltbm55dnJnNzlLcm5vYThaODVHOE9kNDNuU05qbVNIRmxpZTA0cQ?oc=5"
   },
   {
-   "id": "m15",
-   "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
-   "source": "연합뉴스",
-   "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
+   "id": "m14",
+   "company": "(주)엘앤에프",
+   "title": "[CEO 신년사 검증 ④엘앤에프] 허제홍 대표, LFP 양산 약속 지켰다…1116억 흑자, 재고평가 환입 빼면 95억 적자",
+   "source": "뉴스워커",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wd25XZ3FQTGRyb082bVp1MXNuZ0RmWU5VNVlTOW9xU1RiSWJmUmJaNllKOVBRTzdKUm82cmNvYnNwZGFxR0lQMk4xa2ZTZHlNUm5ZeEllMEpodGJlenNTRmZfQU4xZkt0dEpXU01DU27SAXRBVV95cUxPNUtpcEkzYmkzWENnLU42Nk9SWlJtS0txM044MUJteHJtNFd4RHRScGRXbElNVldsZWpDd2luLWZoWDlTZ1JSLVk1T1FLS0lSamdZWjdqenEtazE3cnowSHN2c0xVcFVBNWdhNGZEVEhYRUxoYg?oc=5"
   },
   {
    "id": "m36",
@@ -88,6 +88,14 @@
    "source": "IB토마토",
    "date": "2026-12-14",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fTHRGNW5xVTJjMThGWEllVFVZbmtaamZoN245RVhWWEtTN3R4OTd5VnZxWE94ZEZjTUlCQ3YyQnF4TXdCbEFnV2g4dFlmaENNdkt1di1FYlU1UUZEd3g3elg2YjY5VDBtSmc?oc=5"
+  },
+  {
+   "id": "m15",
+   "company": "(주)이엔에프테크놀로지",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
+   "source": "한국경제",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
   },
   {
    "id": "m21",
@@ -104,14 +112,6 @@
    "source": "한국경제",
    "date": "2026-12-11",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NMlIzbmZCUXVMZUhuRjN0ajNTc0Vjc3BxNURmM1R3ZGVnQjJqYXF0OFgxZnJOak1KQ1NDbk8xc0VqWlNSMjRHdnFGdUE4ai1jQzc1Slg0dmh2dw?oc=5"
-  },
-  {
-   "id": "m19",
-   "company": "(주)포스코퓨처엠",
-   "title": "포스코퓨처엠 올해 임금교섭 잠정합의안 가결…포항 사업 경쟁력 강화 가속화 기대",
-   "source": "경북매일",
-   "date": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zdjRfZW4yQnU4WGlGSTFBTEI4Rkl6VWlSd3h3LUt5NU1MdXdUXzg5VDFRLXdhSWQxdl8yUXVIU0gzMHFEZGlnT0U1aWlEaklMd3JjaFRaRjdadw?oc=5"
   },
   {
    "id": "m40",
@@ -220,10 +220,10 @@
   {
    "id": "m45",
    "company": "(주)아이티엠반도체",
-   "title": "아이티엠반도체 \"종속회사에 335억원 출자\"",
-   "source": "연합뉴스",
-   "date": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJWC1TWDNWdld5QkFHcHloY3ZxNDFNR0VqR0pGM09JSWJEYUFVQ3dwdkgwMEl3c3l3M1ZGTTNhV3gtaEVXbHZLcXFvMkZFRkt0TnBDZU81c3RrWEHSAWBBVV95cUxQazhQOU5vOUVIblNiU1JfaFB5cEo0NndFWmtBbGNXN05uQlpzeWVOQU45UjRBVmVxbTlhV3lUZVZXSndwbkFodTR2Z2Z3T1A2QXFoanV3cDhodXRpdFFnSVg?oc=5"
+   "title": "아이티엠반도체 룰루랄라… 태성·하나기술까지 전자장비주 러브콜 봇물",
+   "source": "핀포인트뉴스",
+   "date": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oWjVHQnFzZEJhOW8yVHM4eVVyNDZiS19fUm5ZZnNTOEU2bXNyM1BNaE5VSjVYTncweEFtNm5fa1hCeU9Qd1FfXzR0eUwxVTU0SVJ5V1dkZW1XeXlBNlJoZ21WSVBzcEtEOVRVblJJR0pDbkXSAXdBVV95cUxOUjFSQ3FjRDhaYVo0dHRIUGRwNm94SFVXTVpOZ0Z5b2t3eFNId3MwaDNvX1RHV3JjbnFXZ1c0bkFWaDIyMl9SZmJBR2hsOWpSek5tbnVkdVRsakptNlZpWllTWm5VYjBWbzFEdW9tb1hDNnJsUHFuZw?oc=5"
   },
   {
    "id": "m45",
@@ -280,14 +280,6 @@
    "source": "핀포인트뉴스",
    "date": "2026-11-22",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tSk5WR05yUnZqSDhXRzc1aXNia01rRmNwQmx1UjBLSzYzM055ZjI2Smk1ODlZYzVna0g3ME0yT25OMVNoUXRWOFBjVGx2MVd3SHoycGNrRW5MMWdERWp4QnEzT0w5dUFvQzNiT08xRU82ZknSAXdBVV95cUxNeG4wTTFhZ2UwMzhIWWt0S3ZQQVU1aFR0d0ZUaFVLdkd4TWk2TWFwQlRJZkVmN3QtVFVlelVraVNBdzZBSlRKbnVYVmw2eEdRZHZweF9PdjNQVEVvcDctajZ6Wm96R0t5WFFEa0MyeThiXzBBemh3SQ?oc=5"
-  },
-  {
-   "id": "m14",
-   "company": "(주)엘앤에프",
-   "title": "1차 발행 안끝났는데…엘앤에프, 재차 대규모 CB 발행 검토",
-   "source": "인베스트조선",
-   "date": "2026-11-20",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHFtZ1pyMThvZ1dXRHZuUVdSRXh2cENueU1JNnp2UUp5ZGl3QkwtMzhuQkVYZGlaNzVJMDRqTGlRY2VLQ0Flcy1JZUtpVGhSTnVaWVQ2Wm8zcjNCVEs4dGJMMnZ0NEVBU04wU25IREFCNl9Oa005OEl0b1MxV05HRDRnVQ?oc=5"
   },
   {
    "id": "m18",
@@ -370,14 +362,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80Q2JvTlNJT3JOUzhzeTNHYm5IR0hvY0ZRYUk2alRkUmpoZDNGbTd4ZHJzTTgyQ1AzYXZwWU53dFdwYlVkempXZFU2ZEpqb1gyd2FzVUxlRm5JNUt1c25Zd0pZQTl2X1VVZzZHY2lscS12QQ?oc=5"
   },
   {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템, 3분기 매출 196% 증가…영업이익 387억원 흑자전환",
-   "source": "한국경제",
-   "date": "2026-11-17",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fb3dyTmZMblAydWo4UzFiOVdybHdmZURBczVpMWM2Ml9xcUk1Z1ZVTUlYdndPWkZCZjRFbExMeUNNU3VCeEIzdEkzaFFNM0NiMW9jQ1lwNFp1QQ?oc=5"
-  },
-  {
    "id": "m46",
    "company": "(주)원익피앤이",
    "title": "배터리 한파 뚫은 원익피앤이…발전소 전력장비 매출 3배 급상승",
@@ -400,6 +384,14 @@
    "source": "비건뉴스",
    "date": "2026-11-16",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jWm42aXVBZEFHZ1dVTTFqZU9CUlliNldiMGF4OXh4UVJtQ28zUFg0MzJ0ZnZ3UVI2U0VzMUxKSUlRY0NrMFVFSjBxS2lqakt3TmdLM0V6MU1wZ2xpSkxwaUgtM24wQQ?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "서진시스템, 매출 1조 돌파…영업익 흑자전환",
+   "source": "디일렉",
+   "date": "2026-11-16",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
   },
   {
    "id": "m12",
@@ -530,6 +522,14 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pcWp0ZEVCWHl3blpOV01JVEk2b1BkSmxxNUpqN3V4Mm12THpiR0owYmJvdmpXWFo2WUZpTVNwSmlEcXloalV4d1RtcXVrNVA2ZVlSNHhib3Vlb1RnQXRuZGhCVEQ3clhN?oc=5"
   },
   {
+   "id": "m19",
+   "company": "(주)포스코퓨처엠",
+   "title": "포스코퓨처엠, 3분기 배터리 소재 영업익 20배 증가",
+   "source": "디일렉",
+   "date": "2026-11-02",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mbFFWeTZIQ0ItMDFVaUtHcGJ1WDE2NUVhQUtsVnNoY0RoY2NUcHA1bEVrNEJEZWU0NGM4UklMMnNCeGdEblZDdU1yUG43STJOVWhtRGFmY2F3VDhWM2N3OEdTRkRHQQ?oc=5"
+  },
+  {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
    "title": "이엔에프테크놀로지, 고순도 불산 매출↑...영업익 ‘역대 최대’",
@@ -568,6 +568,14 @@
    "source": "디일렉",
    "date": "2026-10-26",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96a2lUcThrRTV2bS1CZ0RURjlyaUNwZGFxUEhkOU51R285SkNFRGNjeG1TMEt6UjUtQjhIUmdfYmd3ZWtXcTRfVG9JdmdqSDI1aWZQNEpMb05RT0xhcnJLUUVSX3ZVQQ?oc=5"
+  },
+  {
+   "id": "m17",
+   "company": "(주)켐트로스",
+   "title": "켐트로스, PR 국산화로 반도체 매출 479억 전망",
+   "source": "데일리바이트",
+   "date": "2026-10-22",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUh4YUY0X2t0WV9UNWRBUG1xbUUwRl9pdTRJYzBsZTdBZnVhLUgwY0lKcUJlSzdzUWNqamNxMElTR3o2MWRjUko3d0s1dGxnNW9nSW13Q1VWSmIybHRDQmxyb1ZJUnlGVm94aV9fUEhUbUNfeUFJM28wOUI3c0lJVlU2Mm1iUQ?oc=5"
   },
   {
    "id": "m33",
@@ -640,14 +648,6 @@
    "source": "전자신문",
    "date": "2026-10-02",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CdEZrUGJoU1NFVmwzdG9rVVg3ZkN4X3EzTGRjcktCc2JNTW45cGthcGtocXNJbWlZV2hoRkNIT2NqbHJuZDFJSHlWcGNfdw?oc=5"
-  },
-  {
-   "id": "m17",
-   "company": "(주)켐트로스",
-   "title": "켐트로스, 반도체 PR 원료 기업으로 전환…\"중장기 성장 기대\"",
-   "source": "www.ebn.co.kr",
-   "date": "2026-09-30",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4d3ctQTF2Zkk2d0x3cXlNa1FqLU5oRS0zajhKdU9ZbVpZLXRyaWl3VzNXQ0NYNHk4elR6RTRrNkdqdlhWTURuT0JPUGlFaThmTWg5RUZ1eFRRSVBhSW0wQVBoVWJfdkdk?oc=5"
   },
   {
    "id": "m43",
