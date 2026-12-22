@@ -952,3 +952,11 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 @media (min-width:1024px){ #page-home #home-lead-wrap .htabs{margin-top:16px} }
 @media (min-width:1024px){#home-leaders{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 #home-leaders .lr .lm .pill{white-space:nowrap}
+
+/* 회장단 / 회원사 탭 — 누를 수 있는 탭 버튼 모양 */
+.htabs{display:flex;gap:6px;margin:12px 0 12px;padding:4px;border:1px solid var(--border);border-bottom:1px solid var(--border);border-radius:12px;background:var(--surface2,#F1F3F8)}
+.htabs button{flex:1;margin:0;padding:9px 12px;border:0;border-radius:9px;background:transparent;color:var(--dim);font-size:var(--fs-md);font-weight:700;text-align:center;cursor:pointer;transition:background .15s,color .15s,box-shadow .15s}
+.htabs button:hover{color:var(--text);background:rgba(255,255,255,.7)}
+.htabs button.on{background:var(--navy,#1B2A63);color:#fff;box-shadow:0 2px 6px rgba(27,42,99,.28)}
+.htabs button:focus-visible{outline:2px solid #6B7FD6;outline-offset:2px}
+@media (min-width:1024px){ #page-home #home-lead-wrap .htabs{margin-top:16px} }
