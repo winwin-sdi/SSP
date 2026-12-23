@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-ver="202612231650">
+<html lang="ko" data-ver="202612231701">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
@@ -29,7 +29,7 @@
   }catch(e){}
 })();
 </script>
-<link rel="stylesheet" href="css/app.css?v=202612231650">
+<link rel="stylesheet" href="css/app.css?v=202612231701">
 </head>
 <body>
 
@@ -97,10 +97,6 @@
       <img src="img/logo-header.png" alt="SSP">
       <div><div class="t1">SSP</div><div class="t2">SAMSUNG SDI PARTNERS</div></div>
     </div>
-    <div class="hr">
-      <div class="badge">제12기</div>
-      <button class="hbtn" data-act="hsearch" aria-label="회원사 검색"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></button>
-    </div>
   </header>
 
   <main id="pages">
@@ -129,11 +125,14 @@
       <div class="p16" id="home-body"></div>
       <div class="p16" id="home-news"></div>
       <div class="p16" id="home-lead-wrap">
+        <button type="button" class="home-search" data-act="hsearch" aria-label="회원사 검색"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span>회사·대표·제품·담당자 검색</span></button>
         <div class="htabs" role="tablist" aria-label="회장단 · 회원사 · 회원사 뉴스">
           <button type="button" role="tab" class="on" aria-selected="true" data-act="home-tab" data-v="leaders">회장단</button>
           <button type="button" role="tab" aria-selected="false" data-act="home-tab" data-v="members">회원사</button>
           <button type="button" role="tab" aria-selected="false" data-act="home-tab" data-v="news">회원사 뉴스</button>
         </div>
+        
+        
         <div id="home-leaders"></div>
         <div class="note-line" id="home-note"></div>
       </div>
@@ -232,6 +231,6 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/app.js?v=202612231650"></script>
+<script src="js/app.js?v=202612231701"></script>
 </body>
 </html>

@@ -1023,3 +1023,9 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 .news-rf.spin{animation:newsrf .8s linear infinite}
 @keyframes newsrf{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.news-rf.spin{animation:none;opacity:.5}}
+/* 홈 상단 검색 바 (눌러서 회원사 검색으로 이동) */
+.home-search{appearance:none;display:flex;align-items:center;gap:10px;width:100%;height:46px;margin:12px 0 0;padding:0 16px;border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--dim);font:inherit;font-size:var(--fs-md);text-align:left;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.home-search .ico{width:20px;height:20px;flex:0 0 auto;color:var(--accent)}
+.home-search span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.home-search:hover{border-color:var(--accent);box-shadow:0 0 0 3px var(--tint)}
+.home-search:focus-visible{outline:2px solid #6B7FD6;outline-offset:2px}
