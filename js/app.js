@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612231606',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612231650',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -457,14 +457,19 @@ function initHomeTab(){
 function updateNewsBadge(){
   initHomeTab();
   const btn=document.querySelector('.htabs [data-v="news"]');if(!btn) return;
-  const links=(S.news||[]).filter(n=>/^https?:\/\//.test(n.link||'')).slice(0,20).map(n=>n.link);
+  const items20=(S.news||[]).filter(n=>/^https?:\/\//.test(n.link||'')).slice(0,20);
+  const links=items20.map(n=>n.link);
+  /* NEW·뱃지는 기사 날짜가 최근 3일 이내일 때만 (늦게 수집된 옛 기사는 제외) */
+  const cut=new Date(Date.now()-3*864e5),pad=x=>('0'+x).slice(-2);
+  const cutStr=cut.getFullYear()+'-'+pad(cut.getMonth()+1)+'-'+pad(cut.getDate());
+  const recent=new Set(items20.filter(n=>String(n.date||'')>=cutStr).map(n=>n.link));
   let b=btn.querySelector('.nbadge');
   if(!links.length){if(b) b.remove();return;}
   /* 기준(ssp_news_seen)은 최초 방문 때만 저장. 이후 기준에 없던 기사는 직접 눌러 읽기 전까지 배지·NEW 유지 */
   let seen=store.get('ssp_news_seen',null);
   if(!Array.isArray(seen)){store.set('ssp_news_seen',links);seen=links;}
   const read=store.get('ssp_news_read',[]);
-  const fr=links.filter(l=>seen.indexOf(l)<0&&read.indexOf(l)<0);
+  const fr=links.filter(l=>seen.indexOf(l)<0&&read.indexOf(l)<0&&recent.has(l));
   S.newsFresh=new Set(fr);
   const n=fr.length;
   if(n>0){
