@@ -2,7 +2,7 @@ name: News Update
 
 on:
   schedule:
-    - cron: '17 23 * * 0-4'  # 한국 시간 월~금 08:17 (뉴스 수집 + 뉴스 메일 발송)
+    - cron: '27 21 * * 0-4'  # 한국 시간 월~금 06:27 (뉴스 수집 + 뉴스 메일 발송)
     - cron: '5 0-9 * * 1-5'  # 한국 시간 평일 09:05~18:05 매시간 (뉴스 수집만 · 웹 화면을 최신으로 유지)
     - cron: '0 8 * * 0,6'    # 한국 시간 주말 17:00 (뉴스 수집만)
   workflow_dispatch:
@@ -40,11 +40,11 @@ jobs:
       - name: Fetch news (Google News)
         run: python3 scripts/fetch_news.py
 
-      # 평일(월~금) 아침 8시 실행분 + 수동 실행(발송 선택·테스트·미리보기)일 때만 메일을 보냅니다.
+      # 평일(월~금) 아침 06:27 실행분 + 수동 실행(발송 선택·테스트·미리보기)일 때만 메일을 보냅니다.
       # 수신자 주소는 저장소에 적지 않고 Secret(NEWS_MAIL_TO)에서만 읽습니다.
       - name: Send news mail
         if: >-
-          (github.event_name == 'schedule' && github.event.schedule == '17 23 * * 0-4') ||
+          (github.event_name == 'schedule' && github.event.schedule == '27 21 * * 0-4') ||
           (github.event_name == 'workflow_dispatch' &&
             (github.event.inputs.send_mail == 'true' || github.event.inputs.test_email != '' || github.event.inputs.dry_run == 'true'))
         env:
