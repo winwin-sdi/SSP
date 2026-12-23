@@ -450,6 +450,10 @@ function updateNewsBadge(){
   let b=btn.querySelector('.nbadge');
   if(!links.length){if(b) b.remove();return;}
   let seen=store.get('ssp_news_seen',null);
+  if(Array.isArray(seen)){   // 배지에 잡힌 새 기사를 목록에서도 표시하기 위해 기억 (탭을 떠나면 해제)
+    const fr=links.filter(l=>seen.indexOf(l)<0);
+    if(fr.length){S.newsFresh=S.newsFresh||new Set();fr.forEach(l=>S.newsFresh.add(l));}
+  }
   if(!Array.isArray(seen)||S.homeTab==='news'){store.set('ssp_news_seen',links);seen=links;}
   const n=links.filter(l=>seen.indexOf(l)<0).length;
   if(n>0){
@@ -491,9 +495,9 @@ function renderNewsHome(){
   const nOnly=S.homeTab==='news',N=5,showAll=S.newsAll||nOnly,list=showAll?all.slice(0,20):all.slice(0,N);
   const md=d=>{const a=String(d||'').split('-');return a.length>2?(+a[1])+'.'+(+a[2]):'';};
   const more=(all.length>3&&!nOnly)?`<button class="up-more" data-act="news-more" aria-expanded="${S.newsAll}">${S.newsAll?'접기':'뉴스 더 보기'}</button>`:'';
-  const ago=agoText(S.newsAt);
+  const ago=agoText(S.newsAt),fresh=S.newsFresh||new Set();
   el.innerHTML=`<div class="stitle">회원사 뉴스<small>${S.newsAt?esc(S.newsAt.slice(5,16))+' 갱신'+(ago?' · '+ago:''):'최근 기사'}<button type="button" class="news-rf" data-act="news-refresh" aria-label="뉴스 새로고침" title="뉴스 새로고침">↻</button></small></div>`
-    +`<div class="news-list${showAll?' all':''}">`+list.map(n=>`<a class="news-row" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(n.title)}</b><span>${esc(shortName(n.company))}${n.source?' · '+esc(n.source):''} · ${md(n.date)}</span></a>`).join('')+`</div>`+more;
+    +`<div class="news-list${showAll?' all':''}">`+list.map(n=>`<a class="news-row${fresh.has(n.link)?' is-new':''}" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer"><b>${fresh.has(n.link)?'<em class="news-new">NEW</em>':''}${esc(n.title)}</b><span>${esc(shortName(n.company))}${n.source?' · '+esc(n.source):''} · ${md(n.date)}</span></a>`).join('')+`</div>`+more;
 }
 /* ════ 홈 ════ */
 function renderHome(){
@@ -1166,7 +1170,7 @@ const ACT={
     if(r===null) toast('뉴스를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요',2600,true);
     else toast(r?'새 뉴스를 불러왔습니다':'이미 최신입니다 · '+(S.newsAt||before||'').slice(5,16)+' 갱신',2200);
   },
-  'home-tab':t=>{S.homeTab=['members','news'].includes(t.dataset.v)?t.dataset.v:'leaders';try{sessionStorage.setItem('ssp_home_tab',S.homeTab);}catch(e){}renderLeaders();renderNewsHome();refit();},
+  'home-tab':t=>{if(S.homeTab==='news'&&t.dataset.v!=='news') S.newsFresh=null;S.homeTab=['members','news'].includes(t.dataset.v)?t.dataset.v:'leaders';try{sessionStorage.setItem('ssp_home_tab',S.homeTab);}catch(e){}renderLeaders();renderNewsHome();refit();},
   'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,
