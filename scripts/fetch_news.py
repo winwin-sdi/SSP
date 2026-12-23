@@ -101,10 +101,29 @@ def is_caption(title):
     return bool(CAPTION_END.search(title.strip()))
 
 
-def fetch(q):
-    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": q, "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
-    )
+def bing_fields(it):
+    """Bing 뉴스 RSS 항목 → (제목, 원문 주소, 언론사). Bing 링크는 중계 주소라 url= 값을 꺼내 원문 주소로 씀."""
+    link = (it.findtext("link") or "").strip()
+    qs = urllib.parse.parse_qs(urllib.parse.urlparse(link).query)
+    real = (qs.get("url") or [""])[0]
+    if real.startswith("http"):
+        link = real
+    source = ""
+    for ch in it:                      # <News:Source> (네임스페이스 주소가 검색마다 달라 태그 끝부분으로 찾음)
+        if ch.tag.endswith("}Source"):
+            source = (ch.text or "").strip()
+    return (it.findtext("title") or "").strip(), link, source
+
+
+def fetch(q, engine="google"):
+    if engine == "bing":     # 구글이 막혔을 때 보조로 쓰는 검색 (키 불필요). 기간 제한은 아래에서 날짜로 직접 거름
+        url = "https://www.bing.com/news/search?" + urllib.parse.urlencode(
+            {"q": q, "format": "rss", "mkt": "ko-KR", "setlang": "ko"}
+        )
+    else:
+        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+            {"q": q, "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
+        )
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (SSP-news-bot)"})
     # 429(요청 과다)·일시적 서버 오류는 잠시 쉬었다가 다시 시도하되, 전체 재시도 대기 시간에 상한을 둠
     global _retry_spent
@@ -149,6 +168,7 @@ def main():
     ok, fail = 0, 0
     failed_ids = set()   # 끝까지 검색에 실패한 회원사 (이전 기사를 그대로 유지)
     started, streak, stopped = time.time(), 0, False
+    g_streak, g_blocked, bing_ok = 0, False, 0   # 구글 연속 실패 횟수 · 구글 차단 판정 · Bing으로 성공한 회사 수
 
     for m in data["members"]:
         if m.get("news") is False:
@@ -165,24 +185,42 @@ def main():
         base = m.get("news_query") or '"%s"' % name
         # 최근 기간으로 한정 (경쟁사 기사는 검색에서 빼지 않고 아래에서 웹용만 걸러냄)
         q = base + " when:%dd" % DAYS
-        try:
-            root = fetch(q)
-            ok += 1
-            streak = 0
-        except Exception as e:
+        root, kind = None, "google"
+        if not g_blocked:
+            try:
+                root = fetch(q)
+                g_streak = 0
+            except Exception as e:
+                g_streak += 1
+                print("실패(구글):", name, e)
+                if g_streak >= BLOCK_LIMIT:
+                    g_blocked = True
+                    print("구글 뉴스가 막힌 것으로 보고, 남은 회사는 Bing 뉴스로 검색합니다.")
+        if root is None:       # 구글 실패 또는 차단 → Bing 뉴스로 보조 검색
+            try:
+                root, kind = fetch(base, "bing"), "bing"
+                bing_ok += 1
+            except Exception as e:
+                print("실패(Bing):", name, e)
+                root = None
+        if root is None:
             fail += 1
             streak += 1
             failed_ids.add(m["id"])
-            print("실패:", name, e)
             continue
+        ok += 1
+        streak = 0
         got, mail_got = 0, 0
         for it in root.iter("item"):
-            title = (it.findtext("title") or "").strip()
-            link = (it.findtext("link") or "").strip()
-            src_el = it.find("source")
-            source = (src_el.text if src_el is not None else "") or ""
-            if source and title.endswith(" - " + source):
-                title = title[: -(len(source) + 3)].strip()
+            if kind == "bing":
+                title, link, source = bing_fields(it)
+            else:
+                title = (it.findtext("title") or "").strip()
+                link = (it.findtext("link") or "").strip()
+                src_el = it.find("source")
+                source = (src_el.text if src_el is not None else "") or ""
+                if source and title.endswith(" - " + source):
+                    title = title[: -(len(source) + 3)].strip()
             md = re.match(r"^\[(.*?)\]\(.*\)$", source)   # "[도메인](주소)" 형태면 앞의 글자만 사용
             if md:
                 source = md.group(1)
@@ -235,7 +273,7 @@ def main():
                 break
         time.sleep(REQUEST_GAP)
 
-    print("검색 성공 %d · 실패 %d · 수집 %d건" % (ok, fail, len(items)))
+    print("검색 성공 %d (Bing 보조 %d) · 실패 %d · 수집 %d건" % (ok, bing_ok, fail, len(items)))
     if ok == 0:  # 전부 실패하면 기존 파일을 지우지 않음
         # 메일 단계가 "수집 실패"와 "정말 새 뉴스 없음"을 구분하도록 표시 파일을 남김 (저장소에는 올리지 않음)
         try:
