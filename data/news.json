@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 09:32",
+ "updated": "2026-12-23 09:55",
  "items": [
   {
    "id": "m06",
@@ -76,10 +76,10 @@
   {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
-   "source": "연합뉴스",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
+   "source": "한국경제",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
   },
   {
    "id": "m21",
@@ -104,14 +104,6 @@
    "source": "경북매일",
    "date": "2026-12-11",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdTZRaGdqUFRHNHhMdUQ2R3pVTGFkcVNvTkJvcmNYeEp3NFh5NEwyQVdRbC1wLUdILV9vdmN4a0Y3bmg4aVg1VG5zTTIxM1luSDg3SFNZWVMyQQ?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
-   "source": "한국일보",
-   "date": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
   },
   {
    "id": "m10",
@@ -184,6 +176,14 @@
    "source": "매일일보",
    "date": "2026-12-05",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
+   "source": "technovalue.com",
+   "date": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
   },
   {
    "id": "m11",
@@ -410,6 +410,14 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0RUJfSWIxbGxiR3NtMkxHcGJPZU5PczB1YWVhbjRRV2c2emlWOTF5azg4RzRIVkpjVWIxQ1hzZFNFSzUwVXhzMFo3V0llcHRXa3JEcktTMXVtZw?oc=5"
   },
   {
+   "id": "m17",
+   "company": "(주)켐트로스",
+   "title": "켐트로스, 4분기 연속 최대 매출 경신…PR 원소재 판매 확대",
+   "source": "디일렉",
+   "date": "2026-11-13",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WGlROTVtalJEZE1IdHV4aHZfMWZxZW90cVItbUl3V1Y1dExQVlNqVmRvVkhQc2RQWXFMQkpJNTlSRDRqbm5nMTg5ZDg5WmNwd0Itd3lKR2FfUWVlMjczVGtvaEt1QQ?oc=5"
+  },
+  {
    "id": "m45",
    "company": "(주)아이티엠반도체",
    "title": "나이스홀딩스, 아이티엠반도체 자금수혈 추진…에이치PE 물망",
@@ -450,14 +458,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10S1ZvTGlsd2VrSHViMEMwTVpWTkZBR2ZVYmNWVmtqdEdfOUtPLU9iZVdCRjJpQ3BZdE53ampNZDV3N0R3TkdaNkNucXhGSVR6MWRvWjNkUzNWT194MnFQNA?oc=5"
   },
   {
-   "id": "m17",
-   "company": "(주)켐트로스",
-   "title": "켐트로스, 4회차 CB 잔액 15억 전액 상환… 오버행 우려 해소",
-   "source": "데일리포스트",
-   "date": "2026-11-09",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yT3lKRENvSkVkNWRWdGpPbkowUjZ4QjdJc3JVSmVGZ3NQTGp3VXpTU2VvZWIwTDNERmMtTzhhR2JqSHY4eWdxaEE0UnprWWhCM2lzdmVvdXplQ1lyNEFSUkJ1TnkzWFRJWVltTkZYQdIBc0FVX3lxTE9rejJpQTBlTzZ1M3pQMzZDdko5c0R4cmZpbjF3TTBkWEFNOFZ4WllLZUp3Q19SV1NmSWdwTVpmZnpYZG8tQlNtUjlUV0YzVS1hTWh1cFpCRGVIbDFwM3NfTW9pb1BSU2xwcGRXaXhtVTQzd2s?oc=5"
-  },
-  {
    "id": "m49",
    "company": "(주)파인엠텍",
    "title": "파인엠텍, 부품 결함 해명문 돌연 삭제…애플과 소통부재·압박설",
@@ -482,6 +482,14 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
   },
   {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, 휴머노이드 로봇 배터리 검사시장 공략… 전담조직 신설",
+   "source": "마켓인",
+   "date": "2026-11-05",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVZi1YTlpFeDBLRW5GRkQzMjR0ZTRDTmoweVpyRjhDc3dKVVRKWFFHZGxNZ05KNENRd0F6NWpWaDVzRG9UT3ZRTDFva3dVQ3NXRmpYc2xJd1E3M2d3bTB6M214WVNzNjFYRlBxcl9wOHhYdWs?oc=5"
+  },
+  {
    "id": "m05",
    "company": "동화일렉트로라이트(주)",
    "title": "동화일렉트로라이트, K-BIC소듐 배터리 실증 연구 참여",
@@ -500,10 +508,10 @@
   {
    "id": "m19",
    "company": "(주)포스코퓨처엠",
-   "title": "포스코퓨처엠, 현대차와 흑연 자립 협력... 베트남 공장 1000억 투자 검토",
-   "source": "조선일보",
+   "title": "현대차, 포스코퓨처엠 베트남 음극재 사업에 1천억 투자 추진",
+   "source": "연합뉴스",
    "date": "2026-11-03",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOGk3WVVnanJpbi1fNVl1VERTZmJLRlRaTk5KcGFKX1dOWmx5a1B1V3VoaTJLVnF5eFZXTVFWSnc4RmdaX1VqbVl3cGROMFEyVFBmaUQwV0pRUFVfcWJFT3BMWmMza05HRXpYMjNoenRIY0p4X0FHUDE5aDE5Q0FvR25jQ1VfREh5eU54VG1XSQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUW1ZUlpFbDg1bFBCOEFjc2cwSTdyMG9iU093UzIwUC1PQ2U5TURoTW1DUEhYUnd2RC1EVmd3cWZJUFRlUlJNR2QtMjg3Q2kzUFMyQ1lpR0ZaRXPSAWBBVV95cUxOZGtheEhGb21DZDlES0FRdFVIS244UnZNRU5TOGhtWFFEdE41d3FmT2t6TTFXV0hXY1BPYTUwNEFESlJxaTZsMnBOUDN6aG5ZN29xdDNrc25LU1hWU2FBbmU?oc=5"
   },
   {
    "id": "m04",
@@ -548,10 +556,10 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
-   "source": "이투데이",
+   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
+   "source": "머니투데이",
    "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
   },
   {
    "id": "m49",
@@ -584,14 +592,6 @@
    "source": "한국경제",
    "date": "2026-10-14",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52SE5oWEh5X1hwVmZEUXFqLTRzeTItUUw5dDJRQ2NQd05scVg0TE1JSUVTdXlqZE1MV3lMT2x2cWpmQk5mVTVqdWxPR3dMLXV2eUZrYlAxd1dpZw?oc=5"
-  },
-  {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "“보이지 않는 배터리 결함 잡는다” 이노메트리, 검사 장비 첨단기지로 도약",
-   "source": "전기신문",
-   "date": "2026-10-14",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11ZHFIR21GcWdxRjJwTmJtU2JBdE13ck9NcXFvclZqeHJEajhZS1JoeWdRMWpzaEVDZmtGMEZubVlUV3l3cGswQUc5UjhLM21jVDMzLUtSdE5IWFBjZVZ0SnFHQkJGTkE1eDR4cNIBcEFVX3lxTFAzWGlCbm9kN3duU1pmLXJ5TThpTDFmSHZmNy1iejdSUUxVWGt3ZzVZT05uMFRxUlBhOVFXWmZ4X0MydERobEFMNHprYkhvVEVjZXZRMWZpRkt1NzM4VDFGamxmSWFtQVhRVEJaUlJsTWc?oc=5"
   },
   {
    "id": "m31",
