@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23 16:33",
+ "updated": "2026-12-23 22:38",
  "items": [
+  {
+   "id": "m02",
+   "company": "더블유씨피(주)",
+   "title": "더블유씨피, 현저한 시황변동 조회공시 요구…공시대상 존재 여부 답변 시한 12월24일",
+   "source": "파이낸스투데이",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kRHFtc1VoTmdyMWFTQzVKa0R3NEJrQ3hzZVZkUXg5YXF2b2tQRmc4ZVNrX0NOeFdwYUdJaFA3dkRZOTN1SVpJZHhaY1NIc2RQZWNyQjVxbml2c0ZaWXItdjB5MFQ4LVpNYWliWQ?oc=5"
+  },
   {
    "id": "m06",
    "company": "디아이동일(주)",
@@ -82,6 +90,14 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wd25XZ3FQTGRyb082bVp1MXNuZ0RmWU5VNVlTOW9xU1RiSWJmUmJaNllKOVBRTzdKUm82cmNvYnNwZGFxR0lQMk4xa2ZTZHlNUm5ZeEllMEpodGJlenNTRmZfQU4xZkt0dEpXU01DU27SAXRBVV95cUxPNUtpcEkzYmkzWENnLU42Nk9SWlJtS0txM044MUJteHJtNFd4RHRScGRXbElNVldsZWpDd2luLWZoWDlTZ1JSLVk1T1FLS0lSamdZWjdqenEtazE3cnowSHN2c0xVcFVBNWdhNGZEVEhYRUxoYg?oc=5"
   },
   {
+   "id": "m36",
+   "company": "(주)필에너지",
+   "title": "필에너지, 삼성SDI 의존도 99%…전고체 승부수에 유동성 복병",
+   "source": "IB토마토",
+   "date": "2026-12-14",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fTHRGNW5xVTJjMThGWEllVFVZbmtaamZoN245RVhWWEtTN3R4OTd5VnZxWE94ZEZjTUlCQ3YyQnF4TXdCbEFnV2g4dFlmaENNdkt1di1FYlU1UUZEd3g3elg2YjY5VDBtSmc?oc=5"
+  },
+  {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
    "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
@@ -114,20 +130,20 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdTZRaGdqUFRHNHhMdUQ2R3pVTGFkcVNvTkJvcmNYeEp3NFh5NEwyQVdRbC1wLUdILV9vdmN4a0Y3bmg4aVg1VG5zTTIxM1luSDg3SFNZWVMyQQ?oc=5"
   },
   {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
+   "source": "한국일보",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
+  },
+  {
    "id": "m10",
    "company": "성일하이텍(주)",
    "title": "중국에 닫힌 유럽 폐배터리 시장…포스코·성일하이텍 기회 잡나",
    "source": "지디넷코리아",
    "date": "2026-12-10",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Wb3d2dFhVQ1VZRWhHQ1dMTHlCV2xaZmpJdUdQNjVDSFN0TmdDckUtTFVxems5VW5aSVJVMUJsVlJ6VUJVdnAtZTV5Qy0wRTdpNGppX2xB?oc=5"
-  },
-  {
-   "id": "m36",
-   "company": "(주)필에너지",
-   "title": "필에너지 반등 시작됐다…북미 ESS 이어 전고체 배터리 장비 도전",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-10",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KemtYYUY3cGw1LTNCM3kzb0hkMTAtNkpISHJNRVFqRVpqU3Fxb2YyOXlrZWthbjBsSWtsaWFqNUdmWExJa2VyLWw4TVpXejVGTkx1R2pDMWxRcHFwWnJyNW5YOUItLXFLMm9TVDBLY2xvb2vSAXdBVV95cUxORXAxS3Myb0tVS3laTjc5X2RZT3A3MlNVbnBSdGtMNXEtUXBTbzNRUGlHUEtXdnRxbmpYQnVnUG9SNEFJVW9DbmZGNGU2QU5FR0lZRkZzY3JjZEpsUFhDMGlLUkxpaHM0eTBhYURHN29oSkx1RjNJMA?oc=5"
   },
   {
    "id": "m40",
@@ -144,14 +160,6 @@
    "source": "디일렉",
    "date": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMnhiemFBcGZlUDJGUzlyU0UwbElvN1d3NVVfdlNyY3hYRV94SzFpVldxSGZIU195Ry12UmctZWtpS0xQNk5CX2g0TkxRZHRycnhNbHgzdVltQWNrakoyOEdEdmtZdw?oc=5"
-  },
-  {
-   "id": "m40",
-   "company": "(주)보백씨엔에스",
-   "title": "보백씨엔에스, 창사 14년 만에 매출 1000억원 돌파…글로벌 도약 시동",
-   "source": "www.hidomin.com",
-   "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6cUVCREE4R1RhOV9FVmNfRmJESGJCazdIQ3FGYlluMUZVRGE3cHAwMDNkS1BkRDFRNUlmQWlFQmR0X2JmZko5RWI5MEdpQ2ZaOXhtWWdUZDl6ZnNEVV9qZXZ2STRmMWxWX3c?oc=5"
   },
   {
    "id": "m32",
@@ -180,18 +188,18 @@
   {
    "id": "m40",
    "company": "(주)보백씨엔에스",
+   "title": "배터리 핵심 소재 내재화…보백씨엔에스, 구미 고용 두 배로",
+   "source": "오늘경제",
+   "date": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JLWpNMktjWS14RmVRcVNhY2xneUtMelYwME0tWHFyYVNDQWVHb0FDNFdrcnVRdW40YkQ4bVRmZzdSNGpROFBOekQwd2pUczVNVHhOS0JHNFByWW16WnhDVTNkSXVsVTQwV2FUUUtfd1h0ck0?oc=5"
+  },
+  {
+   "id": "m40",
+   "company": "(주)보백씨엔에스",
    "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
    "source": "매일일보",
    "date": "2026-12-05",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
-   "source": "technovalue.com",
-   "date": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
   },
   {
    "id": "m11",
@@ -448,14 +456,6 @@
    "source": "데일리바이트",
    "date": "2026-11-10",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGRmWG9PdnJzZVlKcTFOVVRpYUNxbkZEZG9VMXJ0RV9wcnRVYWMya2JpSkI1Tkx5TzFOOTNrVDk5WnQzLUZXSmJrZXgzbHkxZE9zT0NleDJUSHZIby1kMFM2QW54S2pxb3dIeTZaRXZYWWp5OVh5emZ0VkkzUk1YaU5zMi1RMm82T3l2YW5vMVpybVlvSHc?oc=5"
-  },
-  {
-   "id": "m42",
-   "company": "(주)삼진엘앤디",
-   "title": "삼진엘앤디, 5주를 1주로…발행주식 499만주로 줄인다",
-   "source": "더팩트",
-   "date": "2026-11-10",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5U0xPTXVWSnZPSHlyTU5TdkxaMXJIQVpwcmpvRlo4QnZpWF9JSENhNUVjNGRmN2Z0WEhhX19oYUdKZkYzUVJyZk1FbWRIOTcwd3M4VHpQLW1aUdIBVEFVX3lxTE9uM0F5alkzMk9tWVMzVHhjbmNnQThsbnpNZ1dINFZPQmN5WnBMYVNsSUdrLXg0c1lyUGZEVl9SYXJiUDhNRWUzX2JTSW1GMXNFQlJSag?oc=5"
   },
   {
    "id": "m43",
