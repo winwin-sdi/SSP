@@ -76,6 +76,16 @@ def load_sent():
     return []
 
 
+def load_last_mail():
+    """마지막으로 (테스트가 아닌) 메일을 보낸 날짜(KST, YYYY-MM-DD). 없으면 빈 문자열."""
+    if SENT.exists():
+        try:
+            return str(json.loads(SENT.read_text(encoding="utf-8")).get("last_mail", ""))
+        except Exception:
+            return ""
+    return ""
+
+
 def pick_items(news_items, sent_keys, test_mode):
     since = (datetime.now(KST) - timedelta(days=recent_days(test_mode))).strftime("%Y-%m-%d")
     done = set(sent_keys)
@@ -224,6 +234,11 @@ def main():
     updated = data.get("updated", "")
 
     test_mode = bool(TEST_EMAIL)
+    today_kst = datetime.now(KST).strftime("%Y-%m-%d")
+    # 아침 메일은 예비 시각에도 예약돼 있습니다. 예약 실행인데 오늘 이미 보냈다면 건너뜁니다. (수동 실행은 항상 진행)
+    if os.environ.get("EVENT_NAME", "") == "schedule" and not test_mode and not DRY_RUN and load_last_mail() == today_kst:
+        print(f"오늘({today_kst}) 이미 뉴스 메일을 보냈습니다. 예비 시각 실행이므로 건너뜁니다.")
+        return 0
     to = [TEST_EMAIL] if test_mode else RECIPIENTS
     if not to:
         print("수신자(NEWS_MAIL_TO)가 설정되지 않아 메일을 보내지 않습니다.")
@@ -260,9 +275,9 @@ def main():
         return 1
     print("뉴스 메일을 발송했습니다.")
 
-    if not test_mode and items:   # 성공했을 때만 '보낸 기사'로 기록 (실패하면 다음 실행 때 다시 시도)
+    if not test_mode:   # 성공했을 때만 '보낸 기사'와 '오늘 발송 완료'를 기록 (실패하면 다음 실행 때 다시 시도)
         keys = (sent_keys + [sent_id(i) for i in items])[-KEEP_SENT:]
-        SENT.write_text(json.dumps({"keys": keys}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        SENT.write_text(json.dumps({"keys": keys, "last_mail": today_kst}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 0
 
 
