@@ -150,10 +150,10 @@ def build_mail(items, updated):
     if not items:
         blocks.append(
             '<tr><td align="center" style="padding:44px 36px 10px 36px;font-size:18px;font-weight:700;color:#1E2433;letter-spacing:-.3px">'
-            '오늘은 새 기사가 없습니다.</td></tr>'
+            '오늘은 새 뉴스가 없습니다.</td></tr>'
         )
-        text_lines.append("오늘은 새 기사가 없습니다.")
-    preheader = f"{today_kr} · " + (f"회원사 새 기사 {len(items)}건" if items else "오늘은 새 기사가 없습니다.")
+        text_lines.append("오늘은 새 뉴스가 없습니다.")
+    preheader = f"{today_kr} · " + (f"회원사 새 기사 {len(items)}건" if items else "오늘은 새 뉴스가 없습니다.")
     html = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><title>회원사 뉴스</title>\n<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
