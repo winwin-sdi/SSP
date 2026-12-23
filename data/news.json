@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 08:23",
+ "updated": "2026-12-23 09:12",
  "items": [
   {
    "id": "m06",
@@ -106,6 +106,14 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdTZRaGdqUFRHNHhMdUQ2R3pVTGFkcVNvTkJvcmNYeEp3NFh5NEwyQVdRbC1wLUdILV9vdmN4a0Y3bmg4aVg1VG5zTTIxM1luSDg3SFNZWVMyQQ?oc=5"
   },
   {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
+   "source": "한국일보",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
+  },
+  {
    "id": "m10",
    "company": "성일하이텍(주)",
    "title": "중국에 닫힌 유럽 폐배터리 시장…포스코·성일하이텍 기회 잡나",
@@ -176,14 +184,6 @@
    "source": "매일일보",
    "date": "2026-12-05",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
-   "source": "technovalue.com",
-   "date": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
   },
   {
    "id": "m11",
@@ -410,14 +410,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0RUJfSWIxbGxiR3NtMkxHcGJPZU5PczB1YWVhbjRRV2c2emlWOTF5azg4RzRIVkpjVWIxQ1hzZFNFSzUwVXhzMFo3V0llcHRXa3JEcktTMXVtZw?oc=5"
   },
   {
-   "id": "m17",
-   "company": "(주)켐트로스",
-   "title": "켐트로스, 4분기 연속 최대 매출 경신…PR 원소재 판매 확대",
-   "source": "디일렉",
-   "date": "2026-11-13",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WGlROTVtalJEZE1IdHV4aHZfMWZxZW90cVItbUl3V1Y1dExQVlNqVmRvVkhQc2RQWXFMQkpJNTlSRDRqbm5nMTg5ZDg5WmNwd0Itd3lKR2FfUWVlMjczVGtvaEt1QQ?oc=5"
-  },
-  {
    "id": "m45",
    "company": "(주)아이티엠반도체",
    "title": "나이스홀딩스, 아이티엠반도체 자금수혈 추진…에이치PE 물망",
@@ -448,6 +440,14 @@
    "source": "데일리바이트",
    "date": "2026-11-10",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGRmWG9PdnJzZVlKcTFOVVRpYUNxbkZEZG9VMXJ0RV9wcnRVYWMya2JpSkI1Tkx5TzFOOTNrVDk5WnQzLUZXSmJrZXgzbHkxZE9zT0NleDJUSHZIby1kMFM2QW54S2pxb3dIeTZaRXZYWWp5OVh5emZ0VkkzUk1YaU5zMi1RMm82T3l2YW5vMVpybVlvSHc?oc=5"
+  },
+  {
+   "id": "m42",
+   "company": "(주)삼진엘앤디",
+   "title": "삼진엘앤디, 5주를 1주로…발행주식 499만주로 줄인다",
+   "source": "더팩트",
+   "date": "2026-11-10",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5U0xPTXVWSnZPSHlyTU5TdkxaMXJIQVpwcmpvRlo4QnZpWF9JSENhNUVjNGRmN2Z0WEhhX19oYUdKZkYzUVJyZk1FbWRIOTcwd3M4VHpQLW1aUdIBVEFVX3lxTE9uM0F5alkzMk9tWVMzVHhjbmNnQThsbnpNZ1dINFZPQmN5WnBMYVNsSUdrLXg0c1lyUGZEVl9SYXJiUDhNRWUzX2JTSW1GMXNFQlJSag?oc=5"
   },
   {
    "id": "m43",
@@ -508,10 +508,10 @@
   {
    "id": "m19",
    "company": "(주)포스코퓨처엠",
-   "title": "현대차·포스코퓨처엠 '배터리 동맹'…베트남에 1천억 투자 추진",
-   "source": "비즈워치",
+   "title": "현대차, 포스코퓨처엠 베트남 음극재 사업에 1천억 투자 추진",
+   "source": "연합뉴스",
    "date": "2026-11-03",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMSE1iLXY0RHN1ZWdZOE85bzIzUEQ2YTJrOTg1NUVWeFpNYVg4Z0l2dUFzejROS1IxRXJqaGhRUDJfaTk0NXRwU3hrRmFzazF5bWczemY5bW9BRHR1QXk2RWRWaXhyeFM5NTUwMw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUW1ZUlpFbDg1bFBCOEFjc2cwSTdyMG9iU093UzIwUC1PQ2U5TURoTW1DUEhYUnd2RC1EVmd3cWZJUFRlUlJNR2QtMjg3Q2kzUFMyQ1lpR0ZaRXPSAWBBVV95cUxOZGtheEhGb21DZDlES0FRdFVIS244UnZNRU5TOGhtWFFEdE41d3FmT2t6TTFXV0hXY1BPYTUwNEFESlJxaTZsMnBOUDN6aG5ZN29xdDNrc25LU1hWU2FBbmU?oc=5"
   },
   {
    "id": "m04",
@@ -556,10 +556,10 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
-   "source": "머니투데이",
+   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
+   "source": "이투데이",
    "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
   },
   {
    "id": "m49",
@@ -640,6 +640,14 @@
    "source": "전자신문",
    "date": "2026-10-02",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CdEZrUGJoU1NFVmwzdG9rVVg3ZkN4X3EzTGRjcktCc2JNTW45cGthcGtocXNJbWlZV2hoRkNIT2NqbHJuZDFJSHlWcGNfdw?oc=5"
+  },
+  {
+   "id": "m17",
+   "company": "(주)켐트로스",
+   "title": "켐트로스, 반도체 PR 원료 기업으로 전환…\"중장기 성장 기대\"",
+   "source": "www.ebn.co.kr",
+   "date": "2026-09-30",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4d3ctQTF2Zkk2d0x3cXlNa1FqLU5oRS0zajhKdU9ZbVpZLXRyaWl3VzNXQ0NYNHk4elR6RTRrNkdqdlhWTURuT0JPUGlFaThmTWg5RUZ1eFRRSVBhSW0wQVBoVWJfdkdk?oc=5"
   },
   {
    "id": "m43",
