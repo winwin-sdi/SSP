@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612230813',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612231327',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -321,7 +321,7 @@ function refit(){cancelAnimationFrame(fitT);fitT=requestAnimationFrame(()=>fitNa
 window.addEventListener('resize',()=>{clearTimeout(refit.t);refit.t=setTimeout(refit,120);});
 /* ════ 공지·일정 ════ */
 const WD=['일','월','화','수','목','금','토'];
-const pd=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s||''));return m?new Date(+m[1],+m[2]-1,+m[3]):null;};
+const pd=s=>{const m=/^\s*(\d{4})-(\d{1,2})-(\d{1,2})\s*$/.exec(String(s||''));if(!m) return null;const d=new Date(+m[1],+m[2]-1,+m[3]);return(d.getMonth()===+m[2]-1&&d.getDate()===+m[3])?d:null;};
 const todayD=()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate());};
 const nType=n=>n.type||((n.time||n.place)?'일정':'공지');
 const nEnd=n=>pd(n.end)||pd(n.date);
@@ -339,7 +339,7 @@ function noticeSets(){
   return {
     up:ev.filter(n=>nEnd(n)>=t).sort((a,b)=>pd(a.date)-pd(b.date)),
     past:ev.filter(n=>nEnd(n)<t).sort((a,b)=>pd(b.date)-pd(a.date)).slice(0,5),
-    notes:all.filter(n=>nType(n)!=='일정').sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||String(b.date||'').localeCompare(String(a.date||'')))
+    notes:all.filter(n=>nType(n)!=='일정'||!pd(n.date)).sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||String(b.date||'').localeCompare(String(a.date||'')))
   };
 }
 function renderNoticeHome(){
@@ -359,7 +359,7 @@ function renderNoticeHome(){
 function noticeMoreHtml(){
   const {up,past,notes}=noticeSets();
   if(!up.length&&!past.length&&!notes.length) return `<div class="nt"><p>등록된 공지·일정이 없습니다.</p></div>`;
-  const link=n=>/^https:\/\//.test(n.link||'')?`<a class="btn btn-sm" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer">자세히 보기</a>`:'';
+  const link=n=>/^https?:\/\//.test(n.link||'')?`<a class="btn btn-sm" href="${esc(n.link)}" target="_blank" rel="noopener noreferrer">자세히 보기</a>`:'';
   const ev=(n,isPast)=>`<div class="nt${isPast?' past':''}"><div class="nd">${esc(nDateLabel(n))}${n.place?' · '+esc(n.place):''}</div><b>${esc(n.title)}</b>${n.body?`<p>${esc(n.body)}</p>`:''}<div class="nt-btns">${isPast?'':`<button class="btn btn-sm" data-act="ics" data-i="${n.i}">${icon('calendar')}캘린더에 추가</button>`}${link(n)}</div></div>`;
   const nt=n=>`<div class="nt"><div class="nd">${n.pin?'📌 ':''}${esc(n.date||'')}</div><b>${esc(n.title)}</b>${n.body?`<p>${esc(n.body)}</p>`:''}${link(n)?`<div class="nt-btns">${link(n)}</div>`:''}</div>`;
   return (up.length?`<div class="nt-h">다가오는 일정</div>`+up.map(n=>ev(n,false)).join(''):'')
@@ -408,11 +408,22 @@ function renderRecentM(){
   if(h){const c=recentChipsHtml('home');h.innerHTML=c?`<div class="stitle">최근 본 회원사<small><button class="lnk-x" data-act="clear-recent">지우기</button></small></div>`+c:'';}
   renderQuick();
 }
-const KW=['양극','음극','전해액','분리막','CAN','CAP','검사','설비','BMS','PCM','OLED'];
+/* 품목 키워드: 분과별 목록 (선택한 분과 업체 안에서 1곳 이상 해당하는 키워드만, 건수도 그 분과 기준) */
+const KW_BY_DIV={
+  '전체':['양극','음극','전해액','분리막','CAN','CAP','검사','설비','BMS','PCM','OLED'],
+  '소재극판':['양극','음극','활물질','전해액','분리막','동박','CAN','설비','OLED'],
+  '셀조립':['CAN','CAP','검사','프레스','사출','용접','포메이션','권취','설비'],
+  '모듈팩':['BMS','PCM','ESS','자동화','HVC','충방전','냉각','보호회로','설비']
+};
 function kwHtml(){
-  if(!S.kwCnt) S.kwCnt=KW.map(k=>({k,n:S.members.filter(m=>searchMatch(m,tokens(k)).ok).length})).filter(x=>x.n>0);
+  const dv=S.div||'전체';
+  /* 분과·지역·담당·즐겨찾기 필터를 모두 반영한 범위 안에서 센다 (눌렀을 때 결과가 0곳이 되지 않도록) */
+  const pool=S.members.filter(m=>(dv==='전체'||m.division===dv)&&(S.region==='전체'||m.region===S.region)
+    &&(S.kind==='전체'||m.staff.some(s=>s.kind===S.kind))&&(!S.onlyFav||S.favs.has(m.id)));
+  const kws=(KW_BY_DIV[dv]||KW_BY_DIV['전체']).map(k=>({k,n:pool.filter(m=>searchMatch(m,tokens(k)).ok).length})).filter(x=>x.n>0);
   const cur=S.q.trim().toLowerCase();
-  return `<div class="qk-l">품목 키워드</div><div class="rc-row kw-row">${S.kwCnt.map(x=>`<button class="chip" data-act="kw" data-v="${esc(x.k)}" aria-pressed="${cur===x.k.toLowerCase()}">${esc(x.k)} <small>${x.n}</small></button>`).join('')}</div>`;
+  if(!kws.length) return '';
+  return `<div class="qk-l">품목 키워드</div><div class="rc-row kw-row">${kws.map(x=>`<button class="chip" data-act="kw" data-v="${esc(x.k)}" aria-pressed="${cur===x.k.toLowerCase()}">${esc(x.k)} <small>${x.n}</small></button>`).join('')}</div>`;
 }
 function renderQuick(){
   const el=$('#dir-quick');if(!el||!S.ready) return;
@@ -850,7 +861,7 @@ function renderRules(){
   $('#rq-clear').hidden=!q;
   let shown=0;
   let html=R.chapters.map((ch,ci)=>{
-    const arts=ch.articles.filter(a=>!toks.length||toks.every(t=>(a.no+' '+a.title+' '+a.body).toLowerCase().indexOf(t)>=0));
+    const arts=ch.articles.filter(a=>{if(!toks.length) return true;const h=(a.no+' '+a.title+' '+a.body).toLowerCase(),hc=choStr(h);return toks.every(t=>(isCho(t)?hc:h).indexOf(t)>=0);});
     if(toks.length&&!arts.length) return '';
     shown+=arts.length;
     const open=toks.length?true:S.openCh.has(ci);
@@ -868,7 +879,8 @@ function renderRules(){
   const ap=R.appendix;
   if(ap){
     const apText=(ap.title+' '+ap.rows.map(r=>r.join(' ')).join(' ')+' '+(ap.note||'')).toLowerCase();
-    if(!toks.length||toks.every(t=>apText.indexOf(t)>=0)){
+    const apCho=choStr(apText);
+    if(!toks.length||toks.every(t=>(isCho(t)?apCho:apText).indexOf(t)>=0)){
       shown++;
       html+=`<div class="adb"><div class="adt">${icon('info')} ${esc(ap.title)}</div>
         <table class="kt"><thead><tr>${ap.columns.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead>
@@ -984,7 +996,7 @@ function setupHistory(){
     if(S.page==='dir'&&S.q){clearSearch();return;}
     if(S.page==='rules'&&$('#rq').value){$('#rq').value='';renderRules();return;}
     if(S.page==='detail'){goBack();return;}
-    if(S.page!=='home') showPage('home');
+    if(S.page!=='home'){showPage('home');return;}   // 다른 화면에서는 홈으로만 이동 (종료 안내는 홈에서만)
     vibrate([10,30,10]);
     toast('뒤로가기를 한번 더 누르면 앱이 종료됩니다',2000,true);
     armed=true;clearTimeout(timer);timer=setTimeout(()=>{armed=false;},2000);
@@ -1171,7 +1183,7 @@ const ACT={
     else toast(r?'새 뉴스를 불러왔습니다':'이미 최신입니다 · '+(S.newsAt||before||'').slice(5,16)+' 갱신',2200);
   },
   'home-tab':t=>{if(S.homeTab==='news'&&t.dataset.v!=='news') S.newsFresh=null;S.homeTab=['members','news'].includes(t.dataset.v)?t.dataset.v:'leaders';try{sessionStorage.setItem('ssp_home_tab',S.homeTab);}catch(e){}renderLeaders();renderNewsHome();refit();},
-  'goto-div':t=>{S.q='';$('#si').value='';setDivision(t.dataset.v,false);showTab('dir');},
+  'goto-div':t=>{S.q='';$('#si').value='';S.region='전체';S.kind='전체';S.onlyFav=false;setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,
   'open-filter':openFilter,
