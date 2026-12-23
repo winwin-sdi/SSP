@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23 09:12",
+ "updated": "2026-12-23 09:24",
  "items": [
   {
    "id": "m06",
    "company": "디아이동일(주)",
    "title": "[딜 인사이드] 디아이동일, 美로봇기업에 230억 베팅…내달 생산 돌입",
-   "source": "블로터",
+   "source": "Daum",
    "date": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91X2FqbWtWOG85QjZUY1dfVFRaVUpCaU1wdmNzMVF1VHNYWUxNWmFCdDVMOHpXQXZ2cTRwanBCcUxRV1ZQZ3E1NjRmWUZFVUhrU0pYZURzMnRHcU5SZ0JGYjZaR2daczhK0gFsQVVfeXFMUFJoYVlqaEctRUZ2QzVoNXQwTEFfWGZGNi1PYmNNRXF3dmVnV0Y4bDZJNWktUkd6Q2lhSzFJOG5hdXhXVGJfQTJPQmZ5azFhTjR5RGFBTUJJUWdVZmN2eklZVHZiUnQ1SEtBbDhM?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LSUptSkdnU3RjT2RsaFd0QWsyRVJuU2REaHhsczY2RXpGeFE1eF9CMWhsYjROZlZVQkZJaGJteERvV1dSdWtWSzdVSQ?oc=5"
   },
   {
    "id": "m06",
@@ -106,14 +106,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdTZRaGdqUFRHNHhMdUQ2R3pVTGFkcVNvTkJvcmNYeEp3NFh5NEwyQVdRbC1wLUdILV9vdmN4a0Y3bmg4aVg1VG5zTTIxM1luSDg3SFNZWVMyQQ?oc=5"
   },
   {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
-   "source": "한국일보",
-   "date": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
-  },
-  {
    "id": "m10",
    "company": "성일하이텍(주)",
    "title": "중국에 닫힌 유럽 폐배터리 시장…포스코·성일하이텍 기회 잡나",
@@ -144,6 +136,14 @@
    "source": "디일렉",
    "date": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMnhiemFBcGZlUDJGUzlyU0UwbElvN1d3NVVfdlNyY3hYRV94SzFpVldxSGZIU195Ry12UmctZWtpS0xQNk5CX2g0TkxRZHRycnhNbHgzdVltQWNrakoyOEdEdmtZdw?oc=5"
+  },
+  {
+   "id": "m32",
+   "company": "(주)엠오티",
+   "title": "엠오티, 무역의 날 '천만불 수출의 탑' 수상",
+   "source": "뉴시스",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HcHhhQkFKclVSWE13VzRtZzBjN3BxMTB1ZXlIamFxNHhVTERzZno2UkJLRGxiQW43a1VpY1ZsTUhUb20yYkUyb3IxUTRnblpjR09MR2x3V3dpNkluaEY1etIBeEFVX3lxTE8xQmpSalRtUWxIS0cxR3hCNWRGa2ZLYmxsUXpYZDhmT1hzcjVrYW1GY1lqRTZxLWtFdWtxd2NWeExpZlJEOHFkWjBPNEdVb1J4c2ZuRHZjNldZM29ZTGQza05VNXgxZ3I0T1hoNUZ0aVpCNzc0M2E3Tw?oc=5"
   },
   {
    "id": "m40",
@@ -184,6 +184,14 @@
    "source": "매일일보",
    "date": "2026-12-05",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
+   "source": "technovalue.com",
+   "date": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
   },
   {
    "id": "m11",
@@ -410,6 +418,14 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0RUJfSWIxbGxiR3NtMkxHcGJPZU5PczB1YWVhbjRRV2c2emlWOTF5azg4RzRIVkpjVWIxQ1hzZFNFSzUwVXhzMFo3V0llcHRXa3JEcktTMXVtZw?oc=5"
   },
   {
+   "id": "m17",
+   "company": "(주)켐트로스",
+   "title": "켐트로스, 4분기 연속 최대 매출 경신…PR 원소재 판매 확대",
+   "source": "디일렉",
+   "date": "2026-11-13",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WGlROTVtalJEZE1IdHV4aHZfMWZxZW90cVItbUl3V1Y1dExQVlNqVmRvVkhQc2RQWXFMQkpJNTlSRDRqbm5nMTg5ZDg5WmNwd0Itd3lKR2FfUWVlMjczVGtvaEt1QQ?oc=5"
+  },
+  {
    "id": "m45",
    "company": "(주)아이티엠반도체",
    "title": "나이스홀딩스, 아이티엠반도체 자금수혈 추진…에이치PE 물망",
@@ -442,28 +458,12 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGRmWG9PdnJzZVlKcTFOVVRpYUNxbkZEZG9VMXJ0RV9wcnRVYWMya2JpSkI1Tkx5TzFOOTNrVDk5WnQzLUZXSmJrZXgzbHkxZE9zT0NleDJUSHZIby1kMFM2QW54S2pxb3dIeTZaRXZYWWp5OVh5emZ0VkkzUk1YaU5zMi1RMm82T3l2YW5vMVpybVlvSHc?oc=5"
   },
   {
-   "id": "m42",
-   "company": "(주)삼진엘앤디",
-   "title": "삼진엘앤디, 5주를 1주로…발행주식 499만주로 줄인다",
-   "source": "더팩트",
-   "date": "2026-11-10",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5U0xPTXVWSnZPSHlyTU5TdkxaMXJIQVpwcmpvRlo4QnZpWF9JSENhNUVjNGRmN2Z0WEhhX19oYUdKZkYzUVJyZk1FbWRIOTcwd3M4VHpQLW1aUdIBVEFVX3lxTE9uM0F5alkzMk9tWVMzVHhjbmNnQThsbnpNZ1dINFZPQmN5WnBMYVNsSUdrLXg0c1lyUGZEVl9SYXJiUDhNRWUzX2JTSW1GMXNFQlJSag?oc=5"
-  },
-  {
    "id": "m43",
    "company": "(주)서진시스템",
    "title": "서진시스템, 계열사 운영자금 600억 조달… 베트남 법인 재무 악화 맞물려 주목",
    "source": "뉴스토마토",
    "date": "2026-11-10",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10S1ZvTGlsd2VrSHViMEMwTVpWTkZBR2ZVYmNWVmtqdEdfOUtPLU9iZVdCRjJpQ3BZdE53ampNZDV3N0R3TkdaNkNucXhGSVR6MWRvWjNkUzNWT194MnFQNA?oc=5"
-  },
-  {
-   "id": "m17",
-   "company": "(주)켐트로스",
-   "title": "켐트로스, 4회차 CB 잔액 15억 전액 상환… 오버행 우려 해소",
-   "source": "데일리포스트",
-   "date": "2026-11-09",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yT3lKRENvSkVkNWRWdGpPbkowUjZ4QjdJc3JVSmVGZ3NQTGp3VXpTU2VvZWIwTDNERmMtTzhhR2JqSHY4eWdxaEE0UnprWWhCM2lzdmVvdXplQ1lyNEFSUkJ1TnkzWFRJWVltTkZYQdIBc0FVX3lxTE9rejJpQTBlTzZ1M3pQMzZDdko5c0R4cmZpbjF3TTBkWEFNOFZ4WllLZUp3Q19SV1NmSWdwTVpmZnpYZG8tQlNtUjlUV0YzVS1hTWh1cFpCRGVIbDFwM3NfTW9pb1BSU2xwcGRXaXhtVTQzd2s?oc=5"
   },
   {
    "id": "m49",
@@ -556,10 +556,10 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
-   "source": "이투데이",
+   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
+   "source": "머니투데이",
    "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
   },
   {
    "id": "m49",
