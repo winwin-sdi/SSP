@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612231327',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612231606',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -460,13 +460,13 @@ function updateNewsBadge(){
   const links=(S.news||[]).filter(n=>/^https?:\/\//.test(n.link||'')).slice(0,20).map(n=>n.link);
   let b=btn.querySelector('.nbadge');
   if(!links.length){if(b) b.remove();return;}
+  /* 기준(ssp_news_seen)은 최초 방문 때만 저장. 이후 기준에 없던 기사는 직접 눌러 읽기 전까지 배지·NEW 유지 */
   let seen=store.get('ssp_news_seen',null);
-  if(Array.isArray(seen)){   // 배지에 잡힌 새 기사를 목록에서도 표시하기 위해 기억 (탭을 떠나면 해제)
-    const fr=links.filter(l=>seen.indexOf(l)<0);
-    if(fr.length){S.newsFresh=S.newsFresh||new Set();fr.forEach(l=>S.newsFresh.add(l));}
-  }
-  if(!Array.isArray(seen)||S.homeTab==='news'){store.set('ssp_news_seen',links);seen=links;}
-  const n=links.filter(l=>seen.indexOf(l)<0).length;
+  if(!Array.isArray(seen)){store.set('ssp_news_seen',links);seen=links;}
+  const read=store.get('ssp_news_read',[]);
+  const fr=links.filter(l=>seen.indexOf(l)<0&&read.indexOf(l)<0);
+  S.newsFresh=new Set(fr);
+  const n=fr.length;
   if(n>0){
     if(!b){b=document.createElement('i');b.className='nbadge';btn.appendChild(b);}
     b.textContent=n>9?'9+':String(n);b.setAttribute('aria-label','새 기사 '+n+'건');
@@ -503,7 +503,9 @@ function renderNewsHome(){
   const el=$('#home-news');if(!el) return;
   const all=(S.news||[]).filter(n=>/^https?:\/\//.test(n.link||''));
   if(!all.length){el.innerHTML=S.homeTab==='news'?`<div class="stitle">회원사 뉴스</div><div class="note-line">표시할 뉴스가 아직 없습니다.</div>`:'';return;}
-  const nOnly=S.homeTab==='news',N=5,showAll=S.newsAll||nOnly,list=showAll?all.slice(0,20):all.slice(0,N);
+  const nOnly=S.homeTab==='news',N=5,showAll=S.newsAll||nOnly,fr0=S.newsFresh||new Set();
+  /* 접힌 상태에서도 뱃지에 잡힌 새 기사는 순서 상관없이 항상 목록에 보이게 함 */
+  const list=showAll?all.slice(0,20):all.slice(0,20).filter((n,i)=>i<N||fr0.has(n.link));
   const md=d=>{const a=String(d||'').split('-');return a.length>2?(+a[1])+'.'+(+a[2]):'';};
   const more=(all.length>3&&!nOnly)?`<button class="up-more" data-act="news-more" aria-expanded="${S.newsAll}">${S.newsAll?'접기':'뉴스 더 보기'}</button>`:'';
   const ago=agoText(S.newsAt),fresh=S.newsFresh||new Set();
@@ -1182,7 +1184,7 @@ const ACT={
     if(r===null) toast('뉴스를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요',2600,true);
     else toast(r?'새 뉴스를 불러왔습니다':'이미 최신입니다 · '+(S.newsAt||before||'').slice(5,16)+' 갱신',2200);
   },
-  'home-tab':t=>{if(S.homeTab==='news'&&t.dataset.v!=='news') S.newsFresh=null;S.homeTab=['members','news'].includes(t.dataset.v)?t.dataset.v:'leaders';try{sessionStorage.setItem('ssp_home_tab',S.homeTab);}catch(e){}renderLeaders();renderNewsHome();refit();},
+  'home-tab':t=>{S.homeTab=['members','news'].includes(t.dataset.v)?t.dataset.v:'leaders';try{sessionStorage.setItem('ssp_home_tab',S.homeTab);}catch(e){}renderLeaders();renderNewsHome();refit();},
   'goto-div':t=>{S.q='';$('#si').value='';S.region='전체';S.kind='전체';S.onlyFav=false;setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,
@@ -1228,6 +1230,13 @@ const ACT={
 };
 let lpTimer=null,lpFired=false,lpX=0,lpY=0;
 function setupEvents(){
+  document.addEventListener('click',e=>{   // 새 기사를 눌러 읽으면 NEW·배지에서 제외
+    const a=e.target.closest&&e.target.closest('a.news-row.is-new');if(!a) return;
+    const href=a.getAttribute('href'),rd=store.get('ssp_news_read',[]);
+    if(rd.indexOf(href)<0){rd.push(href);store.set('ssp_news_read',rd.slice(-200));}
+    a.classList.remove('is-new');const m=a.querySelector('.news-new');if(m) m.remove();
+    updateNewsBadge();
+  },true);
   document.addEventListener('click',e=>{
     if(e.target.classList&&e.target.classList.contains('modal')&&e.target.id!=='lightbox'){closeModal(e.target.id);return;}
     const t=e.target.closest('[data-act]');if(!t) return;
