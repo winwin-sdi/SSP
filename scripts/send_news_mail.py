@@ -234,6 +234,10 @@ def main():
     if test_mode:
         items = items[:8]
         print(f"TEST MODE: {TEST_EMAIL} 로 최근 기사 {len(items)}건 샘플만 발송합니다.")
+    if not items and (NEWS.parent / ".fetch_failed").exists() and not DRY_RUN:
+        # 구글이 수집을 막아 이번 회차 검색이 전부 실패한 것이므로 "새 뉴스 없음" 메일을 보내면 오해를 줌
+        print("이번 회차 뉴스 수집이 전부 실패해 메일을 보내지 않습니다. (다음 회차에 다시 시도)")
+        return 0
     if not items:
         print("새로 보낼 기사가 없습니다. → '새 뉴스가 없습니다' 안내 메일을 보냅니다.")
 

@@ -32,6 +32,8 @@ FILTER = ROOT / "data" / "news_filter.json"
 OUT = ROOT / "data" / "news.json"                 # 웹(회원사용) · 저장소에 올라감
 MAIL_OUT = ROOT / "data" / "news_internal.json"   # 메일(내부용, 경쟁사 기사 포함) · 저장소에 올리지 않음
 
+FAIL_MARK = ROOT / "data" / ".fetch_failed"       # 이번 회차 수집이 전부 실패했을 때만 생김 (git add 대상 아님)
+
 KST = timezone(timedelta(hours=9))
 DAYS = 90          # 최근 며칠 이내 기사만
 PER_COMPANY = 3    # 회사당 최대 건수
@@ -127,6 +129,10 @@ def main():
     try:
         sys.stdout.reconfigure(line_buffering=True)   # Actions 로그에 진행 상황이 바로 보이게
     except Exception:
+        pass
+    try:
+        FAIL_MARK.unlink()
+    except FileNotFoundError:
         pass
     flt = load_filter()
     comp = [c.lower() for c in flt["competitors"]]
@@ -231,6 +237,11 @@ def main():
 
     print("검색 성공 %d · 실패 %d · 수집 %d건" % (ok, fail, len(items)))
     if ok == 0:  # 전부 실패하면 기존 파일을 지우지 않음
+        # 메일 단계가 "수집 실패"와 "정말 새 뉴스 없음"을 구분하도록 표시 파일을 남김 (저장소에는 올리지 않음)
+        try:
+            FAIL_MARK.write_text("collect-failed\n", encoding="utf-8")
+        except Exception:
+            pass
         # 구글 쪽 일시 장애일 수 있으므로 작업을 '실패'로 끝내지 않음 (실패로 끝내면 뒤의 메일 발송 단계가 건너뛰어짐).
         # 메일 단계는 저장소의 기존 news.json 으로 계속 진행하고, 경고만 남깁니다.
         print("모든 검색이 실패해 기존 news.json 을 유지합니다.")
