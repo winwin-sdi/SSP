@@ -3,6 +3,9 @@ name: News Update
 on:
   schedule:
     - cron: '27 21 * * 0-4'  # 한국 시간 월~금 06:27 (뉴스 수집 + 뉴스 메일 발송)
+    - cron: '57 21 * * 0-4'  # 06:57 예비 (GitHub가 위 실행을 건너뛰었을 때만 의미 · 이미 보냈으면 자동으로 건너뜀)
+    - cron: '27 22 * * 0-4'  # 07:27 예비
+    - cron: '7 23 * * 0-4'   # 08:07 예비
     - cron: '5 0-9 * * 1-5'  # 한국 시간 평일 09:05~18:05 매시간 (뉴스 수집만 · 웹 화면을 최신으로 유지)
     - cron: '0 8 * * 0,6'    # 한국 시간 주말 17:00 (뉴스 수집만)
   workflow_dispatch:
@@ -53,13 +56,14 @@ jobs:
       # 수신자 주소는 저장소에 적지 않고 Secret(NEWS_MAIL_TO)에서만 읽습니다.
       - name: Send news mail
         if: >-
-          (github.event_name == 'schedule' && github.event.schedule == '27 21 * * 0-4') ||
+          (github.event_name == 'schedule' && (github.event.schedule == '27 21 * * 0-4' || github.event.schedule == '57 21 * * 0-4' || github.event.schedule == '27 22 * * 0-4' || github.event.schedule == '7 23 * * 0-4')) ||
           (github.event_name == 'workflow_dispatch' &&
             (github.event.inputs.send_mail == 'true' || github.event.inputs.test_email != '' || github.event.inputs.dry_run == 'true'))
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           NEWS_MAIL_TO: ${{ secrets.NEWS_MAIL_TO }}
+          EVENT_NAME: ${{ github.event_name }}
           TEST_EMAIL: ${{ github.event.inputs.test_email }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
           APP_URL: https://winwin-sdi.github.io/SSP/
