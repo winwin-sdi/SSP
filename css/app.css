@@ -674,6 +674,12 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   .nb .nl{font-size:var(--fs-sm)}
   .nb::before{display:block;top:auto;bottom:0;border-radius:3px 3px 0 0}
   .nb[aria-current="page"]::before{width:40px}
+  /* 현재 메뉴를 PC와 같은 남색 알약으로 */
+  nav{padding:5px 8px;gap:4px}
+  .nb{height:38px;border-radius:999px;transition:background .2s,color .2s,box-shadow .2s}
+  .nb::before{display:none!important}
+  .nb[aria-current="page"]{background:linear-gradient(155deg,#1B2A63 0%,#2B4399 100%);color:#fff;box-shadow:0 2px 6px rgba(27,42,99,.28)}
+  .nb[aria-current="page"] .nl,.nb[aria-current="page"] .ico{color:#fff}
   .page{padding-bottom:calc(env(safe-area-inset-bottom) + 72px)}
   #toast{bottom:calc(24px + env(safe-area-inset-bottom))}
 }
