@@ -103,6 +103,12 @@ FONT = "'Pretendard','Pretendard Variable','Noto Sans KR','Malgun Gothic','Apple
 WEEK = ["월", "화", "수", "목", "금", "토", "일"]
 
 
+def make_subject(now=None):
+    """메일 제목: [12/23(수)] SSP 회원사 Daily News"""
+    now = now or datetime.now(KST)
+    return f"[{now.month}/{now.day}({WEEK[now.weekday()]})] SSP 회원사 Daily News"
+
+
 def build_mail(items, updated):
     app = escape(APP_URL)
     hive = escape(APP_URL.rstrip("/") + "/img/hive-tile.png")   # 헤더 벌집 무늬 (수첩 사이트의 이미지, 안 보이면 남색 그라데이션만)
@@ -225,7 +231,7 @@ def main():
         print("새로 보낼 기사가 없습니다.")
         return 0
 
-    subject = f"[SSP] 회원사 뉴스 {datetime.now(KST).strftime('%m.%d')} · 새 기사 {len(items)}건"
+    subject = make_subject()
     print(f"대상 기사 {len(items)}건 → 수신자 {len(to)}명")
     if DRY_RUN:
         for it in items:
