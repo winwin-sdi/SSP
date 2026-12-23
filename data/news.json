@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23 22:38",
+ "updated": "2026-12-24 08:43",
  "items": [
+  {
+   "id": "m16",
+   "company": "(주)천보",
+   "title": "㈜천보신소재 중원산업단지에 500억 원 신규 투자",
+   "source": "뉴데일리 충청세종",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3TmlqQ2ZjUTRoZkdnSkJkV2E1Qk1INjNiX3Y1OHg2WDJUelZsUlJqbTlGNWxnQWJYY21wVmRvYzBpRUtSM2EwUFhBYjZ5SHBhVk5FMlV0bWptMEZvdzJVVDkxek9IMjhqTlhnSFh3Nmd6Q1MxdjZtMnNB?oc=5"
+  },
   {
    "id": "m02",
    "company": "더블유씨피(주)",
@@ -26,14 +34,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84WkgydWhST0lVYWk5TlI3M0puSWNtM2YyXy0yeHZOcjJXM0h3YW9VZm56ZkttTXBueXNKd2xGdHBJOHJ0UTFUMzhlbThrN3B4?oc=5"
   },
   {
-   "id": "m16",
-   "company": "(주)천보",
-   "title": "실적 회복 늦어지는 천보…새만금 신공장 출하량 관건",
-   "source": "MTN 머니투데이방송",
-   "date": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nWGEzY0JnMW95eW5VYlFvMFAxRURPRGZWVExTZDVpZlhQem9HbXpKZzJ5SE45MVN1QnFYYURRbVpKeFlaNDh4V3dGMDZpZFdDYkhXTE5sWmd3bkdVSU80?oc=5"
-  },
-  {
    "id": "m10",
    "company": "성일하이텍(주)",
    "title": "성일하이텍, 3공장 풀가동 안착……내년 LFP 재활용 사업 시동",
@@ -52,10 +52,10 @@
   {
    "id": "m36",
    "company": "(주)필에너지",
-   "title": "필에너지, 이형노 대표이사 선임…각자대표 체제 전환",
-   "source": "머니투데이",
+   "title": "필에너지, 이형노 신임 대표 선임…공동대표 체제 전환",
+   "source": "아시아경제",
    "date": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yQ19WQnd5aWRrRmtkdjRnMUxYc1A1Q2pubXI1Y2N0NXBKY0pLYVl4WTVmeDVNTlR4S0toM3I1VWpjWl9SSk4zeFAwOVhXODN2dzhXRF9VYkN3c211Sy1WcDdIcHNyNFBn0gFuQVVfeXFMT1Iyb01QU0VaMmFiR3RpQkhhSnlOd25xejlxWDVDbzdxRnhNYzZVclV3bEphdkVSY0VOTkFqUUlWbVJuOVg4NjhEWnFrVzhydk9zVmtYbGh1WkRYa3I1ZmhFODVfVXhyR2lXUFFBSXc?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZUFTdEg5Vy1EcUd0Z240NHk4ZW1SU0VxZDZjSEl0VGRQYWVWR2tRUGVLYmZ0V2IycXl2ZlpXbXcwOXc0cTZnandtQlQ0cjRHbWpxQ3pSeDg2RzRxRkRlQg?oc=5"
   },
   {
    "id": "m38",
@@ -74,6 +74,14 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY19odmhlelRZZnc1UWpfU0MxYmlhbnlCNFpGVVpiN2o4STRBZkYzRVZzS1JKTmlhMDBfM1VCMUhIb3BDZDk2MWJzZ085bWpEWTRFRVF6S0JjQQ?oc=5"
   },
   {
+   "id": "m26",
+   "company": "(주)상아프론테크",
+   "title": "상아프론테크, 2026 사업연도 결산 배당기준일 이사회 결의로 정한다",
+   "source": "디지털투데이",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55ZERsWHJZX3ZKZ0RIdnN6YU5OOWU3dUo4Yk0ydnREYUVFWmk0MFhmcDd1WkZiTzRkRko0dHI5UHlzd0JnMmtDOUNWQmd6dkJtMjZzSTdrQjZ0aW81TFppZzRkNkcyc0Y3RDNTWk1BbGR6U2NkU2ZGbTJtUQ?oc=5"
+  },
+  {
    "id": "m13",
    "company": "(주)에코프로비엠",
    "title": "EU, 한국산 배터리 우대 제외 … 헝가리 선제 투자 에코프로비엠 ‘안도’, 포스코퓨처엠 ‘한숨’",
@@ -90,12 +98,12 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wd25XZ3FQTGRyb082bVp1MXNuZ0RmWU5VNVlTOW9xU1RiSWJmUmJaNllKOVBRTzdKUm82cmNvYnNwZGFxR0lQMk4xa2ZTZHlNUm5ZeEllMEpodGJlenNTRmZfQU4xZkt0dEpXU01DU27SAXRBVV95cUxPNUtpcEkzYmkzWENnLU42Nk9SWlJtS0txM044MUJteHJtNFd4RHRScGRXbElNVldsZWpDd2luLWZoWDlTZ1JSLVk1T1FLS0lSamdZWjdqenEtazE3cnowSHN2c0xVcFVBNWdhNGZEVEhYRUxoYg?oc=5"
   },
   {
-   "id": "m36",
-   "company": "(주)필에너지",
-   "title": "필에너지, 삼성SDI 의존도 99%…전고체 승부수에 유동성 복병",
-   "source": "IB토마토",
-   "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fTHRGNW5xVTJjMThGWEllVFVZbmtaamZoN245RVhWWEtTN3R4OTd5VnZxWE94ZEZjTUlCQ3YyQnF4TXdCbEFnV2g4dFlmaENNdkt1di1FYlU1UUZEd3g3elg2YjY5VDBtSmc?oc=5"
+   "id": "m19",
+   "company": "(주)포스코퓨처엠",
+   "title": "美 배터리·양극재 안보조사…포스코퓨처엠 기회와 위기",
+   "source": "경북매일",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFVTUwSGNQcWVWbDVwVFZMWUpReE1WUTBNUzVEMHdVc0NlRGhzejRmUkpPMk1wREM2b0Z6Q1pRLUwtOWN0SjU5N3ZaN3RpMEJEb3JLWGdabHhOQQ?oc=5"
   },
   {
    "id": "m15",
@@ -122,14 +130,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NMlIzbmZCUXVMZUhuRjN0ajNTc0Vjc3BxNURmM1R3ZGVnQjJqYXF0OFgxZnJOak1KQ1NDbk8xc0VqWlNSMjRHdnFGdUE4ai1jQzc1Slg0dmh2dw?oc=5"
   },
   {
-   "id": "m19",
-   "company": "(주)포스코퓨처엠",
-   "title": "포스코홀딩스, 호주 리튬·캐나다 동맹 합류…포스코퓨처엠 ‘날개’",
-   "source": "경북매일",
-   "date": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdTZRaGdqUFRHNHhMdUQ2R3pVTGFkcVNvTkJvcmNYeEp3NFh5NEwyQVdRbC1wLUdILV9vdmN4a0Y3bmg4aVg1VG5zTTIxM1luSDg3SFNZWVMyQQ?oc=5"
-  },
-  {
    "id": "m12",
    "company": "(주)SFA넥셀",
    "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
@@ -144,6 +144,14 @@
    "source": "지디넷코리아",
    "date": "2026-12-10",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Wb3d2dFhVQ1VZRWhHQ1dMTHlCV2xaZmpJdUdQNjVDSFN0TmdDckUtTFVxems5VW5aSVJVMUJsVlJ6VUJVdnAtZTV5Qy0wRTdpNGppX2xB?oc=5"
+  },
+  {
+   "id": "m36",
+   "company": "(주)필에너지",
+   "title": "필에너지 반등 시작됐다…북미 ESS 이어 전고체 배터리 장비 도전",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KemtYYUY3cGw1LTNCM3kzb0hkMTAtNkpISHJNRVFqRVpqU3Fxb2YyOXlrZWthbjBsSWtsaWFqNUdmWExJa2VyLWw4TVpXejVGTkx1R2pDMWxRcHFwWnJyNW5YOUItLXFLMm9TVDBLY2xvb2vSAXdBVV95cUxORXAxS3Myb0tVS3laTjc5X2RZT3A3MlNVbnBSdGtMNXEtUXBTbzNRUGlHUEtXdnRxbmpYQnVnUG9SNEFJVW9DbmZGNGU2QU5FR0lZRkZzY3JjZEpsUFhDMGlLUkxpaHM0eTBhYURHN29oSkx1RjNJMA?oc=5"
   },
   {
    "id": "m40",
@@ -200,6 +208,14 @@
    "source": "매일일보",
    "date": "2026-12-05",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
+   "source": "technovalue.com",
+   "date": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
   },
   {
    "id": "m11",
@@ -402,14 +418,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
   },
   {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "SFA넥셀 3분기 매출 33% 감소...순손실 전환",
-   "source": "Tbc.co.kr",
-   "date": "2026-11-13",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQblQyOG9ONlpuTmdWN3FZUGMwRlE5N1NvbWc5UDFKTXdDZDdocDRqZGVQZFlERkN1UGQ0TFlwc0xOZkJVRjhkR1U0bzFYdWRSTjJFS0FxemdSUkRYQjBuR0JCdU92Z0RpSGh2Ql9STU1FVXBKZkVfWFpscmVRTUZoU3ZDMzE3dw?oc=5"
-  },
-  {
    "id": "m17",
    "company": "(주)켐트로스",
    "title": "켐트로스, 반도체 소재 매출 185% 급증…3분기 최대 실적",
@@ -556,10 +564,10 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
-   "source": "머니투데이",
+   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
+   "source": "이투데이",
    "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
   },
   {
    "id": "m49",
