@@ -571,7 +571,7 @@ html[data-theme="dark"] .btn-dark{background:var(--blue-2)}
 @media (min-width:1024px){
   #app{max-width:1180px}
   /* 하단 탭 → 헤더 가운데 메뉴 */
-  nav{position:absolute;top:0;left:50%;transform:translateX(-50%);z-index:101;height:var(--hdr);padding:0;background:transparent;border:0;box-shadow:none;gap:4px}
+  nav{position:absolute;top:0;left:auto;right:16px;transform:none;z-index:101;height:var(--hdr);padding:0;background:transparent;border:0;box-shadow:none;gap:4px}
   .nb{flex:none;flex-direction:row;gap:8px;padding:0 22px;height:100%}
   .nb .ico{width:20px;height:20px}
   .nb .nl{font-size:var(--fs-md)}
@@ -627,7 +627,8 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
   .nb{height:100%;padding:0 20px;border-radius:999px;transition:background .2s,color .2s,box-shadow .2s}
   .nb .ico{width:18px;height:18px;padding:0;background:none!important;border-radius:0}
   .nb .nl{font-size:var(--fs-sm)}
-  .nb[aria-current="page"]{background:var(--surface);box-shadow:0 1px 3px rgba(20,30,70,.16)}
+  .nb[aria-current="page"],.nb[aria-current="page"]:hover{background:linear-gradient(155deg,#1B2A63 0%,#2B4399 100%);color:#fff;box-shadow:0 2px 6px rgba(27,42,99,.28)}
+  .nb[aria-current="page"] .nl,.nb[aria-current="page"] .ico{color:#fff}
   .nb:hover:not([aria-current="page"]){background:color-mix(in srgb,var(--surface) 60%,transparent)}
 }
 /* ── 신규 기능: 공지·일정 / 최근 본 / 키워드 / 길찾기 / 일괄 저장 / 설치 카드 ── */
