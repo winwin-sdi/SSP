@@ -37,7 +37,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Fetch news (Google News)
+      - name: Fetch news
         # 구글·Bing이 모두 막혀 한 건도 못 모으면 20분 뒤 다시, 최대 3번까지 시도합니다.
         run: |
           for i in 1 2 3; do
