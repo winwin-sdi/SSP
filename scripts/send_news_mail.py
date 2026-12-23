@@ -103,15 +103,16 @@ FONT = "'Pretendard','Pretendard Variable','Noto Sans KR','Malgun Gothic','Apple
 WEEK = ["월", "화", "수", "목", "금", "토", "일"]
 
 
-def make_subject(now=None):
-    """메일 제목: [12/23(수)] SSP 회원사 Daily News"""
+def make_subject(count=0, now=None):
+    """메일 제목: [12/23(수)] SSP 회원사 Daily News 새 뉴스 8건 / 새 뉴스가 없습니다."""
     now = now or datetime.now(KST)
-    return f"[{now.month}/{now.day}({WEEK[now.weekday()]})] SSP 회원사 Daily News"
+    head = f"[{now.month}/{now.day}({WEEK[now.weekday()]})] SSP 회원사 Daily News"
+    return f"{head} 새 뉴스 {count}건" if count else f"{head} 새 뉴스가 없습니다."
 
 
 def build_mail(items, updated):
     app = escape(APP_URL)
-    hive = escape(APP_URL.rstrip("/") + "/img/hive-tile.png")   # 헤더 벌집 무늬 (수첩 사이트의 이미지, 안 보이면 남색 그라데이션만)
+    bg = escape(APP_URL.rstrip("/") + "/img/mail-header-bg.jpg")   # 헤더 배경 (웹 앱 상단 카드와 같은 그라데이션 + 벌집 무늬를 구운 이미지, 수첩 사이트에서 불러옴 · 안 보이면 남색 그라데이션만)
     by_company = {}
     for it in items:
         by_company.setdefault(it["company"], []).append(it)
@@ -146,7 +147,13 @@ def build_mail(items, updated):
             + "</table></td></tr>"
         )
 
-    preheader = f"{today_kr} · 회원사 새 기사 {len(items)}건"
+    if not items:
+        blocks.append(
+            '<tr><td align="center" style="padding:44px 36px 10px 36px;font-size:18px;font-weight:700;color:#1E2433;letter-spacing:-.3px">'
+            '오늘은 새 기사가 없습니다.</td></tr>'
+        )
+        text_lines.append("오늘은 새 기사가 없습니다.")
+    preheader = f"{today_kr} · " + (f"회원사 새 기사 {len(items)}건" if items else "오늘은 새 기사가 없습니다.")
     html = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><title>회원사 뉴스</title>\n<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
@@ -157,7 +164,7 @@ def build_mail(items, updated):
 <tr><td align="center" style="padding:28px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;border-radius:14px;overflow:hidden;font-family:{FONT}">
 
-  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(160deg,#141F4D,#27408F);padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:30px 28px 30px 32px;background-image:url('{hive}');background-repeat:repeat;background-size:28px 49px">
+  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(155deg,#0F1941 0%,#1B2A63 52%,#2B4399 100%);padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td background="{bg}" style="padding:30px 28px 30px 32px;background-image:url('{bg}');background-repeat:no-repeat;background-position:center;background-size:cover">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
       <td valign="middle" style="padding-right:12px">
         <div style="font-size:11px;letter-spacing:2px;color:#E3C98E;font-weight:700;line-height:1.5">SAMSUNG SDI<br>PARTNERS ASSOCIATION</div>
@@ -228,10 +235,9 @@ def main():
         items = items[:8]
         print(f"TEST MODE: {TEST_EMAIL} 로 최근 기사 {len(items)}건 샘플만 발송합니다.")
     if not items:
-        print("새로 보낼 기사가 없습니다.")
-        return 0
+        print("새로 보낼 기사가 없습니다. → '새 뉴스가 없습니다' 안내 메일을 보냅니다.")
 
-    subject = make_subject()
+    subject = make_subject(len(items))
     print(f"대상 기사 {len(items)}건 → 수신자 {len(to)}명")
     if DRY_RUN:
         for it in items:
@@ -250,7 +256,7 @@ def main():
         return 1
     print("뉴스 메일을 발송했습니다.")
 
-    if not test_mode:   # 성공했을 때만 '보낸 기사'로 기록 (실패하면 다음 실행 때 다시 시도)
+    if not test_mode and items:   # 성공했을 때만 '보낸 기사'로 기록 (실패하면 다음 실행 때 다시 시도)
         keys = (sent_keys + [sent_id(i) for i in items])[-KEEP_SENT:]
         SENT.write_text(json.dumps({"keys": keys}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 0

@@ -45,7 +45,7 @@ def build_mail(company, name, title, years):
     today_kr = f"{now.year}년 {now.month}월 {now.day}일 ({WEEK[now.weekday()]})"
     p = 'style="margin:0 0 22px 0;font-size:17px;color:#1E2433;line-height:1.9;letter-spacing:-.2px;word-break:keep-all"'
     preheader = f"{company} 창립 {years}주년을 축하드립니다"
-    hive = escape(APP_URL.rstrip("/") + "/img/hive-tile.png")   # 헤더 벌집 무늬 (수첩 사이트의 이미지, 안 보이면 남색 그라데이션만)
+    bg = escape(APP_URL.rstrip("/") + "/img/mail-header-bg.jpg")   # 헤더 배경 (웹 앱 상단 카드와 같은 그라데이션 + 벌집 무늬를 구운 이미지, 수첩 사이트에서 불러옴 · 안 보이면 남색 그라데이션만)
     wm = escape(APP_URL.rstrip("/") + "/img/anniv-watermark.png")   # 본문 뒤 연한 인장 (수첩 사이트에 올린 이미지를 불러옴, 안 보이면 흰 배경)
     html = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -59,7 +59,7 @@ def build_mail(company, name, title, years):
 <tr><td align="center" style="padding:28px 12px">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;border-radius:14px;overflow:hidden;font-family:{FONT}">
 
-  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(160deg,#141F4D,#27408F);padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:30px 28px 30px 32px;background-image:url('{hive}');background-repeat:repeat;background-size:28px 49px">
+  <tr><td bgcolor="#1B2A63" style="background:#1B2A63;background-image:linear-gradient(155deg,#0F1941 0%,#1B2A63 52%,#2B4399 100%);padding:0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td background="{bg}" style="padding:30px 28px 30px 32px;background-image:url('{bg}');background-repeat:no-repeat;background-position:center;background-size:cover">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
       <td valign="middle" style="padding-right:12px">
         <div style="font-size:11px;letter-spacing:2px;color:#E3C98E;font-weight:700;line-height:1.5">SAMSUNG SDI<br>PARTNERS ASSOCIATION</div>
