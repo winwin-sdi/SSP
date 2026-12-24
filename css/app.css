@@ -715,6 +715,9 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 /* PC 글자 크기 축소 (사용자가 더보기에서 고른 크기 설정은 그대로 우선 적용) */
 @media (min-width:768px){ html{font-size:100%} }
 @media (min-width:1024px){ html{font-size:93.75%} }
+/* 설치형 앱(홈 화면·PC 설치 프로그램, standalone)으로 실행할 때만 10% 확대 — 주소창으로 접속하는 브라우저 화면은 그대로 */
+@media (display-mode:standalone) and (min-width:768px){ html{font-size:110%} }
+@media (display-mode:standalone) and (min-width:1024px){ html{font-size:103.125%} }
 
 /* 홈(PC): 왼쪽·오른쪽 사이 그라데이션 경계선 */
 @media (min-width:1024px){
