@@ -6,9 +6,10 @@ SSP 수첩 · 회원사 뉴스 수집기 (구글 뉴스 RSS · GitHub Actions에
 · data/members.json 의 회원사 이름으로 구글 뉴스를 검색해 data/news.json 을 만듭니다.
 · 가입·키 발급이 필요 없습니다. 외부 패키지 없이 파이썬 기본 라이브러리만 사용합니다.
 · 기사 본문은 저장하지 않고 제목·언론사·날짜·링크만 저장합니다.
-· 제외 규칙 (data/news_filter.json 에서 수정 가능)
-    - competitors : 경쟁사 이름이 제목에 들어간 기사 제외
-    - deal_words  : 거래·납품·수주·공급계약 등이 제목에 들어간 기사 제외
+· 제외 규칙 (data/news_filter.json 에서 수정 가능) — 웹(회원사용)과 메일(내부 담당자용)의 강도가 다릅니다.
+    - competitors : 경쟁사 이름이 제목에 들어간 기사 → 웹에서만 제외 (메일에는 '경쟁사 언급' 표시를 달아 포함)
+    - deal_words  : 거래·납품·수주·공급계약 등이 제목에 들어간 기사 → 웹에서만 제외 (메일에는 '계약·거래' 표시를 달아 포함)
+    - skip_words  : 주가·종목 추천성 기사 → 웹·메일 모두 제외 (단, mail_keep_words 에 있는 단어는 메일에서만 허용)
 · 회사별 검색어를 바꾸고 싶으면 members.json 의 해당 회원사에 "news_query": "검색어" 를 추가하세요.
   뉴스가 필요 없는 회사는 "news": false 를 추가하세요.
 """
@@ -36,7 +37,8 @@ FAIL_MARK = ROOT / "data" / ".fetch_failed"       # 이번 회차 수집이 전�
 
 KST = timezone(timedelta(hours=9))
 DAYS = 90          # 최근 며칠 이내 기사만
-PER_COMPANY = 3    # 회사당 최대 건수
+PER_COMPANY = 3    # 회사당 최대 건수 (웹)
+MAIL_PER_COMPANY = 5   # 회사당 최대 건수 (메일 · 필터가 넓어 후보가 더 많음)
 TOTAL = 150        # 전체 최대 건수
 REQUEST_GAP = 1.8  # 회사별 검색 사이 대기(초) · 너무 빠르면 구글이 429로 막음
 RETRY_WAITS = [10, 20]       # 429 등으로 실패했을 때 다시 시도하기 전 대기(초)
@@ -158,6 +160,7 @@ def main():
     deals = [d.lower() for d in flt["deal_words"]]
     skipw = [d.lower() for d in flt.get("skip_words", [])]
     skips = [d.lower() for d in flt.get("skip_sources", [])]
+    mail_keep = set(w.lower() for w in flt.get("mail_keep_words", []))   # 웹에서는 제외하지만 메일에는 허용하는 제외어
     data = json.loads(MEMBERS.read_text(encoding="utf-8"))
     names = [short(x["company"]) for x in data["members"] if len(short(x["company"])) >= 3]
     since = datetime.now(KST) - timedelta(days=DAYS)
@@ -232,15 +235,21 @@ def main():
                 continue
             if any(s in source.lower() for s in skips):   # 신뢰도 낮은 출처 제외
                 continue
-            if any(w in low for w in skipw):              # 주가·종목 추천성 제외
+            if is_roundup(title, name, names):            # 종목 나열·시황성 구조 제외 (웹·메일 공통)
                 continue
-            if is_roundup(title, name, names):            # 종목 나열·시황성 구조 제외
+            if is_caption(title):                         # 사진 설명 문장형 제목 제외 (웹·메일 공통)
                 continue
-            if is_caption(title):                         # 사진 설명 문장형 제목 제외
+            # 두 목록의 필터 강도가 다릅니다.
+            #  · 웹(회원사용) : 주가·종목 추천성, 거래·납품·계약성, 경쟁사 언급 기사를 모두 제외 (정제된 내용만)
+            #  · 메일(내부 담당자용) : 주가·종목 추천성만 제외하고, 거래·납품·계약·경쟁사 기사는 포함 (담당자가 알아야 할 내용)
+            skip_hits = [w for w in skipw if w in low]
+            mail_skip = any(w not in mail_keep for w in skip_hits)   # mail_keep 에 있는 단어는 메일에서만 허용
+            if mail_skip:
                 continue
-            if any(d in low for d in deals):            # 거래·납품 실적성 제외 (웹·메일 공통)
-                continue
-            is_comp = any(c in low for c in comp)       # 경쟁사 언급: 웹에서만 제외, 메일에는 포함
+            is_deal = any(d in low for d in deals)
+            is_comp = any(c in low for c in comp)
+            web_ok = not skip_hits and not is_deal and not is_comp
+            tag = "경쟁사 언급" if is_comp else ("계약·거래" if is_deal else "")
             try:
                 dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST)
             except Exception:
@@ -253,24 +262,27 @@ def main():
                 "source": (urllib.parse.urlparse(source).hostname or source) if source.startswith("http") else source,
                 "date": dt.strftime("%Y-%m-%d"), "ts": int(dt.timestamp()), "link": link,
             }
-            # 메일용 (내부 임직원용: 경쟁사 기사 포함) · 같은 사건은 한 건만
-            if mail_got < PER_COMPANY and key not in mail_seen:
+            # 메일용 (내부 임직원용: 경쟁사·계약·거래 기사 포함) · 같은 사건은 한 건만
+            if (mail_got < MAIL_PER_COMPANY or web_ok) and key not in mail_seen:   # 웹에 실리는 기사는 메일에도 항상 포함
                 mail_seen.add(key)
                 mdup = any(is_dup(item, o) for o in mail_all_seen)
                 mail_all_seen.append(item)
                 if not mdup:
-                    mail_items.append(item)
+                    mitem = dict(item)
+                    if tag:
+                        mitem["tag"] = tag          # 메일에서 '왜 웹에는 없는 기사인지' 작은 표시로 알려 줌
+                    mail_items.append(mitem)
                     mail_got += 1
-            # 웹용 (회원사용: 경쟁사 기사 제외) · 같은 사건은 한 건만
-            if not is_comp and got < PER_COMPANY and key not in seen:
+            # 웹용 (회원사용: 정제된 기사만) · 같은 사건은 한 건만
+            if web_ok and got < PER_COMPANY and key not in seen:
                 seen.add(key)
                 dup = any(is_dup(item, o) for o in all_seen)
                 all_seen.append(item)
                 if not dup:
                     items.append(item)
                     got += 1
-            if got >= PER_COMPANY and mail_got >= PER_COMPANY:
-                break
+            if got >= PER_COMPANY and mail_got >= MAIL_PER_COMPANY:
+                break   # (웹 기사는 항상 메일에도 들어가므로 두 조건이 모두 차면 더 볼 필요 없음)
         time.sleep(REQUEST_GAP)
 
     print("검색 성공 %d (Bing 보조 %d) · 실패 %d · 수집 %d건" % (ok, bing_ok, fail, len(items)))

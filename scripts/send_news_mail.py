@@ -52,8 +52,8 @@ def recent_days(test_mode, now=None):
     if test_mode:
         return TEST_DAYS
     now = now or datetime.now(KST)
-    return 3 if now.weekday() == 0 else 1
-MAX_ITEMS = 30      # 한 통에 담을 최대 기사 수
+    return 3 if now.weekday() == 0 else 2   # 화~금은 2일치 (한 통에 다 못 담은 기사가 다음 날 이어서 나가도록)
+MAX_ITEMS = 10      # 한 통에 담을 최대 기사 수 (넘으면 나머지는 다음 메일에서 이어서 발송)
 KEEP_SENT = 600     # 발송 기록 보관 개수
 
 
@@ -104,7 +104,24 @@ def pick_items(news_items, sent_keys, test_mode):
         if dup:
             continue
         picked.append(it)
-    return picked[:MAX_ITEMS]
+    return picked
+
+
+def cap_items(picked, limit=None):
+    """한 통에 담을 수를 넘으면, 회사별로 번갈아 가며(회사마다 최신 기사 1건씩 먼저) 고릅니다.
+    한 회사 기사가 몰려 다른 회사 소식이 밀리지 않게 하기 위함입니다. 못 담은 기사는 발송 기록에 남기지 않아 다음 메일에서 이어서 보냅니다."""
+    limit = limit or MAX_ITEMS
+    if len(picked) <= limit:
+        return picked
+    queues = {}
+    for it in picked:                       # picked 는 최신순
+        queues.setdefault(it["company"], []).append(it)
+    out = []
+    while len(out) < limit and any(queues.values()):
+        for q in queues.values():
+            if q and len(out) < limit:
+                out.append(q.pop(0))
+    return out
 
 
 NAVY = "#1B2A63"
@@ -113,14 +130,16 @@ FONT = "'Pretendard','Pretendard Variable','Noto Sans KR','Malgun Gothic','Apple
 WEEK = ["월", "화", "수", "목", "금", "토", "일"]
 
 
-def make_subject(count=0, now=None):
-    """메일 제목: [12/23(수)] SSP 회원사 Daily News 새 뉴스 8건 / 새 뉴스가 없습니다."""
+def make_subject(count=0, now=None, delayed=False):
+    """메일 제목: [12/23(수)] SSP 회원사 Daily News 새 뉴스 8건 / 새 뉴스가 없습니다. / 뉴스 수집 지연"""
     now = now or datetime.now(KST)
     head = f"[{now.month}/{now.day}({WEEK[now.weekday()]})] SSP 회원사 Daily News"
+    if delayed:
+        return f"{head} 뉴스 수집 지연 안내"
     return f"{head} 새 뉴스 {count}건" if count else f"{head} 새 뉴스가 없습니다."
 
 
-def build_mail(items, updated):
+def build_mail(items, updated, more=0, delayed=False):
     app = escape(APP_URL)
     bg = escape(APP_URL.rstrip("/") + "/img/mail-header-bg.jpg")   # 헤더 배경 (웹 앱 상단 카드와 같은 그라데이션 + 벌집 무늬를 구운 이미지, 수첩 사이트에서 불러옴 · 안 보이면 남색 그라데이션만)
     by_company = {}
@@ -138,12 +157,15 @@ def build_mail(items, updated):
             t, s = escape(it["title"]), escape(it.get("source", ""))
             md = it["date"][5:].replace("-", ".").lstrip("0")
             line = "" if n == 0 else "border-top:1px solid #EEF0F5;"
+            tg = it.get("tag", "")   # 웹에는 없는 기사(경쟁사 언급·계약·거래)는 작은 표시로 구분
+            chip = (f'<span style="display:inline-block;font-size:12px;font-weight:700;color:#8A6A2E;background:#F6EEDC;'
+                    f'border-radius:999px;padding:1px 8px;margin-right:6px;letter-spacing:0">{escape(tg)}</span>') if tg else ""
             rows.append(
                 f'<tr><td style="padding:14px 0;{line}">'
                 f'<a href="{escape(it["link"])}" style="font-size:17px;font-weight:600;color:#1E2433;'
                 f'text-decoration:none;line-height:1.55;letter-spacing:-.2px">{t}</a>'
                 f'<div style="font-size:14px;color:#8A93A6;margin-top:6px;letter-spacing:0">'
-                f'{s}<span style="color:#C9CFDB"> &nbsp;|&nbsp; </span>{escape(md)}</div>'
+                f'{chip}{s}<span style="color:#C9CFDB"> &nbsp;|&nbsp; </span>{escape(md)}</div>'
                 f'</td></tr>'
             )
             text_lines.append(f"· [{company}] {it['title']} ({it.get('source', '')}, {it['date']})\n  {it['link']}")
@@ -157,13 +179,24 @@ def build_mail(items, updated):
             + "</table></td></tr>"
         )
 
+    if more > 0:
+        blocks.append(
+            '<tr><td style="padding:22px 36px 0 36px;font-size:14px;color:#6B7488;line-height:1.6">'
+            f'이 밖에 새 기사 {more}건이 더 있습니다. 다음 메일에서 이어서 전해 드립니다.</td></tr>'
+        )
+        text_lines.append(f"\n이 밖에 새 기사 {more}건이 더 있습니다. 다음 메일에서 이어서 전해 드립니다.")
     if not items:
         blocks.append(
             '<tr><td align="center" style="padding:44px 36px 10px 36px;font-size:18px;font-weight:700;color:#1E2433;letter-spacing:-.3px">'
-            '오늘은 새 뉴스가 없습니다.</td></tr>'
+            + ('오늘은 뉴스 수집이 원활하지 않아 새 기사를 확인하지 못했습니다.<br>'
+               '<span style="font-size:15px;font-weight:500;color:#6B7488">잠시 후 SSP 수첩에서 최신 뉴스를 확인해 주세요.</span>'
+               if delayed else '오늘은 새 뉴스가 없습니다.')
+            + '</td></tr>'
         )
-        text_lines.append("오늘은 새 뉴스가 없습니다.")
-    preheader = f"{today_kr} · " + (f"회원사 새 기사 {len(items)}건" if items else "오늘은 새 뉴스가 없습니다.")
+        text_lines.append("오늘은 뉴스 수집이 원활하지 않아 새 기사를 확인하지 못했습니다. SSP 수첩에서 확인해 주세요." if delayed
+                          else "오늘은 새 뉴스가 없습니다.")
+    preheader = f"{today_kr} · " + (f"회원사 새 기사 {len(items)}건" if items else
+                                    ("뉴스 수집 지연 안내" if delayed else "오늘은 새 뉴스가 없습니다."))
     html = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><title>회원사 뉴스</title>\n<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
@@ -245,25 +278,35 @@ def main():
         return 0
 
     sent_keys = load_sent()
-    items = pick_items(news_items, sent_keys, test_mode)
+    all_new = pick_items(news_items, sent_keys, test_mode)
+    items = cap_items(all_new)
+    more = len(all_new) - len(items)         # 이번 메일에 못 담은 새 기사 수
     if test_mode:
         items = items[:8]
+        more = 0
         print(f"TEST MODE: {TEST_EMAIL} 로 최근 기사 {len(items)}건 샘플만 발송합니다.")
-    if not items and (NEWS.parent / ".fetch_failed").exists() and not DRY_RUN:
-        # 구글이 수집을 막아 이번 회차 검색이 전부 실패한 것이므로 "새 뉴스 없음" 메일을 보내면 오해를 줌
-        print("이번 회차 뉴스 수집이 전부 실패해 메일을 보내지 않습니다. (다음 회차에 다시 시도)")
-        return 0
-    if not items:
+    collect_failed = (NEWS.parent / ".fetch_failed").exists()
+    delayed = False
+    if not items and collect_failed and not DRY_RUN:
+        # 수집이 전부 실패한 것이므로 "새 뉴스 없음" 메일을 보내면 오해를 줌
+        if os.environ.get("FINAL_SLOT", "") == "1":
+            # 아침 마지막 예비 시각: 메일이 아예 안 나가는 일이 없도록, 수집이 지연됐다는 안내라도 반드시 발송
+            delayed = True
+            print("마지막 예비 시각인데도 수집이 실패해 '수집 지연' 안내 메일을 보냅니다.")
+        else:
+            print("이번 회차 뉴스 수집이 전부 실패해 메일을 보내지 않습니다. (다음 예비 시각에 다시 시도)")
+            return 0
+    if not items and not delayed:
         print("새로 보낼 기사가 없습니다. → '새 뉴스가 없습니다' 안내 메일을 보냅니다.")
 
-    subject = make_subject(len(items))
+    subject = make_subject(len(items), delayed=delayed)
     print(f"대상 기사 {len(items)}건 → 수신자 {len(to)}명")
     if DRY_RUN:
         for it in items:
             print(f"[DRY_RUN] {it['company']} · {it['title']}")
         return 0
 
-    html, text = build_mail(items, updated)
+    html, text = build_mail(items, updated, more, delayed)
     sender = os.environ["GMAIL_USER"]
     password = os.environ["GMAIL_APP_PASSWORD"]
     try:
