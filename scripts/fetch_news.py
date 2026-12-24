@@ -10,6 +10,8 @@ SSP 수첩 · 회원사 뉴스 수집기 (구글 뉴스 RSS · GitHub Actions에
     - competitors : 경쟁사 이름이 제목에 들어간 기사 → 웹에서만 제외 (메일에는 '경쟁사 언급' 표시를 달아 포함)
     - deal_words  : 거래·납품·수주·공급계약 등이 제목에 들어간 기사 → 웹에서만 제외 (메일에는 '계약·거래' 표시를 달아 포함)
     - skip_words  : 주가·종목 추천성 기사 → 웹·메일 모두 제외 (단, mail_keep_words 에 있는 단어는 메일에서만 허용)
+    - negative_words / negative_regex : 적자·소송·경영난 등 부정적 기사 → 웹에서만 제외 (메일에는 '부정 이슈' 표시를 달아 포함)
+      negative_except 의 단어(흑자전환 등)가 있으면 부정 기사로 보지 않습니다.
 · 회사별 검색어를 바꾸고 싶으면 members.json 의 해당 회원사에 "news_query": "검색어" 를 추가하세요.
   뉴스가 필요 없는 회사는 "news": false 를 추가하세요.
 """
@@ -161,6 +163,9 @@ def main():
     skipw = [d.lower() for d in flt.get("skip_words", [])]
     skips = [d.lower() for d in flt.get("skip_sources", [])]
     mail_keep = set(w.lower() for w in flt.get("mail_keep_words", []))   # 웹에서는 제외하지만 메일에는 허용하는 제외어
+    neg_words = [w.lower() for w in flt.get("negative_words", [])]       # 부정적 기사: 웹에서만 제외 (메일에는 '부정 이슈' 표시로 포함)
+    neg_except = [w.lower() for w in flt.get("negative_except", [])]     # 이 단어가 있으면 부정 기사로 보지 않음 (흑자전환 등)
+    neg_re = [re.compile(p) for p in flt.get("negative_regex", [])]
     data = json.loads(MEMBERS.read_text(encoding="utf-8"))
     names = [short(x["company"]) for x in data["members"] if len(short(x["company"])) >= 3]
     since = datetime.now(KST) - timedelta(days=DAYS)
@@ -248,8 +253,10 @@ def main():
                 continue
             is_deal = any(d in low for d in deals)
             is_comp = any(c in low for c in comp)
-            web_ok = not skip_hits and not is_deal and not is_comp
-            tag = "경쟁사 언급" if is_comp else ("계약·거래" if is_deal else "")
+            is_neg = (any(w in low for w in neg_words) or any(p.search(title) for p in neg_re)) \
+                and not any(w in low for w in neg_except)
+            web_ok = not skip_hits and not is_deal and not is_comp and not is_neg
+            tag = " · ".join(t for t, on in (("경쟁사 언급", is_comp), ("계약·거래", is_deal), ("부정 이슈", is_neg)) if on)
             try:
                 dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(KST)
             except Exception:
