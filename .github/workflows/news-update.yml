@@ -1,11 +1,13 @@
-name: News Update
+﻿name: News Update
 
 on:
   schedule:
     - cron: '27 21 * * 0-4'  # 한국 시간 월~금 06:27 (뉴스 수집 + 뉴스 메일 발송)
     - cron: '57 21 * * 0-4'  # 06:57 예비 (GitHub가 위 실행을 건너뛰었을 때만 의미 · 이미 보냈으면 자동으로 건너뜀)
     - cron: '27 22 * * 0-4'  # 07:27 예비
-    - cron: '7 23 * * 0-4'   # 08:07 예비
+    - cron: '57 22 * * 0-4'  # 07:57 예비
+    - cron: '27 23 * * 0-4'  # 08:27 예비
+    - cron: '47 23 * * 0-4'  # 08:47 마지막 예비 (이때까지 수집이 안 돼도 '수집 지연' 안내 메일은 반드시 발송)
     - cron: '5 0-9 * * 1-5'  # 한국 시간 평일 09:05~18:05 매시간 (뉴스 수집만 · 웹 화면을 최신으로 유지)
     - cron: '0 8 * * 0,6'    # 한국 시간 주말 17:00 (뉴스 수집만)
   workflow_dispatch:
@@ -41,22 +43,27 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Fetch news
-        # 구글·Bing이 모두 막혀 한 건도 못 모으면 20분 뒤 다시, 최대 3번까지 시도합니다.
+        # 구글·Bing이 모두 막혀 한 건도 못 모으면 다시 시도합니다.
+        #  · 아침 메일 실행: 5분 간격으로 최대 2번 (메일이 늦어지지 않게. 실패하면 다음 예비 시각이 다시 시도)
+        #  · 그 밖의 수집 실행: 20분 간격으로 최대 3번
+        env:
+          RETRY_SLEEP: ${{ (github.event_name == 'schedule' && github.event.schedule != '5 0-9 * * 1-5' && github.event.schedule != '0 8 * * 0,6') && '300' || '1200' }}
+          MAX_TRIES: ${{ (github.event_name == 'schedule' && github.event.schedule != '5 0-9 * * 1-5' && github.event.schedule != '0 8 * * 0,6') && '2' || '3' }}
         run: |
-          for i in 1 2 3; do
+          for i in $(seq 1 "$MAX_TRIES"); do
             python3 scripts/fetch_news.py
             if [ ! -f data/.fetch_failed ]; then break; fi
-            if [ "$i" -lt 3 ]; then
-              echo "::warning::$i번째 수집이 전부 실패했습니다. 20분 뒤 다시 시도합니다."
-              sleep 1200
+            if [ "$i" -lt "$MAX_TRIES" ]; then
+              echo "::warning::$i번째 수집이 전부 실패했습니다. $((RETRY_SLEEP/60))분 뒤 다시 시도합니다."
+              sleep "$RETRY_SLEEP"
             fi
           done
 
-      # 평일(월~금) 아침 06:27 실행분 + 수동 실행(발송 선택·테스트·미리보기)일 때만 메일을 보냅니다.
+      # 평일(월~금) 아침 06:27 실행분(+ 07시대·08시대 예비 5회) + 수동 실행(발송 선택·테스트·미리보기)일 때만 메일을 보냅니다.
       # 수신자 주소는 저장소에 적지 않고 Secret(NEWS_MAIL_TO)에서만 읽습니다.
       - name: Send news mail
         if: >-
-          (github.event_name == 'schedule' && (github.event.schedule == '27 21 * * 0-4' || github.event.schedule == '57 21 * * 0-4' || github.event.schedule == '27 22 * * 0-4' || github.event.schedule == '7 23 * * 0-4')) ||
+          (github.event_name == 'schedule' && (github.event.schedule == '27 21 * * 0-4' || github.event.schedule == '57 21 * * 0-4' || github.event.schedule == '27 22 * * 0-4' || github.event.schedule == '57 22 * * 0-4' || github.event.schedule == '27 23 * * 0-4' || github.event.schedule == '47 23 * * 0-4')) ||
           (github.event_name == 'workflow_dispatch' &&
             (github.event.inputs.send_mail == 'true' || github.event.inputs.test_email != '' || github.event.inputs.dry_run == 'true'))
         env:
@@ -64,6 +71,7 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           NEWS_MAIL_TO: ${{ secrets.NEWS_MAIL_TO }}
           EVENT_NAME: ${{ github.event_name }}
+          FINAL_SLOT: ${{ github.event.schedule == '47 23 * * 0-4' && '1' || '' }}
           TEST_EMAIL: ${{ github.event.inputs.test_email }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
           APP_URL: https://winwin-sdi.github.io/SSP/
@@ -81,6 +89,10 @@ jobs:
             echo "변경 없음"
           else
             git commit -m "chore: 회원사 뉴스 갱신"
-            git pull --rebase --autostash origin ${GITHUB_REF_NAME} || true
-            git push
+            # 푸시가 겹쳐 실패해도 '오늘 발송 완료' 기록이 사라지지 않도록 최대 3번 재시도
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin ${GITHUB_REF_NAME} || true
+              if git push; then break; fi
+              sleep 5
+            done
           fi
