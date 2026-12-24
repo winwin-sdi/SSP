@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 18:18",
+ "updated": "2026-12-24 22:43",
  "items": [
   {
    "id": "m38",
@@ -32,6 +32,14 @@
    "source": "문화일보",
    "date": "2026-12-22",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84WkgydWhST0lVYWk5TlI3M0puSWNtM2YyXy0yeHZOcjJXM0h3YW9VZm56ZkttTXBueXNKd2xGdHBJOHJ0UTFUMzhlbThrN3B4?oc=5"
+  },
+  {
+   "id": "m16",
+   "company": "(주)천보",
+   "title": "실적 회복 늦어지는 천보…새만금 신공장 출하량 관건",
+   "source": "MTN 머니투데이방송",
+   "date": "2026-12-21",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nWGEzY0JnMW95eW5VYlFvMFAxRURPRGZWVExTZDVpZlhQem9HbXpKZzJ5SE45MVN1QnFYYURRbVpKeFlaNDh4V3dGMDZpZFdDYkhXTE5sWmd3bkdVSU80?oc=5"
   },
   {
    "id": "m10",
@@ -380,14 +388,6 @@
   {
    "id": "m16",
    "company": "(주)천보",
-   "title": "충주 천보신소재 394억 원 투자...이차전지 소재 생산능력 5배 확대",
-   "source": "퍼블릭뉴스통신",
-   "date": "2026-11-19",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sMzRzeVVBOUczY1Nud1c0SVMtRGgzc2ctVmphN0E3UnBsZ2JnMko2aWNiSU96Z0RJN08tRWZlWmEtbzRsczJtNldOMndrekxGbnFETUJjVnZHcW8tVTVQZW1lczZnOEtKVUE?oc=5"
-  },
-  {
-   "id": "m16",
-   "company": "(주)천보",
    "title": "[단독] 中 원료 없이 원가 낮췄다…천보, 정부 지원금 150억 확보",
    "source": "한국경제",
    "date": "2026-11-18",
@@ -564,10 +564,10 @@
   {
    "id": "m49",
    "company": "(주)파인엠텍",
-   "title": "[적중! 대박 예감] '빅텍, 파인엠텍, 미코' 내일장 예감 좋은 대박 종목?",
-   "source": "머니투데이",
-   "date": "2026-10-22",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45akUwSWZGWktsZU1BcWhjUnZKZTExZ0NwbDV4Tk5WS0ZfVzZTdGpGdXhhclB0Tlozem0yempwU01hck5lOWFnOVI0S3lZdGVrSkZ6ejlXaEY5dnBCR2FjWExjTXdJLWhR0gFuQVVfeXFMUER2RlZGUENFU3B5YzJxaUhoWTFkZGkxV1FZUGw2UlpnbTM4a1FfLTZFbjZxREJQdXRqMUVFeEJWbVR6M2M2dU9XQVk2TVg0NlZxTDVydDZnVnNMdVJBeVNIc0FFczBrZld3VnB0OWc?oc=5"
+   "title": "깨진 건 아이폰인데 박살 난 건 韓 부품사…파인엠텍 14% 폭락",
+   "source": "이데일리",
+   "date": "2026-10-26",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUkFCUUFNcktmTEx0U3NqQjRyMjNhTXpjSkJvUGVjM2FWdHhUdTJCWHBqS3RBaVd0RTBPX0hUOGNMdzNXT2xxVy1UdHVweHA0bVNUVlVWTVgtYVhwRVFHS3lTU3dNRl9uV2lIWm11ekR6N2VZWDJyV0szQWIwU1pYag?oc=5"
   },
   {
    "id": "m33",
