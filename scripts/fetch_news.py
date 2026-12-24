@@ -150,6 +150,43 @@ def fetch(q, engine="google"):
             time.sleep(wait)
 
 
+ARCHIVE_DIR = ROOT / "data" / "news_archive"      # 월별 보관 (월간 소식지용) · 웹용(정제된) 기사만, 제목·언론사·날짜·링크만 저장
+
+
+def archive_items(items):
+    """이번에 모은 웹용 기사를 달별 파일(data/news_archive/YYYY-MM.json)에 누적합니다. 이미 있는 기사는 건너뜁니다."""
+    by_month = {}
+    for x in items:
+        if x.get("date"):
+            by_month.setdefault(x["date"][:7], []).append(x)
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+
+    def k(x):
+        return "%s|%s" % (x.get("id", ""), re.sub(r"\W+", "", x.get("title", ""))[:40])
+
+    for ym, arr in sorted(by_month.items()):
+        path = ARCHIVE_DIR / (ym + ".json")
+        old = []
+        if path.exists():
+            try:
+                old = json.loads(path.read_text(encoding="utf-8")).get("items", [])
+            except Exception:
+                old = []
+        have = {o.get("link") for o in old} | {k(o) for o in old}
+        added = 0
+        for x in arr:
+            if x.get("link") in have or k(x) in have:
+                continue
+            old.append({f: x.get(f, "") for f in ("id", "company", "title", "source", "date", "link")})
+            have.add(x.get("link"))
+            have.add(k(x))
+            added += 1
+        old.sort(key=lambda o: (o.get("date", ""), o.get("company", "")), reverse=True)
+        path.write_text(json.dumps({"month": ym, "items": old}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        if added:
+            print("월별 보관 %s: 새 기사 %d건 추가 (누적 %d건)" % (ym, added, len(old)))
+
+
 def main():
     try:
         sys.stdout.reconfigure(line_buffering=True)   # Actions 로그에 진행 상황이 바로 보이게
@@ -347,6 +384,10 @@ def main():
             res.append(y)
         path.write_text(json.dumps({"updated": updated, "items": res}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("웹용 %d건 · 메일용 %d건 (경쟁사 기사 포함, 저장소에는 올리지 않음)" % (len(items), len(mail_items)))
+    try:
+        archive_items(items)
+    except Exception as e:  # 보관 실패가 뉴스 수집·메일을 막지 않도록
+        print("월별 보관 중 오류(무시):", e)
     return 0
 
 
