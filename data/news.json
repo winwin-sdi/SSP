@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 17:42",
+ "updated": "2026-12-24 17:50",
  "items": [
   {
    "id": "m38",
@@ -68,10 +68,10 @@
   {
    "id": "m36",
    "company": "(주)필에너지",
-   "title": "필에너지, 이형노 신임 대표 선임…공동대표 체제 전환",
-   "source": "아시아경제",
+   "title": "필에너지, 이형노 대표이사 선임…각자대표 체제 전환",
+   "source": "머니투데이",
    "date": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZUFTdEg5Vy1EcUd0Z240NHk4ZW1SU0VxZDZjSEl0VGRQYWVWR2tRUGVLYmZ0V2IycXl2ZlpXbXcwOXc0cTZnandtQlQ0cjRHbWpxQ3pSeDg2RzRxRkRlQg?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yQ19WQnd5aWRrRmtkdjRnMUxYc1A1Q2pubXI1Y2N0NXBKY0pLYVl4WTVmeDVNTlR4S0toM3I1VWpjWl9SSk4zeFAwOVhXODN2dzhXRF9VYkN3c211Sy1WcDdIcHNyNFBn0gFuQVVfeXFMT1Iyb01QU0VaMmFiR3RpQkhhSnlOd25xejlxWDVDbzdxRnhNYzZVclV3bEphdkVSY0VOTkFqUUlWbVJuOVg4NjhEWnFrVzhydk9zVmtYbGh1WkRYa3I1ZmhFODVfVXhyR2lXUFFBSXc?oc=5"
   },
   {
    "id": "m38",
@@ -196,14 +196,6 @@
   {
    "id": "m32",
    "company": "(주)엠오티",
-   "title": "엠오티, 무역의 날 '천만불 수출의 탑' 수상",
-   "source": "뉴시스",
-   "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HcHhhQkFKclVSWE13VzRtZzBjN3BxMTB1ZXlIamFxNHhVTERzZno2UkJLRGxiQW43a1VpY1ZsTUhUb20yYkUyb3IxUTRnblpjR09MR2x3V3dpNkluaEY1etIBeEFVX3lxTE8xQmpSalRtUWxIS0cxR3hCNWRGa2ZLYmxsUXpYZDhmT1hzcjVrYW1GY1lqRTZxLWtFdWtxd2NWeExpZlJEOHFkWjBPNEdVb1J4c2ZuRHZjNldZM29ZTGQza05VNXgxZ3I0T1hoNUZ0aVpCNzc0M2E3Tw?oc=5"
-  },
-  {
-   "id": "m32",
-   "company": "(주)엠오티",
    "title": "엠오티, 배터리 장비 수출 1000만 달러 돌파…글로벌 시장 입지 강화",
    "source": "리드경제",
    "date": "2026-12-08",
@@ -224,14 +216,6 @@
    "source": "파이낸셜포스트",
    "date": "2026-12-07",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OcjI3aXhHV2NlZENOZDNZd2xPTVhxcEZaWnJ5MjRXajlYN0p1SHIxV05RZXNlM2dCNm5uVUhFLU1oclU1ZFFGVzFoVUc3ejQwdFVaQk8xbllxcFAyTTlRMnBOXzdiX1h3VDN3MVIyVVJYcE10?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "[더벨][서진시스템 리빌딩]우호적인 전방환경에 실적 회복국면 진입",
-   "source": "머니투데이",
-   "date": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GYUZDTnNpLVJTbXVKSlJQM1BoNGZjVmdnWldlN0t1RFBpR2dzR21PRTlyUUNQWnROWFpNN2t6WGlOcTVRQ205VmxhNF9lVXNDd3I5cmh4UUs4NWk2bDFNckZuc1k0RHV30gFuQVVfeXFMT25lUnBnNG9zTXM0cENyanlCOHo5M1M5Ymo0b2J0MjNFZnRNQW1tcE12NzFrNnl4YVNLNk1tZHhWMkp1SnlPREJBalpWbWVoT2pBdEFsZ3kzNF83SlZjb2ZIc0FtQlJvWDdrSWNhZEE?oc=5"
   },
   {
    "id": "m40",
@@ -496,6 +480,14 @@
    "source": "technovalue.com",
    "date": "2026-11-11",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WbmQyREdTeG1YdmUzSDhCdWdKWGNia3REMGlYajlmSVVURm9lbFgzWnRjUzlibTR5X0NBUk9uV1R2Yk5pMmFGaVplMzVOSktva3BDZWc5RQ?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "[더벨]1200억 추가 확보한 서진시스템, 영구채 활용법 눈길",
+   "source": "머니투데이",
+   "date": "2026-11-11",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtaXlUTDIzX09aY3FnQ2RFaThzRDVCaEdvdE5wUXI2UVBrbElNZjQ1RUhhOWtkSV83emxRbTl3UUFkZHROcFFjYkNOT21XSlo0cVVWaXgxX09ZSUJQMzg3cXdSa1dMYUow0gFuQVVfeXFMTXRHaEdhU0t1QWlkN003eExWRVJ3NXFFRlV1aktYWWxuQU5BdFRxckNhSUJxcWZZZTRyOE9jdjFXd2JJSEJCT0VfQTJIa3c0dUlSbklURzFYTWY3Mmg4bEtDYldodHhfdUdCU0FPbnc?oc=5"
   },
   {
    "id": "m26",
