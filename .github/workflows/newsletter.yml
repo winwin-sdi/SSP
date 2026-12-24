@@ -1,0 +1,68 @@
+name: Monthly Newsletter Draft
+
+# 매월 23일 아침, 지난 한 달(전월 23일~이번 달 22일)의 '회원사 소식지' 초안을 내부 검토자에게만 보냅니다.
+# 회원사에게는 보내지 않습니다. 검토자가 첨부 HTML 파일을 열어 회사 메일로 직접 발송합니다.
+on:
+  schedule:
+    - cron: '17 0 23 * *'   # 한국 시간 매월 23일 09:17
+    - cron: '17 2 23 * *'   # 11:17 예비 (이미 보냈으면 자동으로 건너뜀)
+    - cron: '17 4 23 * *'   # 13:17 예비
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: '발행월 YYYY-MM (비워두면 이번 달)'
+        required: false
+        default: ''
+      test_email:
+        description: '테스트로 이 주소 한 곳에만 초안 발송 (비워두면 정식 수신자)'
+        required: false
+        default: ''
+      dry_run:
+        description: '발송 없이 선정 결과만 확인 (true/false)'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-update
+  cancel-in-progress: false
+
+jobs:
+  newsletter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build and send draft
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          NEWSLETTER_DRAFT_TO: ${{ secrets.NEWSLETTER_DRAFT_TO }}
+          NEWS_MAIL_TO: ${{ secrets.NEWS_MAIL_TO }}
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE: ${{ github.event.inputs.issue }}
+          TEST_EMAIL: ${{ github.event.inputs.test_email }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
+          APP_URL: https://winwin-sdi.github.io/SSP/
+        run: python3 scripts/send_newsletter.py
+
+      - name: Commit record
+        if: always()
+        run: |
+          git config user.name "ssp-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -f data/newsletter_sent.json ]; then git add data/newsletter_sent.json; fi
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "chore: 소식지 초안 발송 기록"
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin ${GITHUB_REF_NAME} || true
+              if git push; then break; fi
+              sleep 5
+            done
+          fi
