@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-24 11:43",
+ "updated": "2026-12-24 14:57",
  "items": [
+  {
+   "id": "m02",
+   "company": "더블유씨피(주)",
+   "title": "더블유씨피 누적 40% 떨어졌는데 \"사유없다\"… 장중 -10% '비명'",
+   "source": "머니투데이",
+   "date": "2026-12-24",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54WXhpZm1NaGZJdWxXYzZya0Jsa3gwcUlDSlVNSV9NcmF0RjJBTWRfeDdNZm9sX3kwVWxUS2c2YVJ1QlB0YWVKV2RKaXJMSDAyRkxLazhFMWJUaXgwdVVYVXNMeUFQYm950gFuQVVfeXFMTkJ5NzVUTVRWSkU0dTNRV3kzdkJ2OVVIbjdXbmhQNWxEZmgtYTIzOVUxTTB0c2paM1hBWTJ3UTRqTVU5WnplOHhKXzNKYVBMczZqbzFpNTZSR2Uwd0QzcGdRbGJGNkFwUGttNlgyc3c?oc=5"
+  },
   {
    "id": "m02",
    "company": "더블유씨피(주)",
@@ -8,14 +16,6 @@
    "source": "스마트투데이",
    "date": "2026-12-24",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTXg0clFaZ3BjWmlmQURQWUx6VTRWM1lncGdSYXJGMGZYWGFnMmFDRFBzbkVCY2t2V28xaFZVWm9fMGNsMFlITkQ2eUt1VnVKeDJaT1JNOTB4MUtjQ2sw?oc=5"
-  },
-  {
-   "id": "m02",
-   "company": "더블유씨피(주)",
-   "title": "더블유씨피, 현저한 시황변동 관련 중요정보 없어…기공시 사항 외 추가 공시 없음",
-   "source": "파이낸스투데이",
-   "date": "2026-12-24",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OU1pzNzBCX0Rsd1FyU0VGeEw2YWl5akxENGt2SzFKR0tqTXctZE9EaGh5NW1BazJ3U0czZzRUMzJxWEptUVNMMFlKTVRVRjZKTlR6ZGsyUVlaNXFnaU9iX0NOcHNOT0pxZy1BdA?oc=5"
   },
   {
    "id": "m16",
@@ -180,6 +180,14 @@
   {
    "id": "m32",
    "company": "(주)엠오티",
+   "title": "엠오티, 무역의 날 '천만불 수출의 탑' 수상",
+   "source": "뉴시스",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HcHhhQkFKclVSWE13VzRtZzBjN3BxMTB1ZXlIamFxNHhVTERzZno2UkJLRGxiQW43a1VpY1ZsTUhUb20yYkUyb3IxUTRnblpjR09MR2x3V3dpNkluaEY1etIBeEFVX3lxTE8xQmpSalRtUWxIS0cxR3hCNWRGa2ZLYmxsUXpYZDhmT1hzcjVrYW1GY1lqRTZxLWtFdWtxd2NWeExpZlJEOHFkWjBPNEdVb1J4c2ZuRHZjNldZM29ZTGQza05VNXgxZ3I0T1hoNUZ0aVpCNzc0M2E3Tw?oc=5"
+  },
+  {
+   "id": "m32",
+   "company": "(주)엠오티",
    "title": "엠오티, 배터리 장비 수출 1000만 달러 돌파…글로벌 시장 입지 강화",
    "source": "리드경제",
    "date": "2026-12-08",
@@ -192,6 +200,14 @@
    "source": "전자신문",
    "date": "2026-12-07",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FRXlIQ1h4TElhblYySXNzQUIxSlR0RFpieUZsajNaN2x5aTFnNUtJc2l6aU0tNXZidU8yaFgzRGtvVHlUQ09CSWtIQmc4Zw?oc=5"
+  },
+  {
+   "id": "m08",
+   "company": "롯데인프라셀(주)",
+   "title": "이승민 롯데인프라셀 대표 \"차별화된 기술력으로 글로벌 시장 공략\"",
+   "source": "파이낸셜포스트",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OcjI3aXhHV2NlZENOZDNZd2xPTVhxcEZaWnJ5MjRXajlYN0p1SHIxV05RZXNlM2dCNm5uVUhFLU1oclU1ZFFGVzFoVUc3ejQwdFVaQk8xbllxcFAyTTlRMnBOXzdiX1h3VDN3MVIyVVJYcE10?oc=5"
   },
   {
    "id": "m40",
@@ -208,14 +224,6 @@
    "source": "매일일보",
    "date": "2026-12-05",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
-   "source": "technovalue.com",
-   "date": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
   },
   {
    "id": "m11",
@@ -248,6 +256,14 @@
    "source": "세계일보",
    "date": "2026-12-02",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnYmhVdjlpNV9tckVqcWNqczNEUkJWcjk3Ri1xWmFIcFE0YmV5NXZCclhaVEphWllsMzNYSEs0VzlabXV3T2Z3WW94OWhKSjZVRlRacTZKNUU?oc=5"
+  },
+  {
+   "id": "m49",
+   "company": "(주)파인엠텍",
+   "title": "파인디앤씨, 50억원 유상증자…파인엠텍에 제3자배정",
+   "source": "연합뉴스",
+   "date": "2026-12-02",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NdFBVRXFhX3BFYXNOVkJPVzFNY0VoclU2cF92NXJaM1ZUOVdJTE9jWmJqUEFLLS1TY0VEMXpxUXk0blBUc3BTRFR5cWVJWEpRSVZwd3g5Z3RpLTDSAWBBVV95cUxNX2l3bG8tMUt6LWlsS3BxX3BETW5iSGVNUHoyclcyWlVQMXhGV3dMcFVfdHBjX2xRNzRTdWpFZTRadmxWVHFZNDNCMWN3aENDWDk5RjZVeXY2dUxNZ05ENEc?oc=5"
   },
   {
    "id": "m11",
@@ -418,6 +434,14 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
   },
   {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "SFA넥셀 3분기 매출 33% 감소...순손실 전환",
+   "source": "Tbc.co.kr",
+   "date": "2026-11-13",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQblQyOG9ONlpuTmdWN3FZUGMwRlE5N1NvbWc5UDFKTXdDZDdocDRqZGVQZFlERkN1UGQ0TFlwc0xOZkJVRjhkR1U0bzFYdWRSTjJFS0FxemdSUkRYQjBuR0JCdU92Z0RpSGh2Ql9STU1FVXBKZkVfWFpscmVRTUZoU3ZDMzE3dw?oc=5"
+  },
+  {
    "id": "m17",
    "company": "(주)켐트로스",
    "title": "켐트로스, 반도체 소재 매출 185% 급증…3분기 최대 실적",
@@ -496,6 +520,14 @@
    "source": "블로터",
    "date": "2026-11-05",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
+  },
+  {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, 휴머노이드 배터리 검사시장 선점...\"배터리 검사장비 산업 새로운 도약 기회\"",
+   "source": "데일리경제",
+   "date": "2026-11-05",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNHVtU1JHTVhaZWNZNVpNR3o0azJzYWp0NjUyRDZoLVhvV0lSb3ZVWEk5RHlpd1dvY0FfaS05eHM2ZTFJOGR6eW55LTNzU2dtbGt2NHZfRzBNdXhjVnFYYjltSjNmeU93RzFWcg?oc=5"
   },
   {
    "id": "m05",
@@ -602,28 +634,12 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52SE5oWEh5X1hwVmZEUXFqLTRzeTItUUw5dDJRQ2NQd05scVg0TE1JSUVTdXlqZE1MV3lMT2x2cWpmQk5mVTVqdWxPR3dMLXV2eUZrYlAxd1dpZw?oc=5"
   },
   {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "“보이지 않는 배터리 결함 잡는다” 이노메트리, 검사 장비 첨단기지로 도약",
-   "source": "전기신문",
-   "date": "2026-10-14",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11ZHFIR21GcWdxRjJwTmJtU2JBdE13ck9NcXFvclZqeHJEajhZS1JoeWdRMWpzaEVDZmtGMEZubVlUV3l3cGswQUc5UjhLM21jVDMzLUtSdE5IWFBjZVZ0SnFHQkJGTkE1eDR4cNIBcEFVX3lxTFAzWGlCbm9kN3duU1pmLXJ5TThpTDFmSHZmNy1iejdSUUxVWGt3ZzVZT05uMFRxUlBhOVFXWmZ4X0MydERobEFMNHprYkhvVEVjZXZRMWZpRkt1NzM4VDFGamxmSWFtQVhRVEJaUlJsTWc?oc=5"
-  },
-  {
    "id": "m31",
    "company": "(주)엔시스",
    "title": "엔시스, 자회사 투자금 95% 손상에도 재출자…시너지는 아직",
    "source": "IB토마토",
    "date": "2026-10-13",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NWmFEa29LV2Jpd2FscmtXdzBFYVJFT0FrNXRkV1BhNDRFRFFyUE8yd1Bwb2ZrMFNmNzQyalhGcC0zTWY3OGpPak9USFg5MW9RVjBwalA1U2xhcXRjZGE4b3lRQjhnQnQ3SHc?oc=5"
-  },
-  {
-   "id": "m49",
-   "company": "(주)파인엠텍",
-   "title": "파인엠텍, 폴더블 흥행에 실적 '껑충'…3분기 영업익 1066% 상승 전망",
-   "source": "프라임경제",
-   "date": "2026-10-12",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JU3NtMjJHR29ySV9fUTRoUklGQ1NINEhPN3B3Zk13cGUzVHZDc0gxdjdCZHA1R0ZWa1VyV0s5QVkteVh4ZFFRa1cxY1FVR1VJMXp5ZHZhVnVPVkxjUVlHZzNpT2dKVW9VcUVlWXJYaEF5Zw?oc=5"
   },
   {
    "id": "m07",
