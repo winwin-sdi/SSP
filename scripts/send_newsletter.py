@@ -139,6 +139,9 @@ def score_cluster(c, rules):
 
 
 def select(items, rules):
+    # 회원사에게 보내는 소식지이므로 부정적 어감의 제목은 후보에서 뺍니다 (단어는 newsletter_rules.json 의 exclude_words)
+    ex = [w.lower() for w in rules.get("exclude_words", [])]
+    items = [x for x in items if not any(w in x.get("title", "").lower() for w in ex)]
     scored = [score_cluster(c, rules) for c in cluster(items)]
     scored.sort(key=lambda s: (s["score"], s["item"].get("date", "")), reverse=True)
     mn, mx, per = rules.get("min_score", 3), rules.get("max_items", 10), rules.get("per_company_max", 3)
