@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 10:38",
+ "updated": "2026-12-24 11:43",
  "items": [
   {
    "id": "m02",
@@ -106,20 +106,12 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wd25XZ3FQTGRyb082bVp1MXNuZ0RmWU5VNVlTOW9xU1RiSWJmUmJaNllKOVBRTzdKUm82cmNvYnNwZGFxR0lQMk4xa2ZTZHlNUm5ZeEllMEpodGJlenNTRmZfQU4xZkt0dEpXU01DU27SAXRBVV95cUxPNUtpcEkzYmkzWENnLU42Nk9SWlJtS0txM044MUJteHJtNFd4RHRScGRXbElNVldsZWpDd2luLWZoWDlTZ1JSLVk1T1FLS0lSamdZWjdqenEtazE3cnowSHN2c0xVcFVBNWdhNGZEVEhYRUxoYg?oc=5"
   },
   {
-   "id": "m19",
-   "company": "(주)포스코퓨처엠",
-   "title": "美 배터리·양극재 안보조사…포스코퓨처엠 기회와 위기",
-   "source": "경북매일",
-   "date": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFVTUwSGNQcWVWbDVwVFZMWUpReE1WUTBNUzVEMHdVc0NlRGhzejRmUkpPMk1wREM2b0Z6Q1pRLUwtOWN0SjU5N3ZaN3RpMEJEb3JLWGdabHhOQQ?oc=5"
-  },
-  {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
-   "source": "한국경제",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
+   "source": "연합뉴스",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
   },
   {
    "id": "m21",
@@ -128,6 +120,14 @@
    "source": "비즈워치",
    "date": "2026-12-14",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWYV83bVVKWmwwNE51ajduLWwxTmd3elh4QXNySEFSV0lpaXlaNU1JY0NQaXNWbkVMaW9tekNkZXdOZTlYMDQzcFhzQlVRVlJjNlJFNnVRNjJ0T0piU3h6Ym9TYWJLMGRrTDllcA?oc=5"
+  },
+  {
+   "id": "m19",
+   "company": "(주)포스코퓨처엠",
+   "title": "포스코퓨처엠 삼원계 양극재 공장 활용 고심, 국내는 활로 찾지만 캐나다는 깜깜",
+   "source": "비즈니스포스트",
+   "date": "2026-12-13",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45dkxmZHF3YTVobERTQ3JlSS1TQ19IcjhBTFhKM0s4VEpWNnZGUi1hYjZjSmI3S21jcFV2TVU5QkxiZUdfVGJ6NHREWktFNy1Pdy1PZ2VpVzZYN0NFVUM1a3pBUUlDQ2hXX3NQMXh0eElnakU?oc=5"
   },
   {
    "id": "m13",
@@ -208,6 +208,14 @@
    "source": "매일일보",
    "date": "2026-12-05",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
+   "source": "technovalue.com",
+   "date": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
   },
   {
    "id": "m11",
@@ -408,14 +416,6 @@
    "source": "디일렉",
    "date": "2026-11-16",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "SFA넥셀 3분기 매출 33% 감소...순손실 전환",
-   "source": "Tbc.co.kr",
-   "date": "2026-11-13",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQblQyOG9ONlpuTmdWN3FZUGMwRlE5N1NvbWc5UDFKTXdDZDdocDRqZGVQZFlERkN1UGQ0TFlwc0xOZkJVRjhkR1U0bzFYdWRSTjJFS0FxemdSUkRYQjBuR0JCdU92Z0RpSGh2Ql9STU1FVXBKZkVfWFpscmVRTUZoU3ZDMzE3dw?oc=5"
   },
   {
    "id": "m17",
