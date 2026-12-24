@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-24 08:58",
+ "updated": "2026-12-24 10:38",
  "items": [
+  {
+   "id": "m02",
+   "company": "더블유씨피(주)",
+   "title": "더블유씨피 \"주가 변동 공시할 중요 정보 없다\"",
+   "source": "스마트투데이",
+   "date": "2026-12-24",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTXg0clFaZ3BjWmlmQURQWUx6VTRWM1lncGdSYXJGMGZYWGFnMmFDRFBzbkVCY2t2V28xaFZVWm9fMGNsMFlITkQ2eUt1VnVKeDJaT1JNOTB4MUtjQ2sw?oc=5"
+  },
+  {
+   "id": "m02",
+   "company": "더블유씨피(주)",
+   "title": "더블유씨피, 현저한 시황변동 관련 중요정보 없어…기공시 사항 외 추가 공시 없음",
+   "source": "파이낸스투데이",
+   "date": "2026-12-24",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OU1pzNzBCX0Rsd1FyU0VGeEw2YWl5akxENGt2SzFKR0tqTXctZE9EaGh5NW1BazJ3U0czZzRUMzJxWEptUVNMMFlKTVRVRjZKTlR6ZGsyUVlaNXFnaU9iX0NOcHNOT0pxZy1BdA?oc=5"
+  },
   {
    "id": "m16",
    "company": "(주)천보",
@@ -8,14 +24,6 @@
    "source": "뉴데일리 충청세종",
    "date": "2026-12-23",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3TmlqQ2ZjUTRoZkdnSkJkV2E1Qk1INjNiX3Y1OHg2WDJUelZsUlJqbTlGNWxnQWJYY21wVmRvYzBpRUtSM2EwUFhBYjZ5SHBhVk5FMlV0bWptMEZvdzJVVDkxek9IMjhqTlhnSFh3Nmd6Q1MxdjZtMnNB?oc=5"
-  },
-  {
-   "id": "m02",
-   "company": "더블유씨피(주)",
-   "title": "더블유씨피, 현저한 시황변동 조회공시 요구…공시대상 존재 여부 답변 시한 12월24일",
-   "source": "파이낸스투데이",
-   "date": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kRHFtc1VoTmdyMWFTQzVKa0R3NEJrQ3hzZVZkUXg5YXF2b2tQRmc4ZVNrX0NOeFdwYUdJaFA3dkRZOTN1SVpJZHhaY1NIc2RQZWNyQjVxbml2c0ZaWXItdjB5MFQ4LVpNYWliWQ?oc=5"
   },
   {
    "id": "m06",
@@ -108,10 +116,10 @@
   {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
-   "source": "연합뉴스",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
+   "source": "한국경제",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
   },
   {
    "id": "m21",
@@ -200,14 +208,6 @@
    "source": "매일일보",
    "date": "2026-12-05",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
-   "source": "technovalue.com",
-   "date": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
   },
   {
    "id": "m11",
@@ -408,6 +408,14 @@
    "source": "디일렉",
    "date": "2026-11-16",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "SFA넥셀 3분기 매출 33% 감소...순손실 전환",
+   "source": "Tbc.co.kr",
+   "date": "2026-11-13",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQblQyOG9ONlpuTmdWN3FZUGMwRlE5N1NvbWc5UDFKTXdDZDdocDRqZGVQZFlERkN1UGQ0TFlwc0xOZkJVRjhkR1U0bzFYdWRSTjJFS0FxemdSUkRYQjBuR0JCdU92Z0RpSGh2Ql9STU1FVXBKZkVfWFpscmVRTUZoU3ZDMzE3dw?oc=5"
   },
   {
    "id": "m17",
