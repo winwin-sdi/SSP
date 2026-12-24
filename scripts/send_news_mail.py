@@ -139,6 +139,53 @@ def make_subject(count=0, now=None, delayed=False):
     return f"{head} 새 뉴스 {count}건" if count else f"{head} 새 뉴스가 없습니다."
 
 
+FILTER_FILE = ROOT / "data" / "news_filter.json"
+DEFAULT_CATEGORIES = [
+    {"label": "사회공헌", "words": ["기탁", "기부", "후원", "나눔", "성금", "봉사", "김장"]},
+    {"label": "수상·인증", "words": ["수상", "선정", "인증", "표창", "훈장", "수출의 탑", "장관상", "우수기업"]},
+    {"label": "인사", "words": ["선임", "취임", "신임", "사임", "퇴임", "승진", "임원 인사", "새 수장"]},
+    {"label": "인물·인터뷰", "words": ["인터뷰", "who is", "만났습니다", "대표이사"]},
+    {"label": "채용", "words": ["채용", "인재 모집"]},
+    {"label": "자금·지분", "words": ["유상증자", "무상증자", "증자", "전환사채", "교환사채", "주식병합", "액면병합", "주총", "정관", "지분", "최대주주", "담보", "빚", "상환", "희석", "cb ", "eb "]},
+    {"label": "시장·정책", "words": ["정책", "규제", "관세", "보조금", "공급망", "eu", "우대", "fta", "무역", "전망"]},
+    {"label": "실적·경영", "words": ["실적", "영업이익", "영업익", "매출", "흑자", "적자", "분기", "순이익", "영업손실", "외형", "시총", "시가총액", "턴어라운드"]},
+    {"label": "제휴·협력", "words": ["협약", "mou", "제휴", "합작", "jv", "인수", "맞교환", "동맹", "협력", "손잡"]},
+    {"label": "투자·생산", "words": ["신규 투자", "투자 유치", "투자 확대", "억 투자", "투자한다", "선제 투자", "증설", "신공장", "착공", "준공", "양산", "공장", "설비", "베팅", "출하", "가동", "증산", "생산"]},
+    {"label": "기술·신사업", "words": ["신사업", "진출", "개발", "신제품", "특허", "기술", "로봇", "전고체", "출시", "상용화", "확대", "라인업", "주목"]},
+    {"label": "시장·수출", "words": ["시장", "수출"]},
+]
+
+
+def _load_categories():
+    try:
+        cats = json.loads(FILTER_FILE.read_text(encoding="utf-8")).get("categories")
+        if isinstance(cats, list) and cats:
+            return cats
+    except Exception:
+        pass
+    return DEFAULT_CATEGORIES
+
+
+_CATS = None
+
+
+def category_of(title):
+    """기사 제목으로 주제 표시를 정함 (위에서부터 처음 맞는 것). 어디에도 안 맞으면 '일반'."""
+    global _CATS
+    if _CATS is None:
+        _CATS = _load_categories()
+    low = title.lower()
+    for c in _CATS:
+        if any(w.lower() in low for w in c.get("words", [])):
+            return c.get("label", "일반")
+    return "일반"
+
+
+def _chip(text, color, bg):
+    return (f'<span style="display:inline-block;font-size:12px;font-weight:700;color:{color};background:{bg};'
+            f'border-radius:999px;padding:1px 8px;margin-right:6px;letter-spacing:0">{escape(text)}</span>')
+
+
 def build_mail(items, updated, more=0, delayed=False):
     app = escape(APP_URL)
     bg = escape(APP_URL.rstrip("/") + "/img/mail-header-bg.jpg")   # 헤더 배경 (웹 앱 상단 카드와 같은 그라데이션 + 벌집 무늬를 구운 이미지, 수첩 사이트에서 불러옴 · 안 보이면 남색 그라데이션만)
@@ -157,9 +204,12 @@ def build_mail(items, updated, more=0, delayed=False):
             t, s = escape(it["title"]), escape(it.get("source", ""))
             md = it["date"][5:].replace("-", ".").lstrip("0")
             line = "" if n == 0 else "border-top:1px solid #EEF0F5;"
-            tg = it.get("tag", "")   # 웹에는 없는 기사(경쟁사 언급·계약·거래)는 작은 표시로 구분
-            chip = (f'<span style="display:inline-block;font-size:12px;font-weight:700;color:#8A6A2E;background:#F6EEDC;'
-                    f'border-radius:999px;padding:1px 8px;margin-right:6px;letter-spacing:0">{escape(tg)}</span>') if tg else ""
+            # 모든 기사에 주제 표시(남색) 1개, 웹에는 없는 기사(경쟁사 언급·계약·거래·부정·지배구조)는 추가 표시(금색)
+            cat = category_of(it["title"])
+            chip = _chip(cat, "#1B2A63", "#E8ECF8")
+            for tg in [x for x in it.get("tag", "").split(" · ") if x]:
+                chip += _chip(tg, "#8A6A2E", "#F6EEDC")
+            labels = [cat] + [x for x in it.get("tag", "").split(" · ") if x]
             rows.append(
                 f'<tr><td style="padding:14px 0;{line}">'
                 f'<a href="{escape(it["link"])}" style="font-size:17px;font-weight:600;color:#1E2433;'
@@ -168,7 +218,7 @@ def build_mail(items, updated, more=0, delayed=False):
                 f'{chip}{s}<span style="color:#C9CFDB"> &nbsp;|&nbsp; </span>{escape(md)}</div>'
                 f'</td></tr>'
             )
-            text_lines.append(f"· [{company}] {it['title']} ({it.get('source', '')}, {it['date']})\n  {it['link']}")
+            text_lines.append(f"· [{company}] ({', '.join(labels)}) {it['title']} ({it.get('source', '')}, {it['date']})\n  {it['link']}")
         blocks.append(
             f'<tr><td style="padding:26px 36px 0 36px">'
             f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">'
