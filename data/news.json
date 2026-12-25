@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 14:50",
+ "updated": "2026-12-25 22:36",
  "items": [
   {
    "id": "m38",
@@ -106,6 +106,14 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY19odmhlelRZZnc1UWpfU0MxYmlhbnlCNFpGVVpiN2o4STRBZkYzRVZzS1JKTmlhMDBfM1VCMUhIb3BDZDk2MWJzZ085bWpEWTRFRVF6S0JjQQ?oc=5"
   },
   {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, '2006년 가족친화인증' 획득",
+   "source": "뉴스핌",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxaWwteHpTdmZwMHZEMEhpVHVOWUZqdlZULUVIODBwRVhnT0g5Y1N2WTdaV0FwYl92TEdEQS0waDN5V0hzNklEOUk5RkZlZ3U5VmpzaTJ5SDlVRUFE?oc=5"
+  },
+  {
    "id": "m45",
    "company": "(주)아이티엠반도체",
    "title": "[딜 인사이드] PEF 끌어들인 NICE의 셈법 I 아이티엠반도체①",
@@ -138,6 +146,14 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45dkxmZHF3YTVobERTQ3JlSS1TQ19IcjhBTFhKM0s4VEpWNnZGUi1hYjZjSmI3S21jcFV2TVU5QkxiZUdfVGJ6NHREWktFNy1Pdy1PZ2VpVzZYN0NFVUM1a3pBUUlDQ2hXX3NQMXh0eElnakU?oc=5"
   },
   {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
+   "source": "한국일보",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
+  },
+  {
    "id": "m13",
    "company": "(주)에코프로비엠",
    "title": "\"150억 흑자\" vs \"116억 적자\"…에코프로비엠 전망 엇갈린 이유",
@@ -152,14 +168,6 @@
    "source": "연합뉴스",
    "date": "2026-12-11",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybWM5V0NTaDhnLVl6MWd6Uk1kNDFFa2dkVHA1VDVuUVJOTTA1X3VBUlFmVzlOeVNKQkxVallnWlFxSnFWNWJXOEt1bDV1dzVOT1dxTENxUkVNN0HSAWBBVV95cUxQMGZRQ2RXdGlTVDB6eTNPU3R6Q1VLdmNmX294a05yTDE0M29saE9NaWRldzluTWVhLThZcTB0LU9rdTlrQUdoN2RrVjI3emY0RnJ5QW5sdkQzMkg2eUJwQVo?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
-   "source": "한국일보",
-   "date": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
   },
   {
    "id": "m10",
@@ -322,14 +330,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUHSAWBBVV95cUxOLVZvdWZkeUVOdGtVZWlIOHpTcHMzSFRkc0NtSjlpMU5KZko1VzhLWUN3dGhja1BqdHhZRDM4WWMwMjZqT3FZUzVFN25xUFViSGRkU0U5QUdrNWxnVEFqMnA?oc=5"
   },
   {
-   "id": "m21",
-   "company": "한화모멘텀(주)",
-   "title": "자동화·장비 경쟁력 키울 인재 모집…한화모멘텀, 하반기 채용",
-   "source": "잡포스트",
-   "date": "2026-11-23",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROUFKMEVzN2hjTHJ6WXdWbHBJZXZ3dkNTMDN5SGktMmxLU2JyQ2tlbG1LTVhxZHNRWEswdjBwbFFyVVk1MTJDMWVWLTdGWFFUZFp1MUJKU1RXQXUyZjM3Sk0yYnZKR3E1c19oWHln0gFyQVVfeXFMT3lwVTBMczkxVnhJOTEyczk5aEthMHRVRnV6bkhWYURuNnIxTkVzS2lSa1BVSjhkYnZjSU5NYldnY1lfQmR3R3ZnSi1DdVBpdjc0Z2psMXhrdFNucXlXVmJsY3VDWWtfa0tNYi1ORmZHNUVB?oc=5"
-  },
-  {
    "id": "m50",
    "company": "(주)한중엔시에스",
    "title": "AI 데이터센터 전력 수요 커진다…한중엔시에스, ESS 넘어 UPS 시장 '정조준'",
@@ -485,17 +485,9 @@
    "id": "m26",
    "company": "(주)상아프론테크",
    "title": "상아프론테크, 600억 CB 상환 막바지…미국 법인 3분기부터 이익",
-   "source": "블로터",
+   "source": "Daum",
    "date": "2026-11-05",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
-  },
-  {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "이노메트리, 휴머노이드 배터리 검사시장 선점...\"배터리 검사장비 산업 새로운 도약 기회\"",
-   "source": "데일리경제",
-   "date": "2026-11-05",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNHVtU1JHTVhaZWNZNVpNR3o0azJzYWp0NjUyRDZoLVhvV0lSb3ZVWEk5RHlpd1dvY0FfaS05eHM2ZTFJOGR6eW55LTNzU2dtbGt2NHZfRzBNdXhjVnFYYjltSjNmeU93RzFWcg?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9tNnAzelk4M0ZNdld2RjgyM01EbHBYNmFZU0k3US1UY0dTbnk3NWVFRjctNVUtMEpHSWFRTHE3Wmw5RXAxUkE?oc=5"
   },
   {
    "id": "m05",
