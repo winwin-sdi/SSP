@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 22:43",
+ "updated": "2026-12-25 10:30",
  "items": [
   {
    "id": "m38",
@@ -132,10 +132,10 @@
   {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
-   "source": "한국경제",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
+   "source": "연합뉴스",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
   },
   {
    "id": "m19",
@@ -200,6 +200,14 @@
    "source": "디일렉",
    "date": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMnhiemFBcGZlUDJGUzlyU0UwbElvN1d3NVVfdlNyY3hYRV94SzFpVldxSGZIU195Ry12UmctZWtpS0xQNk5CX2g0TkxRZHRycnhNbHgzdVltQWNrakoyOEdEdmtZdw?oc=5"
+  },
+  {
+   "id": "m32",
+   "company": "(주)엠오티",
+   "title": "엠오티, 무역의 날 '천만불 수출의 탑' 수상",
+   "source": "뉴시스",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HcHhhQkFKclVSWE13VzRtZzBjN3BxMTB1ZXlIamFxNHhVTERzZno2UkJLRGxiQW43a1VpY1ZsTUhUb20yYkUyb3IxUTRnblpjR09MR2x3V3dpNkluaEY1etIBeEFVX3lxTE8xQmpSalRtUWxIS0cxR3hCNWRGa2ZLYmxsUXpYZDhmT1hzcjVrYW1GY1lqRTZxLWtFdWtxd2NWeExpZlJEOHFkWjBPNEdVb1J4c2ZuRHZjNldZM29ZTGQza05VNXgxZ3I0T1hoNUZ0aVpCNzc0M2E3Tw?oc=5"
   },
   {
    "id": "m32",
@@ -402,6 +410,14 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80Q2JvTlNJT3JOUzhzeTNHYm5IR0hvY0ZRYUk2alRkUmpoZDNGbTd4ZHJzTTgyQ1AzYXZwWU53dFdwYlVkempXZFU2ZEpqb1gyd2FzVUxlRm5JNUt1c25Zd0pZQTl2X1VVZzZHY2lscS12QQ?oc=5"
   },
   {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "서진시스템, 3분기 매출 196% 증가…영업이익 387억원 흑자전환",
+   "source": "한국경제",
+   "date": "2026-11-17",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fb3dyTmZMblAydWo4UzFiOVdybHdmZURBczVpMWM2Ml9xcUk1Z1ZVTUlYdndPWkZCZjRFbExMeUNNU3VCeEIzdEkzaFFNM0NiMW9jQ1lwNFp1QQ?oc=5"
+  },
+  {
    "id": "m46",
    "company": "(주)원익피앤이",
    "title": "배터리 한파 뚫은 원익피앤이…발전소 전력장비 매출 3배 급상승",
@@ -428,18 +444,10 @@
   {
    "id": "m43",
    "company": "(주)서진시스템",
-   "title": "서진시스템, 매출 1조 돌파…영업익 흑자전환",
-   "source": "디일렉",
+   "title": "서진시스템, 3분기 만에 매출 1조 넘어…\"반도체·ESS 등 호실적\"",
+   "source": "머니투데이",
    "date": "2026-11-16",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템, 3분기 누적 매출 1조2200억원 기록…핵심 사업 성장 본격화",
-   "source": "파이낸스스코프",
-   "date": "2026-11-16",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWWppY09FUjBpQktEV3VwLWFWbmpQc3lmdGdldGZ3ck5KekU0czJQMl9qRzZGeVRsM0NPdm96NDItZlZjQ3E3UmJtNzFZQWlYWUlQWS1uZWhjS2tiSGJHWnRicllVaGR0SWc?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41RGIxNTZfNE9pbjh1eFBCZVVoM2Nyb1pMQ0dHa01BTy1wZnJwalJ0RjlnZERTaVlUdy1jcUxLWDB1Ulgta1NHNmtaYnFOR0NwWUY1UkxmZnFidjJrOUxWcmlmSjljNy1h0gFuQVVfeXFMTlhtUHR0dDZ5WVM3bTByWWY2Qy1BcG1wRW1yZktDU0gwbnEwb0FQWExsSDVQVlhXWTN6SEg2SnRlUURqRTUzVHZsWjBTbHE5cUZJcVRYUVM1b0RfMndNVWNWQ1pTcVRGYkRBZW9GQVE?oc=5"
   },
   {
    "id": "m17",
@@ -492,10 +500,10 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "이노메트리, 휴머노이드 배터리 검사시장 공략…전담조직 신설",
-   "source": "전자신문",
+   "title": "이노메트리, 휴머노이드 배터리 검사시장 선점...\"배터리 검사장비 산업 새로운 도약 기회\"",
+   "source": "데일리경제",
    "date": "2026-11-05",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4ZlRHYmJNQnc1T0g2NkRnR1hmaEFrLWhld0o1WXBJa3lyWkVWNWtZbERIbURoVktHdGpPVXRrQmhkYUxyNEdLazVsQ2pfZw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNHVtU1JHTVhaZWNZNVpNR3o0azJzYWp0NjUyRDZoLVhvV0lSb3ZVWEk5RHlpd1dvY0FfaS05eHM2ZTFJOGR6eW55LTNzU2dtbGt2NHZfRzBNdXhjVnFYYjltSjNmeU93RzFWcg?oc=5"
   },
   {
    "id": "m05",
@@ -524,10 +532,10 @@
   {
    "id": "m04",
    "company": "동원시스템즈(주)",
-   "title": "동원시스템즈 3분기 영업익 240억, 18.9%증가…친환경 포장재 수출 확대",
-   "source": "매일경제",
+   "title": "동원시스템즈, 친환경 포장재 수출 확대에 3Q 영업익 18.9% 증가",
+   "source": "뉴스핌",
    "date": "2026-11-02",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zV0h3RFRsdGN3MnZnakVPNzNGd3Z3a1BoM3dVbUxNVzRQWkgwMU04T0NRcjJrd3dsTi1TZDZ0d2tmT2RvTXM5dlJUVmI1YVJ6SFJKTQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4TzZOaWZHaWtUeHJKZC1KcmQwV3lzalIwVkFHTnRYdTlHZ0hTUjJvRHl3b04yUnNmR2l3YUI1ZFJxbmY1UEJ6Q2VzWXBwejljS1NPZU90Z1BhU1VT?oc=5"
   },
   {
    "id": "m18",
