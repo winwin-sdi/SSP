@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 22:36",
+ "updated": "2026-12-26 23:44",
  "items": [
   {
    "id": "m38",
@@ -8,6 +8,14 @@
    "source": "잡포스트",
    "date": "2026-12-24",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yYkMwVjR3bTV6VDllZ1puUGhnMFJvRWRFSWcwSzJZSGo1TnFXSDUtUDZMUEZCZDc1bVNKdUI0aU92cUJoblFiU0pNVl9EamVMUmw2UGY1eWhia2JIb29fU0hUOVE1NmRhUHlBZENB0gFyQVVfeXFMT2lKUWRIeXFTSHp6dzJHZ25VMHJFX1ZxTThxcFJzSS05WFppdXJONUxBU3RQLS1JSmZzbjE1NWI4cl9QVm1XOWdka2ltTGRQSFdMYW9Za0hCLWJ3TXRxQjNHSVBPWmV2UjA2ZTItWFBpR2JB?oc=5"
+  },
+  {
+   "id": "m16",
+   "company": "(주)천보",
+   "title": "충주시, 천보신소재와 500억 투자협약…생산능력 5배 확대",
+   "source": "국제뉴스",
+   "date": "2026-12-23",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uT3dnVVRaY1h4a2hXQVFCaDR5Sk5OcW1hNkhBZ2tUTmx2N0ZseXZuWEZCUkZMWE9sM3FyU0ljZEkzQ1VHUkxlYzh0b2JyWll1aXJNSEZsMHI0WjRDTTJ0S3gwb0UwNlN2UTNjSUN3?oc=5"
   },
   {
    "id": "m06",
@@ -24,14 +32,6 @@
    "source": "문화일보",
    "date": "2026-12-22",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84WkgydWhST0lVYWk5TlI3M0puSWNtM2YyXy0yeHZOcjJXM0h3YW9VZm56ZkttTXBueXNKd2xGdHBJOHJ0UTFUMzhlbThrN3B4?oc=5"
-  },
-  {
-   "id": "m16",
-   "company": "(주)천보",
-   "title": "실적 회복 늦어지는 천보…새만금 신공장 출하량 관건",
-   "source": "MTN 머니투데이방송",
-   "date": "2026-12-21",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nWGEzY0JnMW95eW5VYlFvMFAxRURPRGZWVExTZDVpZlhQem9HbXpKZzJ5SE45MVN1QnFYYURRbVpKeFlaNDh4V3dGMDZpZFdDYkhXTE5sWmd3bkdVSU80?oc=5"
   },
   {
    "id": "m10",
@@ -82,12 +82,12 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xN0NZVmlXYlR0cnphX1NPWlJjR0lJVHBTZHNneUJsVzRrU1FVa3kzVXRkU2ZIZXhGNXRXSkVJZXFoV2FzcGJxMmNvcFVEcFZTTlNHbDk5TnhfbDVRZ21QNmZpTW5uTHJlbWllcjRwR25xSVE?oc=5"
   },
   {
-   "id": "m45",
-   "company": "(주)아이티엠반도체",
-   "title": "‘디시’ 품은 에이치PE, 나이스 계열 아이티엠반도체 인수 [시그널]",
-   "source": "서울경제",
-   "date": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjTVZFaEl1cExfZ29IRWI5OEp3N1pGZGQ0cDBFNlFVZS1HUHBVV2ZrbnhjSElmMGluY19fVllpbVg0RmNOSGdRSnhQSTBHTHhGbHfSAVNBVV95cUxOTkpnb1dZZ1hjWWZGaENTMHV1T2RQN2RWcTg1b3dqR1lSa1hTS2ZBWlpwb0RITkR2VjNqQndZQUtMSkRBM1V6ekk1Qng0NVJvcWlRQQ?oc=5"
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "SFA넥셀 새 수장에 김성현 전 LG화학 전무…\"신사업 속도\"",
+   "source": "한국경제",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY19odmhlelRZZnc1UWpfU0MxYmlhbnlCNFpGVVpiN2o4STRBZkYzRVZzS1JKTmlhMDBfM1VCMUhIb3BDZDk2MWJzZ085bWpEWTRFRVF6S0JjQQ?oc=5"
   },
   {
    "id": "m13",
@@ -98,20 +98,12 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10Vk9jM3VyR1BzQzZMTGxqSkhIWW1GeTlOZUljSFUzXzUzSnpDS0phb0FxZFo1RFVrbXhfNlNmb2xqUHJYZDZZdGRFZjc5ZmFrWWVsWmJSZWVtV1VfaDhOeC1BLUVUOVMwdGQ1SmFvSkVNSE5FQ0ZSZHhHQdIBgAFBVV95cUxPbVhjcWhEek0wbXdLcFBXck5mYkhWbFRzUFpmS0pDdDg0TzJvcUlrR1gtTng2NnZyeURuQlRMall3THZXSEhnbE9USlBDS2l6OHhiaFN5NldoLVltbm55dnJnNzlLcm5vYThaODVHOE9kNDNuU05qbVNIRmxpZTA0cQ?oc=5"
   },
   {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "SFA넥셀 새 수장에 김성현 전 LG화학 전무…\"신사업 속도\"",
-   "source": "한국경제",
+   "id": "m45",
+   "company": "(주)아이티엠반도체",
+   "title": "에이치PE, 아이티엠반도체 인수로 1호 펀드 소진… 내년 흑자전환 목표",
+   "source": "Chosunbiz",
    "date": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY19odmhlelRZZnc1UWpfU0MxYmlhbnlCNFpGVVpiN2o4STRBZkYzRVZzS1JKTmlhMDBfM1VCMUhIb3BDZDk2MWJzZ085bWpEWTRFRVF6S0JjQQ?oc=5"
-  },
-  {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "이노메트리, '2006년 가족친화인증' 획득",
-   "source": "뉴스핌",
-   "date": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxaWwteHpTdmZwMHZEMEhpVHVOWUZqdlZULUVIODBwRVhnT0g5Y1N2WTdaV0FwYl92TEdEQS0waDN5V0hzNklEOUk5RkZlZ3U5VmpzaTJ5SDlVRUFE?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUzhqNDhWX3lJTmxkcnRNU1dlV3VzY1RoOWRvd0NuLXNfRDFYNDk1RE9lYmxBMjFBZm1WbWx3TXQ2T2ZUenBjdUNvejByajlwX2gzOHdnQXItY3J3YWYyYlVON0swSVRGQnRqSGF4ZWVKNUpFQ1hJcU9OMVN4S0tDbXRndl9aVWfSAZsBQVVfeXFMUGNval9JbXRWaHV0a1prcWY4Y0k1ZnBpSE9JTjUxVTVSeHpMbFp5X2R4TkRIbGY4ZXkwSkoxNzJhUGhsWDN6ZFpfRDgzTGN3MzdXRHBHWDZzV3VZcnNseWhUTVp5ZV90SmZQeUhsaHFJZklmcC0yOUJpczZxWmRySk9ydHRMc3Rodkxhb25uUHBXTGhGeHo1SVVFQ1k?oc=5"
   },
   {
    "id": "m45",
@@ -138,22 +130,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
   },
   {
-   "id": "m19",
-   "company": "(주)포스코퓨처엠",
-   "title": "포스코퓨처엠 삼원계 양극재 공장 활용 고심, 국내는 활로 찾지만 캐나다는 깜깜",
-   "source": "비즈니스포스트",
-   "date": "2026-12-13",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45dkxmZHF3YTVobERTQ3JlSS1TQ19IcjhBTFhKM0s4VEpWNnZGUi1hYjZjSmI3S21jcFV2TVU5QkxiZUdfVGJ6NHREWktFNy1Pdy1PZ2VpVzZYN0NFVUM1a3pBUUlDQ2hXX3NQMXh0eElnakU?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
-   "source": "한국일보",
-   "date": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
-  },
-  {
    "id": "m13",
    "company": "(주)에코프로비엠",
    "title": "\"150억 흑자\" vs \"116억 적자\"…에코프로비엠 전망 엇갈린 이유",
@@ -170,6 +146,14 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybWM5V0NTaDhnLVl6MWd6Uk1kNDFFa2dkVHA1VDVuUVJOTTA1X3VBUlFmVzlOeVNKQkxVallnWlFxSnFWNWJXOEt1bDV1dzVOT1dxTENxUkVNN0HSAWBBVV95cUxQMGZRQ2RXdGlTVDB6eTNPU3R6Q1VLdmNmX294a05yTDE0M29saE9NaWRldzluTWVhLThZcTB0LU9rdTlrQUdoN2RrVjI3emY0RnJ5QW5sdkQzMkg2eUJwQVo?oc=5"
   },
   {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
+   "source": "한국일보",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
+  },
+  {
    "id": "m10",
    "company": "성일하이텍(주)",
    "title": "중국에 닫힌 유럽 폐배터리 시장…포스코·성일하이텍 기회 잡나",
@@ -184,6 +168,14 @@
    "source": "핀포인트뉴스",
    "date": "2026-12-10",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KemtYYUY3cGw1LTNCM3kzb0hkMTAtNkpISHJNRVFqRVpqU3Fxb2YyOXlrZWthbjBsSWtsaWFqNUdmWExJa2VyLWw4TVpXejVGTkx1R2pDMWxRcHFwWnJyNW5YOUItLXFLMm9TVDBLY2xvb2vSAXdBVV95cUxORXAxS3Myb0tVS3laTjc5X2RZT3A3MlNVbnBSdGtMNXEtUXBTbzNRUGlHUEtXdnRxbmpYQnVnUG9SNEFJVW9DbmZGNGU2QU5FR0lZRkZzY3JjZEpsUFhDMGlLUkxpaHM0eTBhYURHN29oSkx1RjNJMA?oc=5"
+  },
+  {
+   "id": "m17",
+   "company": "(주)켐트로스",
+   "title": "[인터뷰] 부스 밖에서 찾은 판로…켐트로스, 감광액 원료로 아시아 시장 노크 [세미콘 재팬 2026]",
+   "source": "이투데이",
+   "date": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQbXdNd2hHbDkxejQ3TDlGbWx0WFdqd29wZmtVOG01bktsR2wwOE9aVDBvZ2VaTzNyYmQ2R2d3cnNFU3M5ZHJlcVJxc0xyVkMzVXVnbw?oc=5"
   },
   {
    "id": "m40",
@@ -216,6 +208,14 @@
    "source": "전자신문",
    "date": "2026-12-07",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FRXlIQ1h4TElhblYySXNzQUIxSlR0RFpieUZsajNaN2x5aTFnNUtJc2l6aU0tNXZidU8yaFgzRGtvVHlUQ09CSWtIQmc4Zw?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "[더벨][서진시스템 리빌딩]우호적인 전방환경에 실적 회복국면 진입",
+   "source": "머니투데이",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GYUZDTnNpLVJTbXVKSlJQM1BoNGZjVmdnWldlN0t1RFBpR2dzR21PRTlyUUNQWnROWFpNN2t6WGlOcTVRQ205VmxhNF9lVXNDd3I5cmh4UUs4NWk2bDFNckZuc1k0RHV30gFuQVVfeXFMT25lUnBnNG9zTXM0cENyanlCOHo5M1M5Ymo0b2J0MjNFZnRNQW1tcE12NzFrNnl4YVNLNk1tZHhWMkp1SnlPREJBalpWbWVoT2pBdEFsZ3kzNF83SlZjb2ZIc0FtQlJvWDdrSWNhZEE?oc=5"
   },
   {
    "id": "m40",
@@ -330,6 +330,14 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUHSAWBBVV95cUxOLVZvdWZkeUVOdGtVZWlIOHpTcHMzSFRkc0NtSjlpMU5KZko1VzhLWUN3dGhja1BqdHhZRDM4WWMwMjZqT3FZUzVFN25xUFViSGRkU0U5QUdrNWxnVEFqMnA?oc=5"
   },
   {
+   "id": "m21",
+   "company": "한화모멘텀(주)",
+   "title": "자동화·장비 경쟁력 키울 인재 모집…한화모멘텀, 하반기 채용",
+   "source": "잡포스트",
+   "date": "2026-11-23",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROUFKMEVzN2hjTHJ6WXdWbHBJZXZ3dkNTMDN5SGktMmxLU2JyQ2tlbG1LTVhxZHNRWEswdjBwbFFyVVk1MTJDMWVWLTdGWFFUZFp1MUJKU1RXQXUyZjM3Sk0yYnZKR3E1c19oWHln0gFyQVVfeXFMT3lwVTBMczkxVnhJOTEyczk5aEthMHRVRnV6bkhWYURuNnIxTkVzS2lSa1BVSjhkYnZjSU5NYldnY1lfQmR3R3ZnSi1DdVBpdjc0Z2psMXhrdFNucXlXVmJsY3VDWWtfa0tNYi1ORmZHNUVB?oc=5"
+  },
+  {
    "id": "m50",
    "company": "(주)한중엔시에스",
    "title": "AI 데이터센터 전력 수요 커진다…한중엔시에스, ESS 넘어 UPS 시장 '정조준'",
@@ -436,10 +444,10 @@
   {
    "id": "m43",
    "company": "(주)서진시스템",
-   "title": "서진시스템, 3분기 만에 매출 1조 넘어…\"반도체·ESS 등 호실적\"",
-   "source": "머니투데이",
+   "title": "서진시스템, 3분기 누적 매출 1조2200억원 기록…핵심 사업 성장 본격화",
+   "source": "파이낸스스코프",
    "date": "2026-11-16",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41RGIxNTZfNE9pbjh1eFBCZVVoM2Nyb1pMQ0dHa01BTy1wZnJwalJ0RjlnZERTaVlUdy1jcUxLWDB1Ulgta1NHNmtaYnFOR0NwWUY1UkxmZnFidjJrOUxWcmlmSjljNy1h0gFuQVVfeXFMTlhtUHR0dDZ5WVM3bTByWWY2Qy1BcG1wRW1yZktDU0gwbnEwb0FQWExsSDVQVlhXWTN6SEg2SnRlUURqRTUzVHZsWjBTbHE5cUZJcVRYUVM1b0RfMndNVWNWQ1pTcVRGYkRBZW9GQVE?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWWppY09FUjBpQktEV3VwLWFWbmpQc3lmdGdldGZ3ck5KekU0czJQMl9qRzZGeVRsM0NPdm96NDItZlZjQ3E3UmJtNzFZQWlYWUlQWS1uZWhjS2tiSGJHWnRicllVaGR0SWc?oc=5"
   },
   {
    "id": "m17",
@@ -458,6 +466,14 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WGlROTVtalJEZE1IdHV4aHZfMWZxZW90cVItbUl3V1Y1dExQVlNqVmRvVkhQc2RQWXFMQkpJNTlSRDRqbm5nMTg5ZDg5WmNwd0Itd3lKR2FfUWVlMjczVGtvaEt1QQ?oc=5"
   },
   {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, 비파괴검사기술 과기정통부 장관 표창… 배터리 넘어 TGV·HBM에 총력",
+   "source": "아시아투데이",
+   "date": "2026-11-13",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Fc3lrQ2RHY3VfRjE0OWJOWjFTeFByX0VLZDVhb09sR014ZFUxUEF5MzBCODZHc1c1bVZ4b1pXcEE5c3JqUllNRm5kdG5GVGEtb2VYVjdvMlhhY1prMlpIVTM2TGFvd2w5ME1CVXJR?oc=5"
+  },
+  {
    "id": "m18",
    "company": "코스모신소재(주)",
    "title": "[단독] '5700억 베팅' 코스모신소재, 인도 JV 통해 LFP 배터리 소재 생산 거점 구축",
@@ -472,14 +488,6 @@
    "source": "technovalue.com",
    "date": "2026-11-11",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WbmQyREdTeG1YdmUzSDhCdWdKWGNia3REMGlYajlmSVVURm9lbFgzWnRjUzlibTR5X0NBUk9uV1R2Yk5pMmFGaVplMzVOSktva3BDZWc5RQ?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "[더벨]1200억 추가 확보한 서진시스템, 영구채 활용법 눈길",
-   "source": "머니투데이",
-   "date": "2026-11-11",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtaXlUTDIzX09aY3FnQ2RFaThzRDVCaEdvdE5wUXI2UVBrbElNZjQ1RUhhOWtkSV83emxRbTl3UUFkZHROcFFjYkNOT21XSlo0cVVWaXgxX09ZSUJQMzg3cXdSa1dMYUow0gFuQVVfeXFMTXRHaEdhU0t1QWlkN003eExWRVJ3NXFFRlV1aktYWWxuQU5BdFRxckNhSUJxcWZZZTRyOE9jdjFXd2JJSEJCT0VfQTJIa3c0dUlSbklURzFYTWY3Mmg4bEtDYldodHhfdUdCU0FPbnc?oc=5"
   },
   {
    "id": "m26",
@@ -516,10 +524,10 @@
   {
    "id": "m04",
    "company": "동원시스템즈(주)",
-   "title": "동원시스템즈, 친환경 포장재 수출 확대에 3Q 영업익 18.9% 증가",
-   "source": "뉴스핌",
+   "title": "동원시스템즈, 3Q 매출액 4031억... 전년동기比 13.1%↑",
+   "source": "더밸류뉴스",
    "date": "2026-11-02",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4TzZOaWZHaWtUeHJKZC1KcmQwV3lzalIwVkFHTnRYdTlHZ0hTUjJvRHl3b04yUnNmR2l3YUI1ZFJxbmY1UEJ6Q2VzWXBwejljS1NPZU90Z1BhU1VT?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiRnFTLUpnX29taDRibDktdllNME9VaHA2S2tGcFJLWDlfR0o5Qk4yYV9SUlNScUJSNWF3Zy1KMnRSd19oQjJaQkNkV2VEUGsxak91cA?oc=5"
   },
   {
    "id": "m18",
@@ -528,6 +536,14 @@
    "source": "충청타임즈",
    "date": "2026-11-02",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pcWp0ZEVCWHl3blpOV01JVEk2b1BkSmxxNUpqN3V4Mm12THpiR0owYmJvdmpXWFo2WUZpTVNwSmlEcXloalV4d1RtcXVrNVA2ZVlSNHhib3Vlb1RnQXRuZGhCVEQ3clhN?oc=5"
+  },
+  {
+   "id": "m19",
+   "company": "(주)포스코퓨처엠",
+   "title": "포스코퓨처엠, 3분기 배터리 소재 영업익 20배 증가",
+   "source": "디일렉",
+   "date": "2026-11-02",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mbFFWeTZIQ0ItMDFVaUtHcGJ1WDE2NUVhQUtsVnNoY0RoY2NUcHA1bEVrNEJEZWU0NGM4UklMMnNCeGdEblZDdU1yUG43STJOVWhtRGFmY2F3VDhWM2N3OEdTRkRHQQ?oc=5"
   },
   {
    "id": "m15",
@@ -560,6 +576,14 @@
    "source": "이데일리",
    "date": "2026-10-26",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUkFCUUFNcktmTEx0U3NqQjRyMjNhTXpjSkJvUGVjM2FWdHhUdTJCWHBqS3RBaVd0RTBPX0hUOGNMdzNXT2xxVy1UdHVweHA0bVNUVlVWTVgtYVhwRVFHS3lTU3dNRl9uV2lIWm11ekR6N2VZWDJyV0szQWIwU1pYag?oc=5"
+  },
+  {
+   "id": "m32",
+   "company": "(주)엠오티",
+   "title": "마점래 등, 엠오티 지분 57.26%로 변동 보고",
+   "source": "데이터투자",
+   "date": "2026-10-20",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPeXY0TnRtZ1dvMUU5NTFlcEFHVk1IaHVNSDdGV2RJYV82a2E2NnFmV3p0YWp6LXR0ZGdadEZ1MHpBQmNKX1JLOW1MNldHOFc5dWxRMTdrUzVaSGw3M1RVR1dsMDFrbWJnNkllRWJMcXdhc2M?oc=5"
   },
   {
    "id": "m33",
@@ -616,14 +640,6 @@
    "source": "전자신문",
    "date": "2026-10-02",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CdEZrUGJoU1NFVmwzdG9rVVg3ZkN4X3EzTGRjcktCc2JNTW45cGthcGtocXNJbWlZV2hoRkNIT2NqbHJuZDFJSHlWcGNfdw?oc=5"
-  },
-  {
-   "id": "m17",
-   "company": "(주)켐트로스",
-   "title": "켐트로스, 반도체 PR 원료 기업으로 전환…\"중장기 성장 기대\"",
-   "source": "www.ebn.co.kr",
-   "date": "2026-09-30",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4d3ctQTF2Zkk2d0x3cXlNa1FqLU5oRS0zajhKdU9ZbVpZLXRyaWl3VzNXQ0NYNHk4elR6RTRrNkdqdlhWTURuT0JPUGlFaThmTWg5RUZ1eFRRSVBhSW0wQVBoVWJfdkdk?oc=5"
   }
  ]
 }
