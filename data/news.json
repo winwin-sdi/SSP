@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 00:09",
+ "updated": "2026-12-28 08:58",
  "items": [
   {
    "id": "m26",
@@ -15,7 +15,7 @@
    "title": "[딜 인사이드] 디아이동일, 美로봇기업에 230억 베팅…내달 생산 돌입",
    "source": "Daum",
    "date": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LSUptSkdnU3RjT2RsaFd0QWsyRVJuU2REaHhsczY2RXpGeFE1eF9CMWhsYjROZlZVQkZJaGJteERvV1dSdWtWSzdVSQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBDa2JpNlpUTnV2MGF4RXlsWXREMVhVVlFVcDJ1aVBYMDJCNkVaTWxhR1R4S2w2X3R0RjA2YXBaU0FVeF9la0E?oc=5"
   },
   {
    "id": "m06",
@@ -50,20 +50,20 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14STVQYk9ZNlEzcTJPX2ozdU9ucWJmQ0JZU0Z1NDNDOXk5UEh6dVA3Q1BreC1UWlJMQndjU3hJS1VpczhSMUI0SkFWZS02ZjZwRW1Kakh5UmNJcmxjQ2dObFowRXZCUQ?oc=5"
   },
   {
-   "id": "m36",
-   "company": "(주)필에너지",
-   "title": "필에너지, 이형노 신임 대표 선임…공동대표 체제 전환",
-   "source": "아시아경제",
-   "date": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZUFTdEg5Vy1EcUd0Z240NHk4ZW1SU0VxZDZjSEl0VGRQYWVWR2tRUGVLYmZ0V2IycXl2ZlpXbXcwOXc0cTZnandtQlQ0cjRHbWpxQ3pSeDg2RzRxRkRlQg?oc=5"
-  },
-  {
    "id": "m38",
    "company": "(주)디케이티",
    "title": "[Who Is ?] 이지열 디케이티 대표이사",
    "source": "비즈니스포스트",
    "date": "2026-12-17",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xN0NZVmlXYlR0cnphX1NPWlJjR0lJVHBTZHNneUJsVzRrU1FVa3kzVXRkU2ZIZXhGNXRXSkVJZXFoV2FzcGJxMmNvcFVEcFZTTlNHbDk5TnhfbDVRZ21QNmZpTW5uTHJlbWllcjRwR25xSVE?oc=5"
+  },
+  {
+   "id": "m36",
+   "company": "(주)필에너지",
+   "title": "필에너지, 이형노 신임 대표 선임…공동대표 체제 전환",
+   "source": "아시아경제",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZUFTdEg5Vy1EcUd0Z240NHk4ZW1SU0VxZDZjSEl0VGRQYWVWR2tRUGVLYmZ0V2IycXl2ZlpXbXcwOXc0cTZnandtQlQ0cjRHbWpxQ3pSeDg2RzRxRkRlQg?oc=5"
   },
   {
    "id": "m12",
@@ -184,6 +184,14 @@
    "source": "전자신문",
    "date": "2026-12-07",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FRXlIQ1h4TElhblYySXNzQUIxSlR0RFpieUZsajNaN2x5aTFnNUtJc2l6aU0tNXZidU8yaFgzRGtvVHlUQ09CSWtIQmc4Zw?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "[더벨][서진시스템 리빌딩]우호적인 전방환경에 실적 회복국면 진입",
+   "source": "머니투데이",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GYUZDTnNpLVJTbXVKSlJQM1BoNGZjVmdnWldlN0t1RFBpR2dzR21PRTlyUUNQWnROWFpNN2t6WGlOcTVRQ205VmxhNF9lVXNDd3I5cmh4UUs4NWk2bDFNckZuc1k0RHV30gFuQVVfeXFMT25lUnBnNG9zTXM0cENyanlCOHo5M1M5Ymo0b2J0MjNFZnRNQW1tcE12NzFrNnl4YVNLNk1tZHhWMkp1SnlPREJBalpWbWVoT2pBdEFsZ3kzNF83SlZjb2ZIc0FtQlJvWDdrSWNhZEE?oc=5"
   },
   {
    "id": "m45",
@@ -328,6 +336,14 @@
    "source": "핀포인트뉴스",
    "date": "2026-11-21",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlHSAXdBVV95cUxQOTlySHFrTm45MUNmVmVVUXJqSVJ4bHpyVWl5RHpMODc1MV9DX2JsQ1V6R1luWW12MkJ6WW1YeGI3M0V0WkI0UlJobC1aNlN3YmhDOExFYzJzUnVPeFJFX3FkUDBWVHVDUXFNaHBMOTdNMzlsTmdJWQ?oc=5"
+  },
+  {
+   "id": "m11",
+   "company": "솔브레인(주)",
+   "title": "솔브레인 3분기 매출 43% 늘고 영업익 506억원",
+   "source": "비건뉴스",
+   "date": "2026-11-20",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzb2N1NklXME82T0d1cE84U0g4TkthcS1QSE9EWWNaYTZoNFB0a0g0WlJTUS1RdHRJM3BTUnlqMlQxQmNUVGFBQW5NajhZQTdNTndSYjhOcDAxTzU3SzFPREd4T2x1Zw?oc=5"
   },
   {
    "id": "m18",
@@ -482,14 +498,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mdHhTc3l2ZFlZaHg1X3ZUTUFVbmh4LWRhQURfY3lidVNTYTZzUGlZMG95QjhWa1hCal9yMjNqdUZtaHhFZFA3dy1wa3dNc3U2dFNvRi1EOE5ZT1d4TGFqLWItaWVoZWc?oc=5"
   },
   {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "[더벨]1200억 추가 확보한 서진시스템, 영구채 활용법 눈길",
-   "source": "머니투데이",
-   "date": "2026-11-11",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtaXlUTDIzX09aY3FnQ2RFaThzRDVCaEdvdE5wUXI2UVBrbElNZjQ1RUhhOWtkSV83emxRbTl3UUFkZHROcFFjYkNOT21XSlo0cVVWaXgxX09ZSUJQMzg3cXdSa1dMYUow0gFuQVVfeXFMTXRHaEdhU0t1QWlkN003eExWRVJ3NXFFRlV1aktYWWxuQU5BdFRxckNhSUJxcWZZZTRyOE9jdjFXd2JJSEJCT0VfQTJIa3c0dUlSbklURzFYTWY3Mmg4bEtDYldodHhfdUdCU0FPbnc?oc=5"
-  },
-  {
    "id": "m10",
    "company": "성일하이텍(주)",
    "title": "김형덕 성일하이텍 상무 \"내년 말 LFP 습식제련 파일럿 가동“",
@@ -572,10 +580,10 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
-   "source": "이투데이",
+   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
+   "source": "머니투데이",
    "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
   },
   {
    "id": "m49",
@@ -600,14 +608,6 @@
    "source": "딜사이트",
    "date": "2026-10-19",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSG5RYW1NbzBLZ3hJZzg4LTBONTFPMmZGcElmN1lnZDB2Qk9lbEgwamFrVTlldFUzenVheklHSU1XaU9FdDVqUHhkSFdsbU0?oc=5"
-  },
-  {
-   "id": "m02",
-   "company": "더블유씨피(주)",
-   "title": "W-SCOPE 등, 더블유씨피 지분 34.53%로 축소 보고",
-   "source": "데이터투자",
-   "date": "2026-10-14",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zcVBpajNpbGlHQjluc09EX2JRU0k2Vm1HdU93Rml0ZkppMHhmY0luclhhOEwzeEY4bS1IMWNJUzVDUVpPTFdCSmxIMjZ3Z1lySHllbU1yYW9UZlVldEhhVDNENElIVWdFY29QaUZHc0FWUWM?oc=5"
   },
   {
    "id": "m07",
