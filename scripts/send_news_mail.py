@@ -319,7 +319,7 @@ def main():
     test_mode = bool(TEST_EMAIL)
     today_kst = datetime.now(KST).strftime("%Y-%m-%d")
     # 아침 메일은 예비 시각에도 예약돼 있습니다. 예약 실행인데 오늘 이미 보냈다면 건너뜁니다. (수동 실행은 항상 진행)
-    if os.environ.get("EVENT_NAME", "") == "schedule" and not test_mode and not DRY_RUN and load_last_mail() == today_kst:
+    if os.environ.get("EVENT_NAME", "") in ("schedule", "repository_dispatch") and not test_mode and not DRY_RUN and load_last_mail() == today_kst:
         print(f"오늘({today_kst}) 이미 뉴스 메일을 보냈습니다. 예비 시각 실행이므로 건너뜁니다.")
         return 0
     to = [TEST_EMAIL] if test_mode else RECIPIENTS
