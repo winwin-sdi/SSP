@@ -1,4 +1,4 @@
-﻿name: News Update
+name: News Update
 
 on:
   schedule:
@@ -12,6 +12,10 @@ on:
     - cron: '0 8 * * 0,6'    # 한국 시간 주말 17:00 (뉴스 수집만)
   workflow_dispatch:
     inputs:
+      slot:
+        description: '외부 시계(cron-job.org) 전용: morning 또는 final (이미 오늘 보냈으면 건너뜀). 직접 실행할 때는 비워두세요'
+        required: false
+        default: ''
       send_mail:
         description: '수집 후 새 기사를 수신자에게 메일로 발송 (true/false)'
         required: false
@@ -47,8 +51,8 @@ jobs:
         #  · 아침 메일 실행: 5분 간격으로 최대 2번 (메일이 늦어지지 않게. 실패하면 다음 예비 시각이 다시 시도)
         #  · 그 밖의 수집 실행: 20분 간격으로 최대 3번
         env:
-          RETRY_SLEEP: ${{ (github.event_name == 'schedule' && github.event.schedule != '5 0-9 * * 1-5' && github.event.schedule != '0 8 * * 0,6') && '300' || '1200' }}
-          MAX_TRIES: ${{ (github.event_name == 'schedule' && github.event.schedule != '5 0-9 * * 1-5' && github.event.schedule != '0 8 * * 0,6') && '2' || '3' }}
+          RETRY_SLEEP: ${{ (github.event.inputs.slot != '' || github.event_name == 'schedule' && github.event.schedule != '5 0-9 * * 1-5' && github.event.schedule != '0 8 * * 0,6') && '300' || '1200' }}
+          MAX_TRIES: ${{ (github.event.inputs.slot != '' || github.event_name == 'schedule' && github.event.schedule != '5 0-9 * * 1-5' && github.event.schedule != '0 8 * * 0,6') && '2' || '3' }}
         run: |
           for i in $(seq 1 "$MAX_TRIES"); do
             python3 scripts/fetch_news.py
@@ -63,6 +67,7 @@ jobs:
       # 수신자 주소는 저장소에 적지 않고 Secret(NEWS_MAIL_TO)에서만 읽습니다.
       - name: Send news mail
         if: >-
+          github.event.inputs.slot != '' ||
           (github.event_name == 'schedule' && (github.event.schedule == '27 21 * * 0-4' || github.event.schedule == '57 21 * * 0-4' || github.event.schedule == '27 22 * * 0-4' || github.event.schedule == '57 22 * * 0-4' || github.event.schedule == '27 23 * * 0-4' || github.event.schedule == '47 23 * * 0-4')) ||
           (github.event_name == 'workflow_dispatch' &&
             (github.event.inputs.send_mail == 'true' || github.event.inputs.test_email != '' || github.event.inputs.dry_run == 'true'))
@@ -70,8 +75,8 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           NEWS_MAIL_TO: ${{ secrets.NEWS_MAIL_TO }}
-          EVENT_NAME: ${{ github.event_name }}
-          FINAL_SLOT: ${{ github.event.schedule == '47 23 * * 0-4' && '1' || '' }}
+          EVENT_NAME: ${{ github.event.inputs.slot != '' && 'schedule' || github.event_name }}
+          FINAL_SLOT: ${{ (github.event.schedule == '47 23 * * 0-4' || github.event.inputs.slot == 'final') && '1' || '' }}
           TEST_EMAIL: ${{ github.event.inputs.test_email }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
           APP_URL: https://winwin-sdi.github.io/SSP/
