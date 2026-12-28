@@ -2,6 +2,14 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "m02",
+   "company": "더블유씨피(주)",
+   "title": "더블유씨피, 주주서한서 ESS 확대·재무개선 강조",
+   "source": "한스경제",
+   "date": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NeWE4cFpmOHlrZjJkdWlzNmJtRnNWWk9CTC1Ydk1IU1BlOUFmLTA1ZGVtRkRuWnpFS0JiX211OEhYamJRS3BzUndaek45V0VTQzJXMmJsdklmWmkwTXlXbTcwVU5oamRHRWRz?oc=5"
+  },
+  {
    "id": "m38",
    "company": "(주)디케이티",
    "title": "디케이티, 현재가 3만1900원 기록하며 6%대 강세",
@@ -192,6 +200,14 @@
    "source": "Daum",
    "date": "2026-12-15",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8tYm9VZXh3Q1RTVENSbmVUQ09odHZJZ1N3UWgwdlNoZDhQTF9sUEw4VWZCanhoMGhuRzhtYmFPVmpXQm9lOGc?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "SFA넥셀, 김성현 신임 대표 선임",
+   "source": "전자신문",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mbGwzbkRXTEE4N3JFY1hDUDZPQjVxaWRka1lXZXN0czdBdVhCWjl3Wnhxd3RMd20tYVlueEp1RDhNZnUyWkJ0c1cxaTR3dw?oc=5"
   },
   {
    "id": "m15",
