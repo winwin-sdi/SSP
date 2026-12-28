@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 11:29",
+ "updated": "2026-12-28 12:00",
  "items": [
   {
    "id": "m38",
@@ -12,10 +12,10 @@
   {
    "id": "m16",
    "company": "(주)천보",
-   "title": "충주시, 천보신소재와 500억 투자협약…생산능력 5배 확대",
-   "source": "국제뉴스",
+   "title": "충주시, 천보신소재와 500억원 투자협약…이차전지 산업 경쟁력 강화",
+   "source": "동양일보",
    "date": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uT3dnVVRaY1h4a2hXQVFCaDR5Sk5OcW1hNkhBZ2tUTmx2N0ZseXZuWEZCUkZMWE9sM3FyU0ljZEkzQ1VHUkxlYzh0b2JyWll1aXJNSEZsMHI0WjRDTTJ0S3gwb0UwNlN2UTNjSUN3?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jbkxfMW04aGlDSndMaFFCTlgyVkt6S09yQ3E0WGtWeUdwcktHLWVCTUlkUlVmSWEzcGcwNnV2UnotbzJST292eVBPQ0g2SkRveGd1RVozdTQwUGlBdG5HYzZUbmJjY2VORXBJ?oc=5"
   },
   {
    "id": "m06",
@@ -23,7 +23,7 @@
    "title": "[딜 인사이드] 디아이동일, 美로봇기업에 230억 베팅…내달 생산 돌입",
    "source": "Daum",
    "date": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBDa2JpNlpUTnV2MGF4RXlsWXREMVhVVlFVcDJ1aVBYMDJCNkVaTWxhR1R4S2w2X3R0RjA2YXBaU0FVeF9la0E?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LSUptSkdnU3RjT2RsaFd0QWsyRVJuU2REaHhsczY2RXpGeFE1eF9CMWhsYjROZlZVQkZJaGJteERvV1dSdWtWSzdVSQ?oc=5"
   },
   {
    "id": "m13",
@@ -186,6 +186,14 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXZ5bEh4dWVxcTZmYVEzMER3blFTY2toVm5KMU5DRnBVakVjdk9tWFo2UXd3aUlqUHdRb1phVzFVLVpUWmR2VC1MeTFjeVFYako5SzlJQzJoY01hdG8wSUZ6cXhESTNVSXYyZWRGR0lGQUF5aU8zdkJPSzBvN090TA?oc=5"
   },
   {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "[더벨][서진시스템 리빌딩]우호적인 전방환경에 실적 회복국면 진입",
+   "source": "머니투데이",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GYUZDTnNpLVJTbXVKSlJQM1BoNGZjVmdnWldlN0t1RFBpR2dzR21PRTlyUUNQWnROWFpNN2t6WGlOcTVRQ205VmxhNF9lVXNDd3I5cmh4UUs4NWk2bDFNckZuc1k0RHV30gFuQVVfeXFMT25lUnBnNG9zTXM0cENyanlCOHo5M1M5Ymo0b2J0MjNFZnRNQW1tcE12NzFrNnl4YVNLNk1tZHhWMkp1SnlPREJBalpWbWVoT2pBdEFsZ3kzNF83SlZjb2ZIc0FtQlJvWDdrSWNhZEE?oc=5"
+  },
+  {
    "id": "m40",
    "company": "(주)보백씨엔에스",
    "title": "배터리 핵심 소재 내재화…보백씨엔에스, 구미 고용 두 배로",
@@ -248,6 +256,14 @@
    "source": "블로터",
    "date": "2026-11-30",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxZHduWHIxTEtLSFVNSG1nSHJ0VEVMM3pITjl3QnJYSDdQeGRDYnFNN0FHb1VFcXUtelF5VUlRaVlVNVlhcFdaM28tam5xTlRMMmdCSGtQQlVFdHM0RVBUOC10TXR6cXFG0gFsQVVfeXFMTmtIZ1hPaDRQQ2tfdmNOQkVpVXctaE5TWEF2amtyMjJ0OEhrcHhrMTlvVExyY0hmSlU4dk5CYkV0RFh1MXVVZ3NvajB4Z3d5SnduT1hfZFNHbW5TWHVCZkphdDIwOVUzcUJyWDhk?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "서진시스템 \"종속회사 텍슨 주식 1천200억원에 추가취득\"",
+   "source": "연합뉴스",
+   "date": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pMDRMWm1BNWxieF9hVHcwcU13a0lJamdHTDRILTVBNmZJUVpuRTJrQm5QbmVUWmZsNllybHF0WXk2V0V4STNNV0pReHhETjZidkpHblctNkt5LWvSAWBBVV95cUxOekgyckg0bWlBR0VGQ0dKV05BUXJVcHpyaUlwR0c0VmxFenRQc05rcURqR0xjdkp0Wm13cDV2MlNOVktyTl9oSEN2V1FiMUowUzNOekxSV0VrUkFtckxVMnA?oc=5"
   },
   {
    "id": "m45",
@@ -424,22 +440,6 @@
    "source": "디일렉",
    "date": "2026-11-16",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템, 3분기 누적 매출 1조2200억원 기록…핵심 사업 성장 본격화",
-   "source": "파이낸스스코프",
-   "date": "2026-11-16",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWWppY09FUjBpQktEV3VwLWFWbmpQc3lmdGdldGZ3ck5KekU0czJQMl9qRzZGeVRsM0NPdm96NDItZlZjQ3E3UmJtNzFZQWlYWUlQWS1uZWhjS2tiSGJHWnRicllVaGR0SWc?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템, 3분기 만에 매출 1조 넘어…\"반도체·ESS 등 호실적\"",
-   "source": "머니투데이",
-   "date": "2026-11-16",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41RGIxNTZfNE9pbjh1eFBCZVVoM2Nyb1pMQ0dHa01BTy1wZnJwalJ0RjlnZERTaVlUdy1jcUxLWDB1Ulgta1NHNmtaYnFOR0NwWUY1UkxmZnFidjJrOUxWcmlmSjljNy1h0gFuQVVfeXFMTlhtUHR0dDZ5WVM3bTByWWY2Qy1BcG1wRW1yZktDU0gwbnEwb0FQWExsSDVQVlhXWTN6SEg2SnRlUURqRTUzVHZsWjBTbHE5cUZJcVRYUVM1b0RfMndNVWNWQ1pTcVRGYkRBZW9GQVE?oc=5"
   },
   {
    "id": "m17",
