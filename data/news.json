@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-28 10:25",
+ "updated": "2026-12-28 10:51",
  "items": [
+  {
+   "id": "m38",
+   "company": "(주)디케이티",
+   "title": "디케이티, 현재가 3만1900원 기록하며 6%대 강세",
+   "source": "재경일보",
+   "date": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84TDhfb0dHNDQ2MVpNakFmdE5ZV2tndFl1eTVXLTJFZjJuZk0tNGdPalg4M1E5RWZFMzBOQmVpc2MwcDU1OHgwUWN5MA?oc=5"
+  },
   {
    "id": "m16",
    "company": "(주)천보",
@@ -266,14 +274,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJWC1TWDNWdld5QkFHcHloY3ZxNDFNR0VqR0pGM09JSWJEYUFVQ3dwdkgwMEl3c3l3M1ZGTTNhV3gtaEVXbHZLcXFvMkZFRkt0TnBDZU81c3RrWEHSAWBBVV95cUxQazhQOU5vOUVIblNiU1JfaFB5cEo0NndFWmtBbGNXN05uQlpzeWVOQU45UjRBVmVxbTlhV3lUZVZXSndwbkFodTR2Z2Z3T1A2QXFoanV3cDhodXRpdFFnSVg?oc=5"
   },
   {
-   "id": "m42",
-   "company": "(주)삼진엘앤디",
-   "title": "[인터뷰] 이명종 삼진엘앤디 대표 \"전력부품서 IT로 제조혁신 이룬다\"",
-   "source": "Daum",
-   "date": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NdVVETm83VkJ2YkpCSkRhbHJOZnZMM25qbjkxbVJBQXVDb1ppZGJ4NWRsU3NXM2JkTmpudjFuWTFaeXJuOEE?oc=5"
-  },
-  {
    "id": "m07",
    "company": "롯데에너지머티리얼즈(주)",
    "title": "배터리 소재 품질경영 성과…롯데에너지머티, 우수기업 선정",
@@ -336,6 +336,14 @@
    "source": "비건뉴스",
    "date": "2026-11-20",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzb2N1NklXME82T0d1cE84U0g4TkthcS1QSE9EWWNaYTZoNFB0a0g0WlJTUS1RdHRJM3BTUnlqMlQxQmNUVGFBQW5NajhZQTdNTndSYjhOcDAxTzU3SzFPREd4T2x1Zw?oc=5"
+  },
+  {
+   "id": "m14",
+   "company": "(주)엘앤에프",
+   "title": "1차 발행 안끝났는데…엘앤에프, 재차 대규모 CB 발행 검토",
+   "source": "인베스트조선",
+   "date": "2026-11-20",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHFtZ1pyMThvZ1dXRHZuUVdSRXh2cENueU1JNnp2UUp5ZGl3QkwtMzhuQkVYZGlaNzVJMDRqTGlRY2VLQ0Flcy1JZUtpVGhSTnVaWVQ2Wm8zcjNCVEs4dGJMMnZ0NEVBU04wU25IREFCNl9Oa005OEl0b1MxV05HRDRnVQ?oc=5"
   },
   {
    "id": "m18",
@@ -498,14 +506,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
   },
   {
-   "id": "m14",
-   "company": "(주)엘앤에프",
-   "title": "[단독] 배터리 3사 싹쓸이…엘앤에프, 6만t LFP 신공장 짓는다",
-   "source": "한국경제",
-   "date": "2026-11-04",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JRE9abFJ5NkhOQTYwY3JRX0JqVGdXUUtRNmJvY3VJY1V3ZFpCUHF4bUZKNUJadDliQTRad3lseU5CSGZsRUFRcGhWZ0lOakozNmVkNGFwQUlMZw?oc=5"
-  },
-  {
    "id": "m05",
    "company": "동화일렉트로라이트(주)",
    "title": "동화일렉트로라이트, K-BIC소듐 배터리 실증 연구 참여",
@@ -580,10 +580,10 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
-   "source": "이투데이",
+   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
+   "source": "머니투데이",
    "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
   },
   {
    "id": "m33",
