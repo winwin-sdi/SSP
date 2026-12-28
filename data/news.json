@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 09:53",
+ "updated": "2026-12-28 10:04",
  "items": [
   {
    "id": "m16",
@@ -92,18 +92,10 @@
   {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
-   "source": "연합뉴스",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
+   "source": "한국경제",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
-   "source": "한국일보",
-   "date": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
   },
   {
    "id": "m21",
@@ -112,6 +104,14 @@
    "source": "연합뉴스",
    "date": "2026-12-11",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ybWM5V0NTaDhnLVl6MWd6Uk1kNDFFa2dkVHA1VDVuUVJOTTA1X3VBUlFmVzlOeVNKQkxVallnWlFxSnFWNWJXOEt1bDV1dzVOT1dxTENxUkVNN0HSAWBBVV95cUxQMGZRQ2RXdGlTVDB6eTNPU3R6Q1VLdmNmX294a05yTDE0M29saE9NaWRldzluTWVhLThZcTB0LU9rdTlrQUdoN2RrVjI3emY0RnJ5QW5sdkQzMkg2eUJwQVo?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
+   "source": "한국일보",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
   },
   {
    "id": "m10",
@@ -138,20 +138,20 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQbXdNd2hHbDkxejQ3TDlGbWx0WFdqd29wZmtVOG01bktsR2wwOE9aVDBvZ2VaTzNyYmQ2R2d3cnNFU3M5ZHJlcVJxc0xyVkMzVXVnbw?oc=5"
   },
   {
-   "id": "m40",
-   "company": "(주)보백씨엔에스",
-   "title": "구미 보백씨엔에스, 매출 1천억 돌파…글로벌 소재기업 도약 본격화",
-   "source": "매일신문",
-   "date": "2026-12-09",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zQlJTc1duMGRfaEQ2SElzbzZITG4yQzA3bFF0MHJWR2RwNFRwMTJtTmhpS0Z1TlVETWJTVzN1TEp4eDllNHpjZU9yNjBPTXFaT2YtTDVlamhHREhxMHd0UDhR?oc=5"
-  },
-  {
    "id": "m05",
    "company": "동화일렉트로라이트(주)",
    "title": "동화일렉트로라이트, 말레이시아 전해액 공장 증설 완료",
    "source": "디일렉",
    "date": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMnhiemFBcGZlUDJGUzlyU0UwbElvN1d3NVVfdlNyY3hYRV94SzFpVldxSGZIU195Ry12UmctZWtpS0xQNk5CX2g0TkxRZHRycnhNbHgzdVltQWNrakoyOEdEdmtZdw?oc=5"
+  },
+  {
+   "id": "m40",
+   "company": "(주)보백씨엔에스",
+   "title": "보백씨엔에스, 창사 14년 만에 매출 1000억원 돌파…글로벌 도약 시동",
+   "source": "www.hidomin.com",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6cUVCREE4R1RhOV9FVmNfRmJESGJCazdIQ3FGYlluMUZVRGE3cHAwMDNkS1BkRDFRNUlmQWlFQmR0X2JmZko5RWI5MEdpQ2ZaOXhtWWdUZDl6ZnNEVV9qZXZ2STRmMWxWX3c?oc=5"
   },
   {
    "id": "m32",
@@ -188,18 +188,18 @@
   {
    "id": "m40",
    "company": "(주)보백씨엔에스",
-   "title": "배터리 핵심 소재 내재화…보백씨엔에스, 구미 고용 두 배로",
-   "source": "오늘경제",
-   "date": "2026-12-05",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JLWpNMktjWS14RmVRcVNhY2xneUtMelYwME0tWHFyYVNDQWVHb0FDNFdrcnVRdW40YkQ4bVRmZzdSNGpROFBOekQwd2pUczVNVHhOS0JHNFByWW16WnhDVTNkSXVsVTQwV2FUUUtfd1h0ck0?oc=5"
-  },
-  {
-   "id": "m40",
-   "company": "(주)보백씨엔에스",
    "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
    "source": "매일일보",
    "date": "2026-12-05",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
+  },
+  {
+   "id": "m40",
+   "company": "(주)보백씨엔에스",
+   "title": "배터리 핵심 소재 내재화…보백씨엔에스, 구미 고용 두 배로",
+   "source": "오늘경제",
+   "date": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JLWpNMktjWS14RmVRcVNhY2xneUtMelYwME0tWHFyYVNDQWVHb0FDNFdrcnVRdW40YkQ4bVRmZzdSNGpROFBOekQwd2pUczVNVHhOS0JHNFByWW16WnhDVTNkSXVsVTQwV2FUUUtfd1h0ck0?oc=5"
   },
   {
    "id": "m12",
@@ -250,20 +250,20 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxZHduWHIxTEtLSFVNSG1nSHJ0VEVMM3pITjl3QnJYSDdQeGRDYnFNN0FHb1VFcXUtelF5VUlRaVlVNVlhcFdaM28tam5xTlRMMmdCSGtQQlVFdHM0RVBUOC10TXR6cXFG0gFsQVVfeXFMTmtIZ1hPaDRQQ2tfdmNOQkVpVXctaE5TWEF2amtyMjJ0OEhrcHhrMTlvVExyY0hmSlU4dk5CYkV0RFh1MXVVZ3NvajB4Z3d5SnduT1hfZFNHbW5TWHVCZkphdDIwOVUzcUJyWDhk?oc=5"
   },
   {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템 \"종속회사 텍슨 주식 1천200억원에 추가취득\"",
-   "source": "연합뉴스",
-   "date": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pMDRMWm1BNWxieF9hVHcwcU13a0lJamdHTDRILTVBNmZJUVpuRTJrQm5QbmVUWmZsNllybHF0WXk2V0V4STNNV0pReHhETjZidkpHblctNkt5LWvSAWBBVV95cUxOekgyckg0bWlBR0VGQ0dKV05BUXJVcHpyaUlwR0c0VmxFenRQc05rcURqR0xjdkp0Wm13cDV2MlNOVktyTl9oSEN2V1FiMUowUzNOekxSV0VrUkFtckxVMnA?oc=5"
-  },
-  {
    "id": "m45",
    "company": "(주)아이티엠반도체",
    "title": "아이티엠반도체 \"종속회사에 335억원 출자\"",
    "source": "연합뉴스",
    "date": "2026-11-30",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJWC1TWDNWdld5QkFHcHloY3ZxNDFNR0VqR0pGM09JSWJEYUFVQ3dwdkgwMEl3c3l3M1ZGTTNhV3gtaEVXbHZLcXFvMkZFRkt0TnBDZU81c3RrWEHSAWBBVV95cUxQazhQOU5vOUVIblNiU1JfaFB5cEo0NndFWmtBbGNXN05uQlpzeWVOQU45UjRBVmVxbTlhV3lUZVZXSndwbkFodTR2Z2Z3T1A2QXFoanV3cDhodXRpdFFnSVg?oc=5"
+  },
+  {
+   "id": "m42",
+   "company": "(주)삼진엘앤디",
+   "title": "[인터뷰] 이명종 삼진엘앤디 대표 \"전력부품서 IT로 제조혁신 이룬다\"",
+   "source": "Daum",
+   "date": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NdVVETm83VkJ2YkpCSkRhbHJOZnZMM25qbjkxbVJBQXVDb1ppZGJ4NWRsU3NXM2JkTmpudjFuWTFaeXJuOEE?oc=5"
   },
   {
    "id": "m07",
@@ -432,6 +432,14 @@
    "source": "비건뉴스",
    "date": "2026-11-16",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jWm42aXVBZEFHZ1dVTTFqZU9CUlliNldiMGF4OXh4UVJtQ28zUFg0MzJ0ZnZ3UVI2U0VzMUxKSUlRY0NrMFVFSjBxS2lqakt3TmdLM0V6MU1wZ2xpSkxwaUgtM24wQQ?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "서진시스템, 3분기 누적 매출 1조2200억원 기록…핵심 사업 성장 본격화",
+   "source": "파이낸스스코프",
+   "date": "2026-11-16",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWWppY09FUjBpQktEV3VwLWFWbmpQc3lmdGdldGZ3ck5KekU0czJQMl9qRzZGeVRsM0NPdm96NDItZlZjQ3E3UmJtNzFZQWlYWUlQWS1uZWhjS2tiSGJHWnRicllVaGR0SWc?oc=5"
   },
   {
    "id": "m17",
