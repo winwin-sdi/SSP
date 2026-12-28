@@ -1,21 +1,13 @@
 {
- "updated": "2026-12-28 15:07",
+ "updated": "2026-12-28 15:43",
  "items": [
   {
    "id": "m02",
    "company": "더블유씨피(주)",
-   "title": "더블유씨피, 주주서한서 ESS 확대·재무개선 강조",
-   "source": "한스경제",
+   "title": "더블유씨피, 주주서한 통해 경영 현황 설명…ESS 사업 확대 주력",
+   "source": "이데일리",
    "date": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NeWE4cFpmOHlrZjJkdWlzNmJtRnNWWk9CTC1Ydk1IU1BlOUFmLTA1ZGVtRkRuWnpFS0JiX211OEhYamJRS3BzUndaek45V0VTQzJXMmJsdklmWmkwTXlXbTcwVU5oamRHRWRz?oc=5"
-  },
-  {
-   "id": "m38",
-   "company": "(주)디케이티",
-   "title": "디케이티, 현재가 3만1900원 기록하며 6%대 강세",
-   "source": "재경일보",
-   "date": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84TDhfb0dHNDQ2MVpNakFmdE5ZV2tndFl1eTVXLTJFZjJuZk0tNGdPalg4M1E5RWZFMzBOQmVpc2MwcDU1OHgwUWN5MA?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdnNBYkIwTlJRUXVwZW1ncGZGWXZ1d3VEOUtPM1BYR3cxT2dkSXhYeTlnSmRZQkR1RE8walV0OFdXaVpIdnVSQ2lIM2pxd1YtV2RxX2JSQ0Y4a1dLVlFEQUNEZXFuVjRSYlRJZ0RNZXllYU9GM3VuTnFRX2RtUHRFLQ?oc=5"
   },
   {
    "id": "m16",
@@ -32,14 +24,6 @@
    "source": "Daum",
    "date": "2026-12-22",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBDa2JpNlpUTnV2MGF4RXlsWXREMVhVVlFVcDJ1aVBYMDJCNkVaTWxhR1R4S2w2X3R0RjA2YXBaU0FVeF9la0E?oc=5"
-  },
-  {
-   "id": "m13",
-   "company": "(주)에코프로비엠",
-   "title": "에코프로비엠, 포항 양극재 공장 증설 2년 더 연기",
-   "source": "지디넷코리아",
-   "date": "2026-12-22",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMC1qMmZWOFdOSkdZTGJxLU5YSVZkbUJ4blJqU1JPTG1ETkI1RkNSM0dRcEV6Sk1hcmZrZThfNy11OHUzcVNKMEsyZ1U0NjBVVmFzUGV3?oc=5"
   },
   {
    "id": "m06",
@@ -84,18 +68,18 @@
   {
    "id": "m12",
    "company": "(주)SFA넥셀",
-   "title": "SFA넥셀, 김성현 신임 대표 선임",
-   "source": "전자신문",
-   "date": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mbGwzbkRXTEE4N3JFY1hDUDZPQjVxaWRka1lXZXN0czdBdVhCWjl3Wnhxd3RMd20tYVlueEp1RDhNZnUyWkJ0c1cxaTR3dw?oc=5"
+   "title": "SFA넥셀 새 수장에 김성현 전 LG화학 전무…\"신사업 속도\"",
+   "source": "한국경제",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY19odmhlelRZZnc1UWpfU0MxYmlhbnlCNFpGVVpiN2o4STRBZkYzRVZzS1JKTmlhMDBfM1VCMUhIb3BDZDk2MWJzZ085bWpEWTRFRVF6S0JjQQ?oc=5"
   },
   {
    "id": "m45",
    "company": "(주)아이티엠반도체",
-   "title": "[딜 인사이드] PEF 끌어들인 NICE의 셈법 I 아이티엠반도체①",
-   "source": "Daum",
-   "date": "2026-12-15",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8tYm9VZXh3Q1RTVENSbmVUQ09odHZJZ1N3UWgwdlNoZDhQTF9sUEw4VWZCanhoMGhuRzhtYmFPVmpXQm9lOGc?oc=5"
+   "title": "에이치PE, 아이티엠반도체 인수로 1호 펀드 소진… 내년 흑자전환 목표",
+   "source": "Chosunbiz",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUzhqNDhWX3lJTmxkcnRNU1dlV3VzY1RoOWRvd0NuLXNfRDFYNDk1RE9lYmxBMjFBZm1WbWx3TXQ2T2ZUenBjdUNvejByajlwX2gzOHdnQXItY3J3YWYyYlVON0swSVRGQnRqSGF4ZWVKNUpFQ1hJcU9OMVN4S0tDbXRndl9aVWfSAZsBQVVfeXFMUGNval9JbXRWaHV0a1prcWY4Y0k1ZnBpSE9JTjUxVTVSeHpMbFp5X2R4TkRIbGY4ZXkwSkoxNzJhUGhsWDN6ZFpfRDgzTGN3MzdXRHBHWDZzV3VZcnNseWhUTVp5ZV90SmZQeUhsaHFJZklmcC0yOUJpczZxWmRySk9ydHRMc3Rodkxhb25uUHBXTGhGeHo1SVVFQ1k?oc=5"
   },
   {
    "id": "m15",
@@ -176,6 +160,14 @@
    "source": "전자신문",
    "date": "2026-12-07",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FRXlIQ1h4TElhblYySXNzQUIxSlR0RFpieUZsajNaN2x5aTFnNUtJc2l6aU0tNXZidU8yaFgzRGtvVHlUQ09CSWtIQmc4Zw?oc=5"
+  },
+  {
+   "id": "m08",
+   "company": "롯데인프라셀(주)",
+   "title": "이승민 롯데인프라셀 대표 \"차별화된 기술력으로 글로벌 시장 공략\"",
+   "source": "파이낸셜포스트",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OcjI3aXhHV2NlZENOZDNZd2xPTVhxcEZaWnJ5MjRXajlYN0p1SHIxV05RZXNlM2dCNm5uVUhFLU1oclU1ZFFGVzFoVUc3ejQwdFVaQk8xbllxcFAyTTlRMnBOXzdiX1h3VDN3MVIyVVJYcE10?oc=5"
   },
   {
    "id": "m13",
@@ -328,14 +320,6 @@
    "source": "잡포스트",
    "date": "2026-11-23",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROUFKMEVzN2hjTHJ6WXdWbHBJZXZ3dkNTMDN5SGktMmxLU2JyQ2tlbG1LTVhxZHNRWEswdjBwbFFyVVk1MTJDMWVWLTdGWFFUZFp1MUJKU1RXQXUyZjM3Sk0yYnZKR3E1c19oWHln0gFyQVVfeXFMT3lwVTBMczkxVnhJOTEyczk5aEthMHRVRnV6bkhWYURuNnIxTkVzS2lSa1BVSjhkYnZjSU5NYldnY1lfQmR3R3ZnSi1DdVBpdjc0Z2psMXhrdFNucXlXVmJsY3VDWWtfa0tNYi1ORmZHNUVB?oc=5"
-  },
-  {
-   "id": "m49",
-   "company": "(주)파인엠텍",
-   "title": "메리츠증권 \"파인엠텍, 폴더블 밸류체인 내 독보적 투자 매력\"",
-   "source": "매일일보",
-   "date": "2026-11-23",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PNzJoZzAybV9WUEVKbXBXR3VPLWJQMzlJaHNseXZ2U1RXaFNBQ2dQd0owWHA1UFN2NFdjV3NtdU9QSEZWdFNMS0dWNGxMQk9hRFE4azNoS2VJMG9Dd0Vtb05jRU0?oc=5"
   },
   {
    "id": "m50",
@@ -602,6 +586,14 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
   },
   {
+   "id": "m49",
+   "company": "(주)파인엠텍",
+   "title": "[적중! 대박 예감] '빅텍, 파인엠텍, 미코' 내일장 예감 좋은 대박 종목?",
+   "source": "머니투데이",
+   "date": "2026-10-22",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45akUwSWZGWktsZU1BcWhjUnZKZTExZ0NwbDV4Tk5WS0ZfVzZTdGpGdXhhclB0Tlozem0yempwU01hck5lOWFnOVI0S3lZdGVrSkZ6ejlXaEY5dnBCR2FjWExjTXdJLWhR0gFuQVVfeXFMUER2RlZGUENFU3B5YzJxaUhoWTFkZGkxV1FZUGw2UlpnbTM4a1FfLTZFbjZxREJQdXRqMUVFeEJWbVR6M2M2dU9XQVk2TVg0NlZxTDVydDZnVnNMdVJBeVNIc0FFczBrZld3VnB0OWc?oc=5"
+  },
+  {
    "id": "m33",
    "company": "(주)이노메트리",
    "title": "[데스크가 만났습니다]이갑수 이노메트리 대표, “안 보이는 내부를 본다…배터리 넘어 반도체까지”",
@@ -616,6 +608,14 @@
    "source": "딜사이트",
    "date": "2026-10-19",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSG5RYW1NbzBLZ3hJZzg4LTBONTFPMmZGcElmN1lnZDB2Qk9lbEgwamFrVTlldFUzenVheklHSU1XaU9FdDVqUHhkSFdsbU0?oc=5"
+  },
+  {
+   "id": "m13",
+   "company": "(주)에코프로비엠",
+   "title": "에코프로비엠, 유상증자 청약률 103.25%",
+   "source": "디일렉",
+   "date": "2026-10-19",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pZVB3dDdDZjJ3US1LUGZuLWxraXJaVVZaaTRMZzlwbnFpcFFNanZxLWY2SlBFdXV0S1JRekppUURsWEZhNmxwMVhxUzFaWktxaEdGSW1VREhSZnpZa1NIN1lGc1ZwQQ?oc=5"
   },
   {
    "id": "m07",
