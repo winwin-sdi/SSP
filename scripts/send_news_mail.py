@@ -53,7 +53,7 @@ def recent_days(test_mode, now=None):
         return TEST_DAYS
     now = now or datetime.now(KST)
     return 3 if now.weekday() == 0 else 2   # 화~금은 2일치 (한 통에 다 못 담은 기사가 다음 날 이어서 나가도록)
-MAX_ITEMS = 10      # 한 통에 담을 최대 기사 수 (넘으면 나머지는 다음 메일에서 이어서 발송)
+MAX_ITEMS = 999     # 사실상 상한 없음(중복만 제외하고 전부 발송). 줄이고 싶으면 숫자만 낮추면 됨 (넘으면 나머지는 다음 메일에서 이어서 발송)
 KEEP_SENT = 600     # 발송 기록 보관 개수
 
 
