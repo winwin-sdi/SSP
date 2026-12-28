@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-28 15:43",
+ "updated": "2026-12-28 16:05",
  "items": [
-  {
-   "id": "m02",
-   "company": "더블유씨피(주)",
-   "title": "더블유씨피, 주주서한 통해 경영 현황 설명…ESS 사업 확대 주력",
-   "source": "이데일리",
-   "date": "2026-12-28",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdnNBYkIwTlJRUXVwZW1ncGZGWXZ1d3VEOUtPM1BYR3cxT2dkSXhYeTlnSmRZQkR1RE8walV0OFdXaVpIdnVSQ2lIM2pxd1YtV2RxX2JSQ0Y4a1dLVlFEQUNEZXFuVjRSYlRJZ0RNZXllYU9GM3VuTnFRX2RtUHRFLQ?oc=5"
-  },
   {
    "id": "m16",
    "company": "(주)천보",
@@ -162,14 +154,6 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FRXlIQ1h4TElhblYySXNzQUIxSlR0RFpieUZsajNaN2x5aTFnNUtJc2l6aU0tNXZidU8yaFgzRGtvVHlUQ09CSWtIQmc4Zw?oc=5"
   },
   {
-   "id": "m08",
-   "company": "롯데인프라셀(주)",
-   "title": "이승민 롯데인프라셀 대표 \"차별화된 기술력으로 글로벌 시장 공략\"",
-   "source": "파이낸셜포스트",
-   "date": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OcjI3aXhHV2NlZENOZDNZd2xPTVhxcEZaWnJ5MjRXajlYN0p1SHIxV05RZXNlM2dCNm5uVUhFLU1oclU1ZFFGVzFoVUc3ejQwdFVaQk8xbllxcFAyTTlRMnBOXzdiX1h3VDN3MVIyVVJYcE10?oc=5"
-  },
-  {
    "id": "m13",
    "company": "(주)에코프로비엠",
    "title": "에코프로비엠, 2028년 펀더멘털 풀 체인지…니켈 제련이 이익 절반-NH",
@@ -274,14 +258,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJWC1TWDNWdld5QkFHcHloY3ZxNDFNR0VqR0pGM09JSWJEYUFVQ3dwdkgwMEl3c3l3M1ZGTTNhV3gtaEVXbHZLcXFvMkZFRkt0TnBDZU81c3RrWEHSAWBBVV95cUxQazhQOU5vOUVIblNiU1JfaFB5cEo0NndFWmtBbGNXN05uQlpzeWVOQU45UjRBVmVxbTlhV3lUZVZXSndwbkFodTR2Z2Z3T1A2QXFoanV3cDhodXRpdFFnSVg?oc=5"
   },
   {
-   "id": "m42",
-   "company": "(주)삼진엘앤디",
-   "title": "[인터뷰] 이명종 삼진엘앤디 대표 \"전력부품서 IT로 제조혁신 이룬다\"",
-   "source": "Daum",
-   "date": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NdVVETm83VkJ2YkpCSkRhbHJOZnZMM25qbjkxbVJBQXVDb1ppZGJ4NWRsU3NXM2JkTmpudjFuWTFaeXJuOEE?oc=5"
-  },
-  {
    "id": "m07",
    "company": "롯데에너지머티리얼즈(주)",
    "title": "배터리 소재 품질경영 성과…롯데에너지머티, 우수기업 선정",
@@ -320,6 +296,14 @@
    "source": "잡포스트",
    "date": "2026-11-23",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROUFKMEVzN2hjTHJ6WXdWbHBJZXZ3dkNTMDN5SGktMmxLU2JyQ2tlbG1LTVhxZHNRWEswdjBwbFFyVVk1MTJDMWVWLTdGWFFUZFp1MUJKU1RXQXUyZjM3Sk0yYnZKR3E1c19oWHln0gFyQVVfeXFMT3lwVTBMczkxVnhJOTEyczk5aEthMHRVRnV6bkhWYURuNnIxTkVzS2lSa1BVSjhkYnZjSU5NYldnY1lfQmR3R3ZnSi1DdVBpdjc0Z2psMXhrdFNucXlXVmJsY3VDWWtfa0tNYi1ORmZHNUVB?oc=5"
+  },
+  {
+   "id": "m49",
+   "company": "(주)파인엠텍",
+   "title": "메리츠증권 \"파인엠텍, 폴더블 밸류체인 내 독보적 투자 매력\"",
+   "source": "매일일보",
+   "date": "2026-11-23",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PNzJoZzAybV9WUEVKbXBXR3VPLWJQMzlJaHNseXZ2U1RXaFNBQ2dQd0owWHA1UFN2NFdjV3NtdU9QSEZWdFNMS0dWNGxMQk9hRFE4azNoS2VJMG9Dd0Vtb05jRU0?oc=5"
   },
   {
    "id": "m50",
@@ -584,14 +568,6 @@
    "source": "머니투데이",
    "date": "2026-10-26",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
-  },
-  {
-   "id": "m49",
-   "company": "(주)파인엠텍",
-   "title": "[적중! 대박 예감] '빅텍, 파인엠텍, 미코' 내일장 예감 좋은 대박 종목?",
-   "source": "머니투데이",
-   "date": "2026-10-22",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45akUwSWZGWktsZU1BcWhjUnZKZTExZ0NwbDV4Tk5WS0ZfVzZTdGpGdXhhclB0Tlozem0yempwU01hck5lOWFnOVI0S3lZdGVrSkZ6ejlXaEY5dnBCR2FjWExjTXdJLWhR0gFuQVVfeXFMUER2RlZGUENFU3B5YzJxaUhoWTFkZGkxV1FZUGw2UlpnbTM4a1FfLTZFbjZxREJQdXRqMUVFeEJWbVR6M2M2dU9XQVk2TVg0NlZxTDVydDZnVnNMdVJBeVNIc0FFczBrZld3VnB0OWc?oc=5"
   },
   {
    "id": "m33",
