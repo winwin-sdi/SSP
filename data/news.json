@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 07:03",
+ "updated": "2026-12-29 07:11",
  "items": [
   {
    "id": "m16",
@@ -58,14 +58,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZUFTdEg5Vy1EcUd0Z240NHk4ZW1SU0VxZDZjSEl0VGRQYWVWR2tRUGVLYmZ0V2IycXl2ZlpXbXcwOXc0cTZnandtQlQ0cjRHbWpxQ3pSeDg2RzRxRkRlQg?oc=5"
   },
   {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "SFA넥셀 새 수장에 김성현 전 LG화학 전무…\"신사업 속도\"",
-   "source": "한국경제",
-   "date": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY19odmhlelRZZnc1UWpfU0MxYmlhbnlCNFpGVVpiN2o4STRBZkYzRVZzS1JKTmlhMDBfM1VCMUhIb3BDZDk2MWJzZ085bWpEWTRFRVF6S0JjQQ?oc=5"
-  },
-  {
    "id": "m45",
    "company": "(주)아이티엠반도체",
    "title": "에이치PE, 아이티엠반도체 인수로 1호 펀드 소진… 내년 흑자전환 목표",
@@ -74,12 +66,20 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUzhqNDhWX3lJTmxkcnRNU1dlV3VzY1RoOWRvd0NuLXNfRDFYNDk1RE9lYmxBMjFBZm1WbWx3TXQ2T2ZUenBjdUNvejByajlwX2gzOHdnQXItY3J3YWYyYlVON0swSVRGQnRqSGF4ZWVKNUpFQ1hJcU9OMVN4S0tDbXRndl9aVWfSAZsBQVVfeXFMUGNval9JbXRWaHV0a1prcWY4Y0k1ZnBpSE9JTjUxVTVSeHpMbFp5X2R4TkRIbGY4ZXkwSkoxNzJhUGhsWDN6ZFpfRDgzTGN3MzdXRHBHWDZzV3VZcnNseWhUTVp5ZV90SmZQeUhsaHFJZklmcC0yOUJpczZxWmRySk9ydHRMc3Rodkxhb25uUHBXTGhGeHo1SVVFQ1k?oc=5"
   },
   {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "SFA넥셀, 김성현 신임 대표 선임",
+   "source": "전자신문",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mbGwzbkRXTEE4N3JFY1hDUDZPQjVxaWRka1lXZXN0czdBdVhCWjl3Wnhxd3RMd20tYVlueEp1RDhNZnUyWkJ0c1cxaTR3dw?oc=5"
+  },
+  {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산공장 AI 전환 사업 추진",
-   "source": "한국경제",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AX 추진",
+   "source": "Chosunbiz",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oNW0wNU1pSzFmQTQwaVB5eGVYNTI2R3hmYXBpVkhMRFphYXgtTW1rZFUxVzlpYVROdG5jY2RXalE4aUc4b2trd2oyZXctSVlsU09WNS1ULUhQUQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHdLSXBvR3cwcldFcmtHRGdCVVMtdGl6V3ZDVWpCUmFNSFQ2UmpSak43X0lGZlk5TVFwbEFhYkNWd3RTV1gxZC1DVm5LbU9kUEl1amwxSVRic3kwYzRMWXFCYmFkdTlZZy1jcjFIUzV2ejVaelQ5UDRXR1lSQ2RyQVF1QWJBQlNCN1hSb2ZvSm7SAaQBQVVfeXFMUHd6SEJmczFJOWtfRmUzT0V1dGc3WXdacUFlM1JzNXhsVk5ycjdiZ3ZlYmlDT0ZIY3dXMmdRdE9yQ2ZsVzZONjFDU2xkMnA5NHljc1hFWVpQMWszcnJwbUt0TVozTGRoWkJXLW9RU3ZuZkM1YlZVa2o0U0pCTTh6UUxER0lNSndlTEZlVGFTTVUxNDJ5TjliaEdUd0dlYW5uSEpLZE8?oc=5"
   },
   {
    "id": "m12",
@@ -448,14 +448,6 @@
    "source": "더구루",
    "date": "2026-11-12",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBneXBNb0xGSmVSRzdPSmotT1JpSEpvN256MVFwX2c3c1h2UGN2S2hpQ21QMlVCUmZIanpUWHFvZTRIaEVOZlM1VnlpY01wa2RtQTc3Q0tiNVhqbEdGUzVqU3Y1dw?oc=5"
-  },
-  {
-   "id": "m28",
-   "company": "(주)신흥정밀",
-   "title": "[신흥정밀] 금형 하나로 시작해 58년...정밀부품과 'SAM4S'를 두 축으로 키운 강소 중견기업",
-   "source": "technovalue.com",
-   "date": "2026-11-11",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WbmQyREdTeG1YdmUzSDhCdWdKWGNia3REMGlYajlmSVVURm9lbFgzWnRjUzlibTR5X0NBUk9uV1R2Yk5pMmFGaVplMzVOSktva3BDZWc5RQ?oc=5"
   },
   {
    "id": "m31",
