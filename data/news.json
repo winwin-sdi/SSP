@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 11:19",
+ "updated": "2026-12-28 11:29",
  "items": [
   {
    "id": "m38",
@@ -84,6 +84,14 @@
   {
    "id": "m45",
    "company": "(주)아이티엠반도체",
+   "title": "에이치PE, 아이티엠반도체 인수로 1호 펀드 소진… 내년 흑자전환 목표",
+   "source": "Chosunbiz",
+   "date": "2026-12-16",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUzhqNDhWX3lJTmxkcnRNU1dlV3VzY1RoOWRvd0NuLXNfRDFYNDk1RE9lYmxBMjFBZm1WbWx3TXQ2T2ZUenBjdUNvejByajlwX2gzOHdnQXItY3J3YWYyYlVON0swSVRGQnRqSGF4ZWVKNUpFQ1hJcU9OMVN4S0tDbXRndl9aVWfSAZsBQVVfeXFMUGNval9JbXRWaHV0a1prcWY4Y0k1ZnBpSE9JTjUxVTVSeHpMbFp5X2R4TkRIbGY4ZXkwSkoxNzJhUGhsWDN6ZFpfRDgzTGN3MzdXRHBHWDZzV3VZcnNseWhUTVp5ZV90SmZQeUhsaHFJZklmcC0yOUJpczZxWmRySk9ydHRMc3Rodkxhb25uUHBXTGhGeHo1SVVFQ1k?oc=5"
+  },
+  {
+   "id": "m45",
+   "company": "(주)아이티엠반도체",
    "title": "[딜 인사이드] PEF 끌어들인 NICE의 셈법 I 아이티엠반도체①",
    "source": "Daum",
    "date": "2026-12-15",
@@ -122,20 +130,20 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Wb3d2dFhVQ1VZRWhHQ1dMTHlCV2xaZmpJdUdQNjVDSFN0TmdDckUtTFVxems5VW5aSVJVMUJsVlJ6VUJVdnAtZTV5Qy0wRTdpNGppX2xB?oc=5"
   },
   {
-   "id": "m36",
-   "company": "(주)필에너지",
-   "title": "필에너지 반등 시작됐다…북미 ESS 이어 전고체 배터리 장비 도전",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-10",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KemtYYUY3cGw1LTNCM3kzb0hkMTAtNkpISHJNRVFqRVpqU3Fxb2YyOXlrZWthbjBsSWtsaWFqNUdmWExJa2VyLWw4TVpXejVGTkx1R2pDMWxRcHFwWnJyNW5YOUItLXFLMm9TVDBLY2xvb2vSAXdBVV95cUxORXAxS3Myb0tVS3laTjc5X2RZT3A3MlNVbnBSdGtMNXEtUXBTbzNRUGlHUEtXdnRxbmpYQnVnUG9SNEFJVW9DbmZGNGU2QU5FR0lZRkZzY3JjZEpsUFhDMGlLUkxpaHM0eTBhYURHN29oSkx1RjNJMA?oc=5"
-  },
-  {
    "id": "m17",
    "company": "(주)켐트로스",
    "title": "[인터뷰] 부스 밖에서 찾은 판로…켐트로스, 감광액 원료로 아시아 시장 노크 [세미콘 재팬 2026]",
    "source": "이투데이",
    "date": "2026-12-10",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQbXdNd2hHbDkxejQ3TDlGbWx0WFdqd29wZmtVOG01bktsR2wwOE9aVDBvZ2VaTzNyYmQ2R2d3cnNFU3M5ZHJlcVJxc0xyVkMzVXVnbw?oc=5"
+  },
+  {
+   "id": "m36",
+   "company": "(주)필에너지",
+   "title": "필에너지 반등 시작됐다…북미 ESS 이어 전고체 배터리 장비 도전",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-10",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KemtYYUY3cGw1LTNCM3kzb0hkMTAtNkpISHJNRVFqRVpqU3Fxb2YyOXlrZWthbjBsSWtsaWFqNUdmWExJa2VyLWw4TVpXejVGTkx1R2pDMWxRcHFwWnJyNW5YOUItLXFLMm9TVDBLY2xvb2vSAXdBVV95cUxORXAxS3Myb0tVS3laTjc5X2RZT3A3MlNVbnBSdGtMNXEtUXBTbzNRUGlHUEtXdnRxbmpYQnVnUG9SNEFJVW9DbmZGNGU2QU5FR0lZRkZzY3JjZEpsUFhDMGlLUkxpaHM0eTBhYURHN29oSkx1RjNJMA?oc=5"
   },
   {
    "id": "m40",
@@ -176,22 +184,6 @@
    "source": "이데일리",
    "date": "2026-12-07",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXZ5bEh4dWVxcTZmYVEzMER3blFTY2toVm5KMU5DRnBVakVjdk9tWFo2UXd3aUlqUHdRb1phVzFVLVpUWmR2VC1MeTFjeVFYako5SzlJQzJoY01hdG8wSUZ6cXhESTNVSXYyZWRGR0lGQUF5aU8zdkJPSzBvN090TA?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "[더벨][서진시스템 리빌딩]우호적인 전방환경에 실적 회복국면 진입",
-   "source": "머니투데이",
-   "date": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GYUZDTnNpLVJTbXVKSlJQM1BoNGZjVmdnWldlN0t1RFBpR2dzR21PRTlyUUNQWnROWFpNN2t6WGlOcTVRQ205VmxhNF9lVXNDd3I5cmh4UUs4NWk2bDFNckZuc1k0RHV30gFuQVVfeXFMT25lUnBnNG9zTXM0cENyanlCOHo5M1M5Ymo0b2J0MjNFZnRNQW1tcE12NzFrNnl4YVNLNk1tZHhWMkp1SnlPREJBalpWbWVoT2pBdEFsZ3kzNF83SlZjb2ZIc0FtQlJvWDdrSWNhZEE?oc=5"
-  },
-  {
-   "id": "m45",
-   "company": "(주)아이티엠반도체",
-   "title": "아이티엠반도체, 베트남 종속사 차입에 55억원 보증",
-   "source": "비건뉴스",
-   "date": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jMEZRV0w0dUxlSnAzVnl2VkRocDdzcGZxN0hIV2FXYUhydVJIZnFvdk0yVUl5ZVlKY25MSWp1cTlmN3NDNm4xenFydXhmck43dFJBT1BzUUdXUmNCQ0taaHkwTFl4Zw?oc=5"
   },
   {
    "id": "m40",
@@ -264,14 +256,6 @@
    "source": "연합뉴스",
    "date": "2026-11-30",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJWC1TWDNWdld5QkFHcHloY3ZxNDFNR0VqR0pGM09JSWJEYUFVQ3dwdkgwMEl3c3l3M1ZGTTNhV3gtaEVXbHZLcXFvMkZFRkt0TnBDZU81c3RrWEHSAWBBVV95cUxQazhQOU5vOUVIblNiU1JfaFB5cEo0NndFWmtBbGNXN05uQlpzeWVOQU45UjRBVmVxbTlhV3lUZVZXSndwbkFodTR2Z2Z3T1A2QXFoanV3cDhodXRpdFFnSVg?oc=5"
-  },
-  {
-   "id": "m42",
-   "company": "(주)삼진엘앤디",
-   "title": "[인터뷰] 이명종 삼진엘앤디 대표 \"전력부품서 IT로 제조혁신 이룬다\"",
-   "source": "Daum",
-   "date": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NdVVETm83VkJ2YkpCSkRhbHJOZnZMM25qbjkxbVJBQXVDb1ppZGJ4NWRsU3NXM2JkTmpudjFuWTFaeXJuOEE?oc=5"
   },
   {
    "id": "m07",
@@ -410,14 +394,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80Q2JvTlNJT3JOUzhzeTNHYm5IR0hvY0ZRYUk2alRkUmpoZDNGbTd4ZHJzTTgyQ1AzYXZwWU53dFdwYlVkempXZFU2ZEpqb1gyd2FzVUxlRm5JNUt1c25Zd0pZQTl2X1VVZzZHY2lscS12QQ?oc=5"
   },
   {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템, 3분기 매출 196% 증가…영업이익 387억원 흑자전환",
-   "source": "한국경제",
-   "date": "2026-11-17",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fb3dyTmZMblAydWo4UzFiOVdybHdmZURBczVpMWM2Ml9xcUk1Z1ZVTUlYdndPWkZCZjRFbExMeUNNU3VCeEIzdEkzaFFNM0NiMW9jQ1lwNFp1QQ?oc=5"
-  },
-  {
    "id": "m46",
    "company": "(주)원익피앤이",
    "title": "배터리 한파 뚫은 원익피앤이…발전소 전력장비 매출 3배 급상승",
@@ -444,10 +420,26 @@
   {
    "id": "m43",
    "company": "(주)서진시스템",
+   "title": "서진시스템, 매출 1조 돌파…영업익 흑자전환",
+   "source": "디일렉",
+   "date": "2026-11-16",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
    "title": "서진시스템, 3분기 누적 매출 1조2200억원 기록…핵심 사업 성장 본격화",
    "source": "파이낸스스코프",
    "date": "2026-11-16",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWWppY09FUjBpQktEV3VwLWFWbmpQc3lmdGdldGZ3ck5KekU0czJQMl9qRzZGeVRsM0NPdm96NDItZlZjQ3E3UmJtNzFZQWlYWUlQWS1uZWhjS2tiSGJHWnRicllVaGR0SWc?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "서진시스템, 3분기 만에 매출 1조 넘어…\"반도체·ESS 등 호실적\"",
+   "source": "머니투데이",
+   "date": "2026-11-16",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41RGIxNTZfNE9pbjh1eFBCZVVoM2Nyb1pMQ0dHa01BTy1wZnJwalJ0RjlnZERTaVlUdy1jcUxLWDB1Ulgta1NHNmtaYnFOR0NwWUY1UkxmZnFidjJrOUxWcmlmSjljNy1h0gFuQVVfeXFMTlhtUHR0dDZ5WVM3bTByWWY2Qy1BcG1wRW1yZktDU0gwbnEwb0FQWExsSDVQVlhXWTN6SEg2SnRlUURqRTUzVHZsWjBTbHE5cUZJcVRYUVM1b0RfMndNVWNWQ1pTcVRGYkRBZW9GQVE?oc=5"
   },
   {
    "id": "m17",
@@ -588,10 +580,10 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
-   "source": "머니투데이",
+   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
+   "source": "이투데이",
    "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
   },
   {
    "id": "m33",
