@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 07:33",
+ "updated": "2026-12-30 08:42",
  "items": [
   {
    "id": "m16",
@@ -68,10 +68,10 @@
   {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AX 추진",
-   "source": "Chosunbiz",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
+   "source": "연합뉴스",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHdLSXBvR3cwcldFcmtHRGdCVVMtdGl6V3ZDVWpCUmFNSFQ2UmpSak43X0lGZlk5TVFwbEFhYkNWd3RTV1gxZC1DVm5LbU9kUEl1amwxSVRic3kwYzRMWXFCYmFkdTlZZy1jcjFIUzV2ejVaelQ5UDRXR1lSQ2RyQVF1QWJBQlNCN1hSb2ZvSm7SAaQBQVVfeXFMUHd6SEJmczFJOWtfRmUzT0V1dGc3WXdacUFlM1JzNXhsVk5ycjdiZ3ZlYmlDT0ZIY3dXMmdRdE9yQ2ZsVzZONjFDU2xkMnA5NHljc1hFWVpQMWszcnJwbUt0TVozTGRoWkJXLW9RU3ZuZkM1YlZVa2o0U0pCTTh6UUxER0lNSndlTEZlVGFTTVUxNDJ5TjliaEdUd0dlYW5uSEpLZE8?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
   },
   {
    "id": "m45",
@@ -442,6 +442,14 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WGlROTVtalJEZE1IdHV4aHZfMWZxZW90cVItbUl3V1Y1dExQVlNqVmRvVkhQc2RQWXFMQkpJNTlSRDRqbm5nMTg5ZDg5WmNwd0Itd3lKR2FfUWVlMjczVGtvaEt1QQ?oc=5"
   },
   {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, 비파괴검사기술 과기정통부 장관 표창… 배터리 넘어 TGV·HBM에 총력",
+   "source": "아시아투데이",
+   "date": "2026-11-13",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Fc3lrQ2RHY3VfRjE0OWJOWjFTeFByX0VLZDVhb09sR014ZFUxUEF5MzBCODZHc1c1bVZ4b1pXcEE5c3JqUllNRm5kdG5GVGEtb2VYVjdvMlhhY1prMlpIVTM2TGFvd2w5ME1CVXJR?oc=5"
+  },
+  {
    "id": "m18",
    "company": "코스모신소재(주)",
    "title": "[단독] '5700억 베팅' 코스모신소재, 인도 JV 통해 LFP 배터리 소재 생산 거점 구축",
@@ -464,14 +472,6 @@
    "source": "블로터",
    "date": "2026-11-05",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
-  },
-  {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "이노메트리, 휴머노이드 배터리 검사시장 공략…전담조직 신설",
-   "source": "전자신문",
-   "date": "2026-11-05",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4ZlRHYmJNQnc1T0g2NkRnR1hmaEFrLWhld0o1WXBJa3lyWkVWNWtZbERIbURoVktHdGpPVXRrQmhkYUxyNEdLazVsQ2pfZw?oc=5"
   },
   {
    "id": "m05",
