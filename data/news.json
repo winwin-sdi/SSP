@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 14:02",
+ "updated": "2026-12-29 15:59",
  "items": [
   {
    "id": "m16",
@@ -68,10 +68,10 @@
   {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
-   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AI 전환 추진",
-   "source": "연합뉴스",
+   "title": "한솔PNS, 이엔에프테크놀로지 울산사업장 AX 추진",
+   "source": "Chosunbiz",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWHdLSXBvR3cwcldFcmtHRGdCVVMtdGl6V3ZDVWpCUmFNSFQ2UmpSak43X0lGZlk5TVFwbEFhYkNWd3RTV1gxZC1DVm5LbU9kUEl1amwxSVRic3kwYzRMWXFCYmFkdTlZZy1jcjFIUzV2ejVaelQ5UDRXR1lSQ2RyQVF1QWJBQlNCN1hSb2ZvSm7SAaQBQVVfeXFMUHd6SEJmczFJOWtfRmUzT0V1dGc3WXdacUFlM1JzNXhsVk5ycjdiZ3ZlYmlDT0ZIY3dXMmdRdE9yQ2ZsVzZONjFDU2xkMnA5NHljc1hFWVpQMWszcnJwbUt0TVozTGRoWkJXLW9RU3ZuZkM1YlZVa2o0U0pCTTh6UUxER0lNSndlTEZlVGFTTVUxNDJ5TjliaEdUd0dlYW5uSEpLZE8?oc=5"
   },
   {
    "id": "m12",
@@ -154,14 +154,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXZ5bEh4dWVxcTZmYVEzMER3blFTY2toVm5KMU5DRnBVakVjdk9tWFo2UXd3aUlqUHdRb1phVzFVLVpUWmR2VC1MeTFjeVFYako5SzlJQzJoY01hdG8wSUZ6cXhESTNVSXYyZWRGR0lGQUF5aU8zdkJPSzBvN090TA?oc=5"
   },
   {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "[더벨][서진시스템 리빌딩]우호적인 전방환경에 실적 회복국면 진입",
-   "source": "머니투데이",
-   "date": "2026-12-07",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GYUZDTnNpLVJTbXVKSlJQM1BoNGZjVmdnWldlN0t1RFBpR2dzR21PRTlyUUNQWnROWFpNN2t6WGlOcTVRQ205VmxhNF9lVXNDd3I5cmh4UUs4NWk2bDFNckZuc1k0RHV30gFuQVVfeXFMT25lUnBnNG9zTXM0cENyanlCOHo5M1M5Ymo0b2J0MjNFZnRNQW1tcE12NzFrNnl4YVNLNk1tZHhWMkp1SnlPREJBalpWbWVoT2pBdEFsZ3kzNF83SlZjb2ZIc0FtQlJvWDdrSWNhZEE?oc=5"
-  },
-  {
    "id": "m45",
    "company": "(주)아이티엠반도체",
    "title": "아이티엠반도체, 베트남 종속사 차입에 55억원 보증",
@@ -232,6 +224,14 @@
    "source": "블로터",
    "date": "2026-11-30",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxZHduWHIxTEtLSFVNSG1nSHJ0VEVMM3pITjl3QnJYSDdQeGRDYnFNN0FHb1VFcXUtelF5VUlRaVlVNVlhcFdaM28tam5xTlRMMmdCSGtQQlVFdHM0RVBUOC10TXR6cXFG0gFsQVVfeXFMTmtIZ1hPaDRQQ2tfdmNOQkVpVXctaE5TWEF2amtyMjJ0OEhrcHhrMTlvVExyY0hmSlU4dk5CYkV0RFh1MXVVZ3NvajB4Z3d5SnduT1hfZFNHbW5TWHVCZkphdDIwOVUzcUJyWDhk?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "서진시스템 \"종속회사 텍슨 주식 1천200억원에 추가취득\"",
+   "source": "연합뉴스",
+   "date": "2026-11-30",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pMDRMWm1BNWxieF9hVHcwcU13a0lJamdHTDRILTVBNmZJUVpuRTJrQm5QbmVUWmZsNllybHF0WXk2V0V4STNNV0pReHhETjZidkpHblctNkt5LWvSAWBBVV95cUxOekgyckg0bWlBR0VGQ0dKV05BUXJVcHpyaUlwR0c0VmxFenRQc05rcURqR0xjdkp0Wm13cDV2MlNOVktyTl9oSEN2V1FiMUowUzNOekxSV0VrUkFtckxVMnA?oc=5"
   },
   {
    "id": "m45",
