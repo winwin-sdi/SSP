@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:48",
+ "updated": "2026-12-29 14:02",
  "items": [
   {
    "id": "m16",
@@ -132,10 +132,10 @@
   {
    "id": "m32",
    "company": "(주)엠오티",
-   "title": "엠오티, ‘1000만불 수출의 탑’ 수상...\"차세대 배터리 설비 시장 공략\"",
-   "source": "팍스경제TV",
+   "title": "엠오티, 배터리 장비 수출 1000만 달러 돌파…글로벌 시장 입지 강화",
+   "source": "리드경제",
    "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaMFFXY2lsQ25BaVJXdXJUb19aazIxY2VJTl81R0Z0MmQwYmFNM1YyLXR4azIxYS1qckpNaDdHNjlqbVZCb1l5OTdhcDd5Ym5OanlROWhmTDVRd2oyaEhZYkpTUDVxYTAx?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByVG9vVU9KUjhxcEhkbl8xWnhHQzluZnlDcmZ6ZUwxUldhOU5zUzlfSkxENTZXZTdZTFlhaTBTbUNEczZOUnJEb3JDcmUwZllwazlsYkRfVHdGekdiT1ZqNU10bjduRGhuUHh2UHdmNW8?oc=5"
   },
   {
    "id": "m08",
@@ -232,14 +232,6 @@
    "source": "블로터",
    "date": "2026-11-30",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxZHduWHIxTEtLSFVNSG1nSHJ0VEVMM3pITjl3QnJYSDdQeGRDYnFNN0FHb1VFcXUtelF5VUlRaVlVNVlhcFdaM28tam5xTlRMMmdCSGtQQlVFdHM0RVBUOC10TXR6cXFG0gFsQVVfeXFMTmtIZ1hPaDRQQ2tfdmNOQkVpVXctaE5TWEF2amtyMjJ0OEhrcHhrMTlvVExyY0hmSlU4dk5CYkV0RFh1MXVVZ3NvajB4Z3d5SnduT1hfZFNHbW5TWHVCZkphdDIwOVUzcUJyWDhk?oc=5"
-  },
-  {
-   "id": "m43",
-   "company": "(주)서진시스템",
-   "title": "서진시스템 \"종속회사 텍슨 주식 1천200억원에 추가취득\"",
-   "source": "연합뉴스",
-   "date": "2026-11-30",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pMDRMWm1BNWxieF9hVHcwcU13a0lJamdHTDRILTVBNmZJUVpuRTJrQm5QbmVUWmZsNllybHF0WXk2V0V4STNNV0pReHhETjZidkpHblctNkt5LWvSAWBBVV95cUxOekgyckg0bWlBR0VGQ0dKV05BUXJVcHpyaUlwR0c0VmxFenRQc05rcURqR0xjdkp0Wm13cDV2MlNOVktyTl9oSEN2V1FiMUowUzNOekxSV0VrUkFtckxVMnA?oc=5"
   },
   {
    "id": "m45",
@@ -402,12 +394,28 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jWm42aXVBZEFHZ1dVTTFqZU9CUlliNldiMGF4OXh4UVJtQ28zUFg0MzJ0ZnZ3UVI2U0VzMUxKSUlRY0NrMFVFSjBxS2lqakt3TmdLM0V6MU1wZ2xpSkxwaUgtM24wQQ?oc=5"
   },
   {
+   "id": "m42",
+   "company": "(주)삼진엘앤디",
+   "title": "삼진엘앤디, UPS 부품 양산 본격화…'현금 창출력'은 과제",
+   "source": "블로터",
+   "date": "2026-11-16",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55SUQ2NmU1ZGRGVkNUU1ZkcDNrZ1J2TXFfb1JzUExnTjhRajVya1ZLZGt4MGltOUdHT0JMMlQzRTAzZXo3QUZNN1Fhb2p3cGhKZ2hyTzE2a084WlhFQjdiM0RMdzRwUEZU0gFsQVVfeXFMTW44VVpsTWFlZ0ZVUkJaSWNmc1NRMjF1MlZOVDZsdlQ3eFZWbDczc2IyeWdOX0dKNzcyVmhHZXR3clA5Y245MmtvTEMtTlI5NzdfWHNYM19FakpOeGhDOE13bEZPaEtiSHZSb3Bw?oc=5"
+  },
+  {
    "id": "m43",
    "company": "(주)서진시스템",
    "title": "서진시스템, 매출 1조 돌파…영업익 흑자전환",
    "source": "디일렉",
    "date": "2026-11-16",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odjJiSWlOV1RtMDFDU3pmU2ZtdkxWamlNLXlhdmgyWE1FMXFqeU5xbl9xNm5xVUNLRTJ3WlBTZk1aY2V2WWc2djBzOVZURHgwN1ZnSGFzeE5wcGt1YkliZ3JfOWI1QQ?oc=5"
+  },
+  {
+   "id": "m43",
+   "company": "(주)서진시스템",
+   "title": "서진시스템, 3분기 누적 매출 1조2200억원 기록…핵심 사업 성장 본격화",
+   "source": "파이낸스스코프",
+   "date": "2026-11-16",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWWppY09FUjBpQktEV3VwLWFWbmpQc3lmdGdldGZ3ck5KekU0czJQMl9qRzZGeVRsM0NPdm96NDItZlZjQ3E3UmJtNzFZQWlYWUlQWS1uZWhjS2tiSGJHWnRicllVaGR0SWc?oc=5"
   },
   {
    "id": "m17",
@@ -440,14 +448,6 @@
    "source": "더구루",
    "date": "2026-11-12",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBneXBNb0xGSmVSRzdPSmotT1JpSEpvN256MVFwX2c3c1h2UGN2S2hpQ21QMlVCUmZIanpUWHFvZTRIaEVOZlM1VnlpY01wa2RtQTc3Q0tiNVhqbEdGUzVqU3Y1dw?oc=5"
-  },
-  {
-   "id": "m28",
-   "company": "(주)신흥정밀",
-   "title": "[신흥정밀] 금형 하나로 시작해 58년...정밀부품과 'SAM4S'를 두 축으로 키운 강소 중견기업",
-   "source": "technovalue.com",
-   "date": "2026-11-11",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WbmQyREdTeG1YdmUzSDhCdWdKWGNia3REMGlYajlmSVVURm9lbFgzWnRjUzlibTR5X0NBUk9uV1R2Yk5pMmFGaVplMzVOSktva3BDZWc5RQ?oc=5"
   },
   {
    "id": "m45",
@@ -500,18 +500,18 @@
   {
    "id": "m04",
    "company": "동원시스템즈(주)",
-   "title": "동원시스템즈, 친환경 포장재 수출 호조…누적 영업익 16.7%↑",
-   "source": "프라임경제",
-   "date": "2026-11-02",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOQmNiYkstc1FCUmFmLU8xdjdSU3JJQl9YczJkRHgteXAtTERTb2tyWlhhTjBISDJSYTJ5bzZGVmNlNFQ5MkR1U1hTQnNIQ2FTN3Z4WXlKa19BWUwtbUt5UGVCWGU3UQ?oc=5"
-  },
-  {
-   "id": "m04",
-   "company": "동원시스템즈(주)",
    "title": "동원시스템즈, 3Q 매출액 4031억... 전년동기比 13.1%↑",
    "source": "더밸류뉴스",
    "date": "2026-11-02",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiRnFTLUpnX29taDRibDktdllNME9VaHA2S2tGcFJLWDlfR0o5Qk4yYV9SUlNScUJSNWF3Zy1KMnRSd19oQjJaQkNkV2VEUGsxak91cA?oc=5"
+  },
+  {
+   "id": "m04",
+   "company": "동원시스템즈(주)",
+   "title": "동원시스템즈, 3Q 영업익 240억…전년비 18.9%↑",
+   "source": "연합인포맥스",
+   "date": "2026-11-02",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sZGVBanZUdVp6Q3A4elJLM1p0MzRPRnBHRFFrNjl0eElJMkVLTFdGN0F2Qk1tdS1qWUN3NnlPbnJ0ZTN3VGVIT1JsR19Sak5RNS1QaE1JWjBIUm5IRFF3NGhDTE00emdXdXVoc2FlaUk?oc=5"
   },
   {
    "id": "m18",
