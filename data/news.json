@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 07:07",
+ "updated": "2026-12-30 07:33",
  "items": [
   {
    "id": "m16",
@@ -76,10 +76,10 @@
   {
    "id": "m45",
    "company": "(주)아이티엠반도체",
-   "title": "[THE COMPASS] NICE, 아이티엠반도체 경영권 넘기지만 최대 1200억 추가 부담",
-   "source": "한국금융신문",
+   "title": "에이치PE, 아이티엠반도체 품는다…나이스와 1300억 출자",
+   "source": "뉴스톱",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBldF9FYWlpcThkZzZ3RXlqbWNhWDBqQV9HWmdGUXhwdnlMWjAxdWt2bjZ1WU9XbWlaTWdjdy1DdGViX1ZZbGJVbHB1WEFaOUdlajFYMGtENHpLbWs1bnpYMDIyZG9OUlVnYV95Wi1XZUFDY200WGRUNGgxSnc?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dnRULXdWeWlKak56aXVONTMydjR5MHhYM1A5OFpNQVkyN3Z4VUYyQ1V3U2h0cTV6dGRuMDZEeURXZWxZMkVrdDdDWUJ5QmVUTmxWLUxmeTBqREh6WUE?oc=5"
   },
   {
    "id": "m12",
@@ -311,7 +311,7 @@
    "title": "AI 데이터센터 전력 수요 커진다…한중엔시에스, ESS 넘어 UPS 시장 '정조준'",
    "source": "핀포인트뉴스",
    "date": "2026-11-21",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlHSAXdBVV95cUxQOTlySHFrTm45MUNmVmVVUXJqSVJ4bHpyVWl5RHpMODc1MV9DX2JsQ1V6R1luWW12MkJ6WW1YeGI3M0V0WkI0UlJobC1aNlN3YmhDOExFYzJzUnVPeFJFX3FkUDBWVHVDUXFNaHBMOTdNMzlsTmdJWQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlE?oc=5"
   },
   {
    "id": "m18",
@@ -442,14 +442,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WGlROTVtalJEZE1IdHV4aHZfMWZxZW90cVItbUl3V1Y1dExQVlNqVmRvVkhQc2RQWXFMQkpJNTlSRDRqbm5nMTg5ZDg5WmNwd0Itd3lKR2FfUWVlMjczVGtvaEt1QQ?oc=5"
   },
   {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "이노메트리, 비파괴검사기술 과기정통부 장관 표창… 배터리 넘어 TGV·HBM에 총력",
-   "source": "아시아투데이",
-   "date": "2026-11-13",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Fc3lrQ2RHY3VfRjE0OWJOWjFTeFByX0VLZDVhb09sR014ZFUxUEF5MzBCODZHc1c1bVZ4b1pXcEE5c3JqUllNRm5kdG5GVGEtb2VYVjdvMlhhY1prMlpIVTM2TGFvd2w5ME1CVXJR?oc=5"
-  },
-  {
    "id": "m18",
    "company": "코스모신소재(주)",
    "title": "[단독] '5700억 베팅' 코스모신소재, 인도 JV 통해 LFP 배터리 소재 생산 거점 구축",
@@ -472,6 +464,14 @@
    "source": "블로터",
    "date": "2026-11-05",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
+  },
+  {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, 휴머노이드 배터리 검사시장 공략…전담조직 신설",
+   "source": "전자신문",
+   "date": "2026-11-05",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4ZlRHYmJNQnc1T0g2NkRnR1hmaEFrLWhld0o1WXBJa3lyWkVWNWtZbERIbURoVktHdGpPVXRrQmhkYUxyNEdLazVsQ2pfZw?oc=5"
   },
   {
    "id": "m05",
@@ -576,14 +576,6 @@
    "source": "디일렉",
    "date": "2026-10-19",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pZVB3dDdDZjJ3US1LUGZuLWxraXJaVVZaaTRMZzlwbnFpcFFNanZxLWY2SlBFdXV0S1JRekppUURsWEZhNmxwMVhxUzFaWktxaEdGSW1VREhSZnpZa1NIN1lGc1ZwQQ?oc=5"
-  },
-  {
-   "id": "m02",
-   "company": "더블유씨피(주)",
-   "title": "W-SCOPE 등, 더블유씨피 지분 34.53%로 축소 보고",
-   "source": "데이터투자",
-   "date": "2026-10-14",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zcVBpajNpbGlHQjluc09EX2JRU0k2Vm1HdU93Rml0ZkppMHhmY0luclhhOEwzeEY4bS1IMWNJUzVDUVpPTFdCSmxIMjZ3Z1lySHllbU1yYW9UZlVldEhhVDNENElIVWdFY29QaUZHc0FWUWM?oc=5"
   },
   {
    "id": "m07",
