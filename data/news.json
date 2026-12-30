@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 16:18",
+ "updated": "2026-12-30 16:27",
  "items": [
   {
    "id": "m16",
@@ -250,6 +250,14 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUHSAWBBVV95cUxOLVZvdWZkeUVOdGtVZWlIOHpTcHMzSFRkc0NtSjlpMU5KZko1VzhLWUN3dGhja1BqdHhZRDM4WWMwMjZqT3FZUzVFN25xUFViSGRkU0U5QUdrNWxnVEFqMnA?oc=5"
   },
   {
+   "id": "m21",
+   "company": "한화모멘텀(주)",
+   "title": "자동화·장비 경쟁력 키울 인재 모집…한화모멘텀, 하반기 채용",
+   "source": "잡포스트",
+   "date": "2026-11-23",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROUFKMEVzN2hjTHJ6WXdWbHBJZXZ3dkNTMDN5SGktMmxLU2JyQ2tlbG1LTVhxZHNRWEswdjBwbFFyVVk1MTJDMWVWLTdGWFFUZFp1MUJKU1RXQXUyZjM3Sk0yYnZKR3E1c19oWHln0gFyQVVfeXFMT3lwVTBMczkxVnhJOTEyczk5aEthMHRVRnV6bkhWYURuNnIxTkVzS2lSa1BVSjhkYnZjSU5NYldnY1lfQmR3R3ZnSi1DdVBpdjc0Z2psMXhrdFNucXlXVmJsY3VDWWtfa0tNYi1ORmZHNUVB?oc=5"
+  },
+  {
    "id": "m49",
    "company": "(주)파인엠텍",
    "title": "메리츠증권 \"파인엠텍, 폴더블 밸류체인 내 독보적 투자 매력\"",
@@ -264,14 +272,6 @@
    "source": "핀포인트뉴스",
    "date": "2026-11-21",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlE?oc=5"
-  },
-  {
-   "id": "m11",
-   "company": "솔브레인(주)",
-   "title": "솔브레인 3분기 매출 43% 늘고 영업익 506억원",
-   "source": "비건뉴스",
-   "date": "2026-11-20",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzb2N1NklXME82T0d1cE84U0g4TkthcS1QSE9EWWNaYTZoNFB0a0g0WlJTUS1RdHRJM3BTUnlqMlQxQmNUVGFBQW5NajhZQTdNTndSYjhOcDAxTzU3SzFPREd4T2x1Zw?oc=5"
   },
   {
    "id": "m18",
@@ -408,14 +408,6 @@
    "source": "디지털투데이",
    "date": "2026-11-09",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1makFUdnRuVmlmS3pZQkg1LVdBVDlTQ2pUb09YUnExcTZOWk03WGpoMGlrWEZVQ0pLVzk5NTU1SEMzSEdjOUxpcVIyek5TVVJUbUk0c0JtcWNLY3dPV0x5VzNKQkJseFFKUnpoTGJKeDZib0lKa3h3LUlmTQ?oc=5"
-  },
-  {
-   "id": "m45",
-   "company": "(주)아이티엠반도체",
-   "title": "NICE홀딩스 등, 아이티엠반도체 지분 56.90%로 축소",
-   "source": "데이터투자",
-   "date": "2026-11-09",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HQ3NzV18zUnVvc3pDUmwtMnQ5cGhydFdOWm1HTzFZRXU0TUlEWThzN2dDNGJDNWFHZW9ON1N4ZUotbW9fME5LVGhFaFJzRERIb1R3aF84aW9saUNXRnR2d3hHX3V5NHpZZDJaTTl2Q1NTdFE?oc=5"
   },
   {
    "id": "m14",
@@ -560,6 +552,14 @@
    "source": "프라임경제",
    "date": "2026-10-12",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JU3NtMjJHR29ySV9fUTRoUklGQ1NINEhPN3B3Zk13cGUzVHZDc0gxdjdCZHA1R0ZWa1VyV0s5QVkteVh4ZFFRa1cxY1FVR1VJMXp5ZHZhVnVPVkxjUVlHZzNpT2dKVW9VcUVlWXJYaEF5Zw?oc=5"
+  },
+  {
+   "id": "m11",
+   "company": "솔브레인(주)",
+   "title": "[상장사 리뷰] 솔브레인, 3년 영업현금 6,303억원… 순이익의 1.88배를 벌었다",
+   "source": "CEO Economy",
+   "date": "2026-10-09",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vcHpMdW0wMEF0d01ENTJHQTZtamFwRWFncUdoOTUwRl9GS0hrOGlwbkVxZGRvOXZNNF9YUDRxUDROdWhwdHZIQnBBX2NJaFlMc3hQMExHdl9PbGEzT1phenFsaw?oc=5"
   },
   {
    "id": "m07",
