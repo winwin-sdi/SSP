@@ -52,7 +52,7 @@ def recent_days(test_mode, now=None):
     if test_mode:
         return TEST_DAYS
     now = now or datetime.now(KST)
-    return 3 if now.weekday() == 0 else 2   # 화~금은 2일치 (한 통에 다 못 담은 기사가 다음 날 이어서 나가도록)
+    return 4 if now.weekday() == 0 else 3   # 화~금은 3일치, 월요일은 4일치 (구글 뉴스가 늦게 잡은 기사도 놓치지 않도록. 이미 보낸 기사는 기록으로 걸러져 중복 없음)
 MAX_ITEMS = 999     # 사실상 상한 없음(중복만 제외하고 전부 발송). 줄이고 싶으면 숫자만 낮추면 됨 (넘으면 나머지는 다음 메일에서 이어서 발송)
 KEEP_SENT = 600     # 발송 기록 보관 개수
 
