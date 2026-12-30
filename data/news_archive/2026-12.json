@@ -2,6 +2,14 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "m04",
+   "company": "동원시스템즈(주)",
+   "title": "AI 직원 ‘신다인’ 채용…“넉달 만에 매출 5억 영업맨으로 키웠죠” [CEO&STORY-조점근 동원시스템즈 대표]",
+   "source": "서울경제",
+   "date": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kSkJrVU5YOVJDX3hpbk5JZ0pwMUVUaVVDbU9jSVQxSm5hTkdlTEhoQXRfLUVIcC12NGdlQ3ZIT1lWeXkzZmd4NGhxLWg5dS1tMXfSAVNBVV95cUxONldRSHgzZmk4bTFvYV8xeU9UZDdVYkVpZlVfeThWR2M5cWdnRzEtNUVPY2ZJYzFKaHBsNG9MaEFlbkFIZE9ES2FCMndFSjRtTlVGTQ?oc=5"
+  },
+  {
    "id": "m45",
    "company": "(주)아이티엠반도체",
    "title": "아이티엠반도체 10%이상주주 오메가7, 소유 특정증권등 수량 2213만8119주 보고…소유 비율 49.39%",
@@ -48,6 +56,14 @@
    "source": "이데일리",
    "date": "2026-12-28",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdnNBYkIwTlJRUXVwZW1ncGZGWXZ1d3VEOUtPM1BYR3cxT2dkSXhYeTlnSmRZQkR1RE8walV0OFdXaVpIdnVSQ2lIM2pxd1YtV2RxX2JSQ0Y4a1dLVlFEQUNEZXFuVjRSYlRJZ0RNZXllYU9GM3VuTnFRX2RtUHRFLQ?oc=5"
+  },
+  {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, 글로벌 양산 대응 역량 앞세워 해외 프로젝트 확대 가속",
+   "source": "이데일리",
+   "date": "2026-12-28",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWFfZ0JZc2dhV1o3aGJuMDRjVk1uOENycHJzVHRhNWMzcmlzb0cyWXYtaW90aEdmU3QzVVduTUl5dWNMWVJrMkM0cDA2LVJ2cFU0ZEdNcmc5R1VheHpuUmROc2xhbkl4bGp3S2NrV21qbk9KVWR5TVBEUTljWmo4Ug?oc=5"
   },
   {
    "id": "m38",
@@ -536,6 +552,14 @@
    "source": "글로벌이코노믹",
    "date": "2026-12-03",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYTY2NXBHMVpWbmRicnl1NlY3aUJZRkNpaHYtQ05kMkdRZm53WWZkSlB5REZoTGZYcDc3VTlEYjN4N21ZUVpBWk5hczZERmhubXotZkJ0WmlVSERPMFo4aEdKVTVnN1l2OTF1TGdDNkdYZ3Y2bDlNZVVza1pzMTVGazg5SXZadw?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "[Who Is ?] 김동진 SFA넥셀 대표이사",
+   "source": "비즈니스포스트",
+   "date": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tSko4VFZGclJXUFk3Qlg3R0hZTnJMQWdBMlJxLTdPN1I2VS1mbDIwWHZ6SFY2VXYyU3d0MG5ZZ204aW9UbGdXaHhkbDRXYmxxV1hEblNRQXkwYXY1Sm9NU21yUzQ4Zi1ibGJXMjh3MUlBdms?oc=5"
   },
   {
    "id": "m19",
