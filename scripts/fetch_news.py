@@ -16,6 +16,7 @@ SSP 수첩 · 회원사 뉴스 수집기 (구글 뉴스 RSS · GitHub Actions에
 · 회사별 검색어를 바꾸고 싶으면 members.json 의 해당 회원사에 "news_query": "검색어" 를 추가하세요.
   뉴스가 필요 없는 회사는 "news": false 를 추가하세요.
 """
+import hashlib
 import json
 import re
 import sys
@@ -33,7 +34,8 @@ from news_dedupe import is_dup
 ROOT = Path(__file__).resolve().parent.parent
 MEMBERS = ROOT / "data" / "members.json"
 FILTER = ROOT / "data" / "news_filter.json"
-ALIAS = ROOT / "data" / "news_alias.json"         # 회사별 약칭·영문명 (제목에 이 이름이 있어도 해당 회사 기사로 인정)
+REVIEW = ROOT / "data" / "web_review.json"        # 웹 게시 검수 결과: 웹에서만 숨길 기사 목록 (메일에는 영향 없음)
+ALIAS = ROOT / "data" / "news_alias.json"        # 회사별 약칭·영문명 (제목에 이 이름이 있어도 해당 회사 기사로 인정)
 OUT = ROOT / "data" / "news.json"                 # 웹(회원사용) · 저장소에 올라감
 MAIL_OUT = ROOT / "data" / "news_internal.json"   # 메일(내부용, 경쟁사 기사 포함) · 저장소에 올리지 않음
 
@@ -207,6 +209,12 @@ def main():
     neg_words = [w.lower() for w in flt.get("negative_words", [])]      # 부정적 기사: 웹에서만 제외 (메일에는 '부정 이슈' 표시로 포함)
     neg_except = [w.lower() for w in flt.get("negative_except", [])]     # 이 단어가 있으면 부정 기사로 보지 않음 (흑자전환 등)
     neg_re = [re.compile(p) for p in flt.get("negative_regex", [])]
+    hidden = set()       # 검수에서 '웹에는 올리지 않기'로 한 기사 (제목 키의 해시 · 제목 원문은 저장하지 않음)
+    if REVIEW.exists():
+        try:
+            hidden = {str(h.get("h", "")) for h in json.loads(REVIEW.read_text(encoding="utf-8")).get("hide", [])}
+        except Exception as e:  # 검수 파일이 깨져도 계속 진행
+            print("검수 파일 오류, 무시:", e)
     aliases = {}
     if ALIAS.exists():
         try:
@@ -308,6 +316,8 @@ def main():
             # 웹: 제외어(skip_words)에 있는 지배구조 단어(최대주주·지분율 등)는 위 skip_hits 로 이미 제외됨.
             # 유상증자·전환사채 같은 자금조달 기사는 웹에도 그대로 둠 (메일에서만 '지배구조·재무' 표시)
             web_ok = not skip_hits and not is_deal and not is_comp and not is_neg
+            if web_ok and hashlib.sha1(re.sub(r"\W+", "", title)[:40].encode("utf-8")).hexdigest()[:16] in hidden:
+                web_ok = False                           # 검수에서 웹 제외로 판정한 기사 (메일에는 그대로 포함)
             tag = " · ".join(t for t, on in (("경쟁사 언급", is_comp), ("계약·거래", is_deal), ("부정 이슈", is_neg),
                                              ("지배구조·재무", is_fin)) if on)
             try:
