@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 08:42",
+ "updated": "2026-12-30 10:59",
  "items": [
   {
    "id": "m16",
@@ -76,10 +76,10 @@
   {
    "id": "m45",
    "company": "(주)아이티엠반도체",
-   "title": "에이치PE, 아이티엠반도체 품는다…나이스와 1300억 출자",
-   "source": "뉴스톱",
+   "title": "[THE COMPASS] NICE, 아이티엠반도체 경영권 넘기지만 최대 1200억 추가 부담",
+   "source": "한국금융신문",
    "date": "2026-12-14",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56dnRULXdWeWlKak56aXVONTMydjR5MHhYM1A5OFpNQVkyN3Z4VUYyQ1V3U2h0cTV6dGRuMDZEeURXZWxZMkVrdDdDWUJ5QmVUTmxWLUxmeTBqREh6WUE?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBldF9FYWlpcThkZzZ3RXlqbWNhWDBqQV9HWmdGUXhwdnlMWjAxdWt2bjZ1WU9XbWlaTWdjdy1DdGViX1ZZbGJVbHB1WEFaOUdlajFYMGtENHpLbWs1bnpYMDIyZG9OUlVnYV95Wi1XZUFDY200WGRUNGgxSnc?oc=5"
   },
   {
    "id": "m12",
@@ -136,6 +136,14 @@
    "source": "디일렉",
    "date": "2026-12-08",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMnhiemFBcGZlUDJGUzlyU0UwbElvN1d3NVVfdlNyY3hYRV94SzFpVldxSGZIU195Ry12UmctZWtpS0xQNk5CX2g0TkxRZHRycnhNbHgzdVltQWNrakoyOEdEdmtZdw?oc=5"
+  },
+  {
+   "id": "m13",
+   "company": "(주)에코프로비엠",
+   "title": "에코프로비엠, 헝가리 공장 통합환경허가 변경 승인…NCA·NCM 투트랙 가동",
+   "source": "더구루",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LcUhNUVpuSUQ0V1dxU0N6ZFNWZnV1dkFVMjVmZllqSDZHdTZIbGRzWUxEckZtbUY5d0I4T0ZsS01RenFNWEtleHJtOWdDNUExMy1nVklhMFlSWXZESlRIZkVTTQ?oc=5"
   },
   {
    "id": "m32",
@@ -266,14 +274,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyMHBSa25HbUhzNGotTndjaFhua0o3Q0F0V29OSUstTGhHdnNtX3Rub3ltTUtVNkFsdXVRbF84LWJjY2x6Z2hiblRrVHJKU3U2Z0NsckZzTVdvcTdjQndVVDBYeFAzeDlJMEgzLXNxdXhvQQ?oc=5"
   },
   {
-   "id": "m10",
-   "company": "성일하이텍(주)",
-   "title": "성일하이텍 273억 투입 스페인 폐배터리 공장, 통합환경허가 승인",
-   "source": "한국신용신문",
-   "date": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81QmJhdzg2RjFBS3cxamFEcW5vQ1hMUGRwT0s3UmR1amhudEQxVVBfTXhCbU01UjFQdExQYkh5S1VYcFBDdGRaVmJHVUtMbFp2RlZrNmEzV3AwQkdlemw5dHRWM0s1WFF2SzVB?oc=5"
-  },
-  {
    "id": "m11",
    "company": "솔브레인(주)",
    "title": "공주시–솔브레인나눔재단, 출산가정에 따뜻한 나눔 실천",
@@ -288,14 +288,6 @@
    "source": "연합뉴스",
    "date": "2026-11-24",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUHSAWBBVV95cUxOLVZvdWZkeUVOdGtVZWlIOHpTcHMzSFRkc0NtSjlpMU5KZko1VzhLWUN3dGhja1BqdHhZRDM4WWMwMjZqT3FZUzVFN25xUFViSGRkU0U5QUdrNWxnVEFqMnA?oc=5"
-  },
-  {
-   "id": "m21",
-   "company": "한화모멘텀(주)",
-   "title": "자동화·장비 경쟁력 키울 인재 모집…한화모멘텀, 하반기 채용",
-   "source": "잡포스트",
-   "date": "2026-11-23",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROUFKMEVzN2hjTHJ6WXdWbHBJZXZ3dkNTMDN5SGktMmxLU2JyQ2tlbG1LTVhxZHNRWEswdjBwbFFyVVk1MTJDMWVWLTdGWFFUZFp1MUJKU1RXQXUyZjM3Sk0yYnZKR3E1c19oWHln0gFyQVVfeXFMT3lwVTBMczkxVnhJOTEyczk5aEthMHRVRnV6bkhWYURuNnIxTkVzS2lSa1BVSjhkYnZjSU5NYldnY1lfQmR3R3ZnSi1DdVBpdjc0Z2psMXhrdFNucXlXVmJsY3VDWWtfa0tNYi1ORmZHNUVB?oc=5"
   },
   {
    "id": "m49",
@@ -336,6 +328,14 @@
    "source": "디일렉",
    "date": "2026-11-20",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EUUhrTVFCYVl2SmtiQVk3SGxHVFgxWGlrcFBWS0xtaXFMem1mMjhBT3BzWnZvZFo3U09ndzFXc1pGMWFUZzF4eHVkVXVxRGhBQWRIcHU3Y0NNeXA5TlhzcnQzNS1LZw?oc=5"
+  },
+  {
+   "id": "m10",
+   "company": "성일하이텍(주)",
+   "title": "[더벨][갈림길에 선 성일하이텍]리사이클링 1호 상장사, 높은 점유율에도 수익성 과제",
+   "source": "머니투데이",
+   "date": "2026-11-19",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XWmUxc09xNnkzbTV3VGFIcDdibHVWOS1EYkNLbFhQZHM5V2d4MzJTMm10UGw5UGZialJOenU1RzJVNmh2MTRIb09NOUhoYUV2dXltY3hoUms5Z0t4bjAwOEhNcy1uR3VH0gFuQVVfeXFMTVdMVndlTWQ4eEM1SGo5NWNsSzdzY0ZmMHdTQXJCcVBoTUxHdHI2Q04yaGtvU3ZuZGtiODVBQkl1Q1MyTDNuaENPTWZnRXM3TldwWXZ0MGh2SVNTc3NGcl84T3ZKWXZxQkM4Y2RGdGc?oc=5"
   },
   {
    "id": "m14",
@@ -442,14 +442,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WGlROTVtalJEZE1IdHV4aHZfMWZxZW90cVItbUl3V1Y1dExQVlNqVmRvVkhQc2RQWXFMQkpJNTlSRDRqbm5nMTg5ZDg5WmNwd0Itd3lKR2FfUWVlMjczVGtvaEt1QQ?oc=5"
   },
   {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "이노메트리, 비파괴검사기술 과기정통부 장관 표창… 배터리 넘어 TGV·HBM에 총력",
-   "source": "아시아투데이",
-   "date": "2026-11-13",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Fc3lrQ2RHY3VfRjE0OWJOWjFTeFByX0VLZDVhb09sR014ZFUxUEF5MzBCODZHc1c1bVZ4b1pXcEE5c3JqUllNRm5kdG5GVGEtb2VYVjdvMlhhY1prMlpIVTM2TGFvd2w5ME1CVXJR?oc=5"
-  },
-  {
    "id": "m18",
    "company": "코스모신소재(주)",
    "title": "[단독] '5700억 베팅' 코스모신소재, 인도 JV 통해 LFP 배터리 소재 생산 거점 구축",
@@ -472,6 +464,14 @@
    "source": "블로터",
    "date": "2026-11-05",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
+  },
+  {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, 휴머노이드 배터리 검사시장 공략…전담조직 신설",
+   "source": "전자신문",
+   "date": "2026-11-05",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4ZlRHYmJNQnc1T0g2NkRnR1hmaEFrLWhld0o1WXBJa3lyWkVWNWtZbERIbURoVktHdGpPVXRrQmhkYUxyNEdLazVsQ2pfZw?oc=5"
   },
   {
    "id": "m05",
@@ -570,12 +570,12 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSG5RYW1NbzBLZ3hJZzg4LTBONTFPMmZGcElmN1lnZDB2Qk9lbEgwamFrVTlldFUzenVheklHSU1XaU9FdDVqUHhkSFdsbU0?oc=5"
   },
   {
-   "id": "m13",
-   "company": "(주)에코프로비엠",
-   "title": "에코프로비엠, 유상증자 청약률 103.25%",
-   "source": "디일렉",
-   "date": "2026-10-19",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pZVB3dDdDZjJ3US1LUGZuLWxraXJaVVZaaTRMZzlwbnFpcFFNanZxLWY2SlBFdXV0S1JRekppUURsWEZhNmxwMVhxUzFaWktxaEdGSW1VREhSZnpZa1NIN1lGc1ZwQQ?oc=5"
+   "id": "m02",
+   "company": "더블유씨피(주)",
+   "title": "W-SCOPE 등, 더블유씨피 지분 34.53%로 축소 보고",
+   "source": "데이터투자",
+   "date": "2026-10-14",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zcVBpajNpbGlHQjluc09EX2JRU0k2Vm1HdU93Rml0ZkppMHhmY0luclhhOEwzeEY4bS1IMWNJUzVDUVpPTFdCSmxIMjZ3Z1lySHllbU1yYW9UZlVldEhhVDNENElIVWdFY29QaUZHc0FWUWM?oc=5"
   },
   {
    "id": "m07",
