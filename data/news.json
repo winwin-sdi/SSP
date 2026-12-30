@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-30 15:55",
+ "updated": "2026-12-30 16:18",
  "items": [
-  {
-   "id": "m45",
-   "company": "(주)아이티엠반도체",
-   "title": "오메가7 등, 아이티엠반도체 지분 79.94% 신규 보유",
-   "source": "데이터투자",
-   "date": "2026-12-29",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90YWIwU3lqR0s2QlNfUFFSYVdPMzRiLW9tbWxVd3RjYUtlSHNndEJ1MWZHeUN2RHJtUWRNWTZrZHZrZUU3TDVmZ3BCdG45VVJITWl3T0JEaERMekxwZWQ0OUp2OEUtQ09wNW0tR1pteWE2RUU?oc=5"
-  },
   {
    "id": "m16",
    "company": "(주)천보",
@@ -272,6 +264,14 @@
    "source": "핀포인트뉴스",
    "date": "2026-11-21",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlE?oc=5"
+  },
+  {
+   "id": "m11",
+   "company": "솔브레인(주)",
+   "title": "솔브레인 3분기 매출 43% 늘고 영업익 506억원",
+   "source": "비건뉴스",
+   "date": "2026-11-20",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzb2N1NklXME82T0d1cE84U0g4TkthcS1QSE9EWWNaYTZoNFB0a0g0WlJTUS1RdHRJM3BTUnlqMlQxQmNUVGFBQW5NajhZQTdNTndSYjhOcDAxTzU3SzFPREd4T2x1Zw?oc=5"
   },
   {
    "id": "m18",
@@ -560,14 +560,6 @@
    "source": "프라임경제",
    "date": "2026-10-12",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JU3NtMjJHR29ySV9fUTRoUklGQ1NINEhPN3B3Zk13cGUzVHZDc0gxdjdCZHA1R0ZWa1VyV0s5QVkteVh4ZFFRa1cxY1FVR1VJMXp5ZHZhVnVPVkxjUVlHZzNpT2dKVW9VcUVlWXJYaEF5Zw?oc=5"
-  },
-  {
-   "id": "m11",
-   "company": "솔브레인(주)",
-   "title": "[상장사 리뷰] 솔브레인, 3년 영업현금 6,303억원… 순이익의 1.88배를 벌었다",
-   "source": "CEO Economy",
-   "date": "2026-10-09",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vcHpMdW0wMEF0d01ENTJHQTZtamFwRWFncUdoOTUwRl9GS0hrOGlwbkVxZGRvOXZNNF9YUDRxUDROdWhwdHZIQnBBX2NJaFlMc3hQMExHdl9PbGEzT1phenFsaw?oc=5"
   },
   {
    "id": "m07",
