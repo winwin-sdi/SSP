@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 06:32",
+ "updated": "2026-12-31 07:32",
  "items": [
   {
    "id": "m04",
@@ -76,10 +76,10 @@
   {
    "id": "m12",
    "company": "(주)SFA넥셀",
-   "title": "SFA넥셀 새 수장에 김성현 전 LG화학 전무…\"신사업 속도\"",
-   "source": "한국경제",
-   "date": "2026-12-16",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY19odmhlelRZZnc1UWpfU0MxYmlhbnlCNFpGVVpiN2o4STRBZkYzRVZzS1JKTmlhMDBfM1VCMUhIb3BDZDk2MWJzZ085bWpEWTRFRVF6S0JjQQ?oc=5"
+   "title": "대구 배터리 장비기업 SFA넥셀, LG화학 출신 김성현 대표 선임",
+   "source": "매일신문",
+   "date": "2026-12-15",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PNG5FcEhwWkVxbWVGZERtejRXTGx4U0dkcjJiOEN2SlJneHVVMEJrNXJHVW1YcTRkcERKdDJhLWpaNkN0T3lFVWdHZEtpWnNQMU5LMGNtSmFsbE5ydHFsRlZ3?oc=5"
   },
   {
    "id": "m15",
@@ -170,14 +170,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByVG9vVU9KUjhxcEhkbl8xWnhHQzluZnlDcmZ6ZUwxUldhOU5zUzlfSkxENTZXZTdZTFlhaTBTbUNEczZOUnJEb3JDcmUwZllwazlsYkRfVHdGekdiT1ZqNU10bjduRGhuUHh2UHdmNW8?oc=5"
   },
   {
-   "id": "m40",
-   "company": "(주)보백씨엔에스",
-   "title": "보백씨엔에스, 창사 14년 만에 매출 1000억원 돌파…글로벌 도약 시동",
-   "source": "www.hidomin.com",
-   "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6cUVCREE4R1RhOV9FVmNfRmJESGJCazdIQ3FGYlluMUZVRGE3cHAwMDNkS1BkRDFRNUlmQWlFQmR0X2JmZko5RWI5MEdpQ2ZaOXhtWWdUZDl6ZnNEVV9qZXZ2STRmMWxWX3c?oc=5"
-  },
-  {
    "id": "m08",
    "company": "롯데인프라셀(주)",
    "title": "롯데인프라셀·롯데패키징솔루션즈, 제63회 무역의 날 '수출의 탑' 수상",
@@ -210,20 +202,28 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JLWpNMktjWS14RmVRcVNhY2xneUtMelYwME0tWHFyYVNDQWVHb0FDNFdrcnVRdW40YkQ4bVRmZzdSNGpROFBOekQwd2pUczVNVHhOS0JHNFByWW16WnhDVTNkSXVsVTQwV2FUUUtfd1h0ck0?oc=5"
   },
   {
+   "id": "m40",
+   "company": "(주)보백씨엔에스",
+   "title": "구미 보백씨엔에스, 올해 매출 1160억원 전망…지역 고용 2배 확대",
+   "source": "매일일보",
+   "date": "2026-12-05",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
+   "source": "technovalue.com",
+   "date": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
+  },
+  {
    "id": "m11",
    "company": "솔브레인(주)",
    "title": "[포토] 솔브레인 나눔재단, 공주 취약계층에 김장김치 880박스 전달",
    "source": "국제뉴스",
    "date": "2026-12-03",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NMVFsZUx1WDJLV0E2Zm1qRjFGS245TmRONkU2OVdwSk56WVVvcnRoVnhZRkh6MG5IcnlPWFNkQzloRlBzRFMxcTBhZ1FkQWNmcHJ2Zk9OOEtzNzNIWG1CcWc1ZExoSXY2MHVtVjhR?oc=5"
-  },
-  {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "[Who Is ?] 김동진 SFA넥셀 대표이사",
-   "source": "비즈니스포스트",
-   "date": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tSko4VFZGclJXUFk3Qlg3R0hZTnJMQWdBMlJxLTdPN1I2VS1mbDIwWHZ6SFY2VXYyU3d0MG5ZZ204aW9UbGdXaHhkbDRXYmxxV1hEblNRQXkwYXY1Sm9NU21yUzQ4Zi1ibGJXMjh3MUlBdms?oc=5"
   },
   {
    "id": "m07",
@@ -256,6 +256,14 @@
    "source": "연합뉴스",
    "date": "2026-11-24",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUE?oc=5"
+  },
+  {
+   "id": "m49",
+   "company": "(주)파인엠텍",
+   "title": "'분할후 최대 실적’ 파인엠텍, ‘북미향 Backplate’ 4분기 본격 출하",
+   "source": "금융소비자뉴스",
+   "date": "2026-11-24",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUE1UU3dpU2RGUUhsNy1UUmFUUS1Xb3huYUFnVnpqNGRVRXl2bnZfNXE2RnljYTBNa0phQlhNbnViaV9HZGVLbGlWc01UcmNCQ3Jhd3FJZS10ZXFJNHFtRTZ4dzlaSEFtQWc?oc=5"
   },
   {
    "id": "m49",
@@ -536,14 +544,6 @@
    "source": "인베스트조선",
    "date": "2026-10-21",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSWFPZnRYNWR0S2NNLVZ5QnhIUENYRkRObTBmWHpuTl9KZEhQenh2SXF2WEJLMk4zalVGcFNaQ2pjVHFTNnJjbnpWLUFYcFJPRk9Lb2N1UWdoYl8yaE9fNy1VOWdIdTh5VFkwZnVwVWRUQ05HUlhtZXBHay1xeVVsMEJMMA?oc=5"
-  },
-  {
-   "id": "m49",
-   "company": "(주)파인엠텍",
-   "title": "애플 폴더블 진출에 부품 수요 확대…'글로벌에스엠·파인엠텍' 주목",
-   "source": "뉴스핌",
-   "date": "2026-10-21",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GOVM1Um9MVTVlQnNrTURjemgzWEpjOHk3UGN1MFJPYXBoZW9MSk80ZkhUS0M0c2Y4cWlEa2ltZW5MQUdkWFRCdlhwMWMtM1pwbk1fZUE2RVVmSzJK?oc=5"
   },
   {
    "id": "m33",
