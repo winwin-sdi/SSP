@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30 15:50",
+ "updated": "2026-12-30 15:55",
  "items": [
   {
    "id": "m45",
    "company": "(주)아이티엠반도체",
-   "title": "아이티엠반도체, 중도상환 청구 5영업일 전까지로 정정…사채권자 통지 70일 전 유지",
-   "source": "파이낸스투데이",
-   "date": "2026-12-24",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2c3pmanlWRFp5T00yekNkYmtyUGxmTHFfc0RzME03cnNnOXV3S05hQjFKMmd3VlFEN2UwOWhHdjcyZTNrdHhVYVpQempJWVNqQVZ5OUxvY1ZqajhwcVRLYnNFZFJMT1UxOEx4bw?oc=5"
+   "title": "오메가7 등, 아이티엠반도체 지분 79.94% 신규 보유",
+   "source": "데이터투자",
+   "date": "2026-12-29",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90YWIwU3lqR0s2QlNfUFFSYVdPMzRiLW9tbWxVd3RjYUtlSHNndEJ1MWZHeUN2RHJtUWRNWTZrZHZrZUU3TDVmZ3BCdG45VVJITWl3T0JEaERMekxwZWQ0OUp2OEUtQ09wNW0tR1pteWE2RUU?oc=5"
   },
   {
    "id": "m16",
@@ -82,6 +82,14 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
   },
   {
+   "id": "m14",
+   "company": "(주)엘앤에프",
+   "title": "印 투자청장, 엘앤에프 직접 찾았다…'中 90% 의존' 깰 투자 논의",
+   "source": "한국신용신문",
+   "date": "2026-12-12",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vd1ozR0FZdHc0cnJSaDFEaTVQa0VsLU9FeW5DSGR2a1pVRXBoSVdIcHlTVkNBSy0tXzN1amRmQy1zWjh3V19PMTJtY1JxZzZvM2xSUlhxVU80YlQ2Z0ZmU244Mm9RMzJ5cVhJ?oc=5"
+  },
+  {
    "id": "m12",
    "company": "(주)SFA넥셀",
    "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
@@ -96,14 +104,6 @@
    "source": "경북매일",
    "date": "2026-12-11",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdTZRaGdqUFRHNHhMdUQ2R3pVTGFkcVNvTkJvcmNYeEp3NFh5NEwyQVdRbC1wLUdILV9vdmN4a0Y3bmg4aVg1VG5zTTIxM1luSDg3SFNZWVMyQQ?oc=5"
-  },
-  {
-   "id": "m45",
-   "company": "(주)아이티엠반도체",
-   "title": "아이티엠반도체, 250억 원 신종자본증권 발행…계열사 차입금 상환에 170억 원",
-   "source": "파이낸스투데이",
-   "date": "2026-12-11",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nSkJESENKNUhPR0NjZjJYaXFDVFlRQ0taSmJ1OTNXY1pEN3lUdFRrSndlS3hpN0Y1TnRfSHFBX3pMZTZjbFRheGQ1Z1haWEJwZXc5WkpmZUtnVDN5cC11cXJucEdhNGgxYV9PVA?oc=5"
   },
   {
    "id": "m10",
@@ -274,14 +274,6 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlE?oc=5"
   },
   {
-   "id": "m11",
-   "company": "솔브레인(주)",
-   "title": "솔브레인 3분기 매출 43% 늘고 영업익 506억원",
-   "source": "비건뉴스",
-   "date": "2026-11-20",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzb2N1NklXME82T0d1cE84U0g4TkthcS1QSE9EWWNaYTZoNFB0a0g0WlJTUS1RdHRJM3BTUnlqMlQxQmNUVGFBQW5NajhZQTdNTndSYjhOcDAxTzU3SzFPREd4T2x1Zw?oc=5"
-  },
-  {
    "id": "m18",
    "company": "코스모신소재(주)",
    "title": "배터리 소재업계 3분기 한파, 코스모신소재만 웃었다",
@@ -418,6 +410,14 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1makFUdnRuVmlmS3pZQkg1LVdBVDlTQ2pUb09YUnExcTZOWk03WGpoMGlrWEZVQ0pLVzk5NTU1SEMzSEdjOUxpcVIyek5TVVJUbUk0c0JtcWNLY3dPV0x5VzNKQkJseFFKUnpoTGJKeDZib0lKa3h3LUlmTQ?oc=5"
   },
   {
+   "id": "m45",
+   "company": "(주)아이티엠반도체",
+   "title": "NICE홀딩스 등, 아이티엠반도체 지분 56.90%로 축소",
+   "source": "데이터투자",
+   "date": "2026-11-09",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HQ3NzV18zUnVvc3pDUmwtMnQ5cGhydFdOWm1HTzFZRXU0TUlEWThzN2dDNGJDNWFHZW9ON1N4ZUotbW9fME5LVGhFaFJzRERIb1R3aF84aW9saUNXRnR2d3hHX3V5NHpZZDJaTTl2Q1NTdFE?oc=5"
+  },
+  {
    "id": "m14",
    "company": "(주)엘앤에프",
    "title": "엘앤에프, 올해 양극재 출하량 '역대 최대' 전망",
@@ -484,10 +484,10 @@
   {
    "id": "m04",
    "company": "동원시스템즈(주)",
-   "title": "동원시스템즈, 친환경 포장재 수출 호조…누적 영업익 16.7%↑",
-   "source": "프라임경제",
+   "title": "동원시스템즈 3분기 영업익 240억, 18.9%증가…친환경 포장재 수출 확대",
+   "source": "매일경제",
    "date": "2026-11-02",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOQmNiYkstc1FCUmFmLU8xdjdSU3JJQl9YczJkRHgteXAtTERTb2tyWlhhTjBISDJSYTJ5bzZGVmNlNFQ5MkR1U1hTQnNIQ2FTN3Z4WXlKa19BWUwtbUt5UGVCWGU3UQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zV0h3RFRsdGN3MnZnakVPNzNGd3Z3a1BoM3dVbUxNVzRQWkgwMU04T0NRcjJrd3dsTi1TZDZ0d2tmT2RvTXM5dlJUVmI1YVJ6SFJKTQ?oc=5"
   },
   {
    "id": "m04",
@@ -496,14 +496,6 @@
    "source": "더밸류뉴스",
    "date": "2026-11-02",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiRnFTLUpnX29taDRibDktdllNME9VaHA2S2tGcFJLWDlfR0o5Qk4yYV9SUlNScUJSNWF3Zy1KMnRSd19oQjJaQkNkV2VEUGsxak91cA?oc=5"
-  },
-  {
-   "id": "m04",
-   "company": "동원시스템즈(주)",
-   "title": "동원시스템즈, 3Q 영업익 240억…전년비 18.9%↑",
-   "source": "연합인포맥스",
-   "date": "2026-11-02",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sZGVBanZUdVp6Q3A4elJLM1p0MzRPRnBHRFFrNjl0eElJMkVLTFdGN0F2Qk1tdS1qWUN3NnlPbnJ0ZTN3VGVIT1JsR19Sak5RNS1QaE1JWjBIUm5IRFF3NGhDTE00emdXdXVoc2FlaUk?oc=5"
   },
   {
    "id": "m18",
@@ -562,20 +554,20 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52SE5oWEh5X1hwVmZEUXFqLTRzeTItUUw5dDJRQ2NQd05scVg0TE1JSUVTdXlqZE1MV3lMT2x2cWpmQk5mVTVqdWxPR3dMLXV2eUZrYlAxd1dpZw?oc=5"
   },
   {
-   "id": "m14",
-   "company": "(주)엘앤에프",
-   "title": "엘앤에프, 역래깅 효과 '뚜렷'…본업에 달린 수익성 회복",
-   "source": "딜사이트",
-   "date": "2026-10-12",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MZEZpUGI3N2dqcDlIM0NSY2VCZHJwU1RodVNiXzM0OGZyY3p3Sk5xaTlERG1SUVNtSU5PN0FTRFhPNHA5WU5hX1F3NjhoZ00?oc=5"
-  },
-  {
    "id": "m49",
    "company": "(주)파인엠텍",
    "title": "파인엠텍, 폴더블 흥행에 실적 '껑충'…3분기 영업익 1066% 상승 전망",
    "source": "프라임경제",
    "date": "2026-10-12",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JU3NtMjJHR29ySV9fUTRoUklGQ1NINEhPN3B3Zk13cGUzVHZDc0gxdjdCZHA1R0ZWa1VyV0s5QVkteVh4ZFFRa1cxY1FVR1VJMXp5ZHZhVnVPVkxjUVlHZzNpT2dKVW9VcUVlWXJYaEF5Zw?oc=5"
+  },
+  {
+   "id": "m11",
+   "company": "솔브레인(주)",
+   "title": "[상장사 리뷰] 솔브레인, 3년 영업현금 6,303억원… 순이익의 1.88배를 벌었다",
+   "source": "CEO Economy",
+   "date": "2026-10-09",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vcHpMdW0wMEF0d01ENTJHQTZtamFwRWFncUdoOTUwRl9GS0hrOGlwbkVxZGRvOXZNNF9YUDRxUDROdWhwdHZIQnBBX2NJaFlMc3hQMExHdl9PbGEzT1phenFsaw?oc=5"
   },
   {
    "id": "m07",
