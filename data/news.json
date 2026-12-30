@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 12:36",
+ "updated": "2026-12-30 12:48",
  "items": [
   {
    "id": "m16",
@@ -146,6 +146,14 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMnhiemFBcGZlUDJGUzlyU0UwbElvN1d3NVVfdlNyY3hYRV94SzFpVldxSGZIU195Ry12UmctZWtpS0xQNk5CX2g0TkxRZHRycnhNbHgzdVltQWNrakoyOEdEdmtZdw?oc=5"
   },
   {
+   "id": "m13",
+   "company": "(주)에코프로비엠",
+   "title": "에코프로비엠, 헝가리 공장 통합환경허가 변경 승인…NCA·NCM 투트랙 가동",
+   "source": "더구루",
+   "date": "2026-12-08",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LcUhNUVpuSUQ0V1dxU0N6ZFNWZnV1dkFVMjVmZllqSDZHdTZIbGRzWUxEckZtbUY5d0I4T0ZsS01RenFNWEtleHJtOWdDNUExMy1nVklhMFlSWXZESlRIZkVTTQ?oc=5"
+  },
+  {
    "id": "m32",
    "company": "(주)엠오티",
    "title": "엠오티, 배터리 장비 수출 1000만 달러 돌파…글로벌 시장 입지 강화",
@@ -274,14 +282,6 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyMHBSa25HbUhzNGotTndjaFhua0o3Q0F0V29OSUstTGhHdnNtX3Rub3ltTUtVNkFsdXVRbF84LWJjY2x6Z2hiblRrVHJKU3U2Z0NsckZzTVdvcTdjQndVVDBYeFAzeDlJMEgzLXNxdXhvQQ?oc=5"
   },
   {
-   "id": "m10",
-   "company": "성일하이텍(주)",
-   "title": "성일하이텍 273억 투입 스페인 폐배터리 공장, 통합환경허가 승인",
-   "source": "한국신용신문",
-   "date": "2026-11-27",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81QmJhdzg2RjFBS3cxamFEcW5vQ1hMUGRwT0s3UmR1amhudEQxVVBfTXhCbU01UjFQdExQYkh5S1VYcFBDdGRaVmJHVUtMbFp2RlZrNmEzV3AwQkdlemw5dHRWM0s1WFF2SzVB?oc=5"
-  },
-  {
    "id": "m11",
    "company": "솔브레인(주)",
    "title": "공주시–솔브레인나눔재단, 출산가정에 따뜻한 나눔 실천",
@@ -298,6 +298,14 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUHSAWBBVV95cUxOLVZvdWZkeUVOdGtVZWlIOHpTcHMzSFRkc0NtSjlpMU5KZko1VzhLWUN3dGhja1BqdHhZRDM4WWMwMjZqT3FZUzVFN25xUFViSGRkU0U5QUdrNWxnVEFqMnA?oc=5"
   },
   {
+   "id": "m21",
+   "company": "한화모멘텀(주)",
+   "title": "자동화·장비 경쟁력 키울 인재 모집…한화모멘텀, 하반기 채용",
+   "source": "잡포스트",
+   "date": "2026-11-23",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROUFKMEVzN2hjTHJ6WXdWbHBJZXZ3dkNTMDN5SGktMmxLU2JyQ2tlbG1LTVhxZHNRWEswdjBwbFFyVVk1MTJDMWVWLTdGWFFUZFp1MUJKU1RXQXUyZjM3Sk0yYnZKR3E1c19oWHln0gFyQVVfeXFMT3lwVTBMczkxVnhJOTEyczk5aEthMHRVRnV6bkhWYURuNnIxTkVzS2lSa1BVSjhkYnZjSU5NYldnY1lfQmR3R3ZnSi1DdVBpdjc0Z2psMXhrdFNucXlXVmJsY3VDWWtfa0tNYi1ORmZHNUVB?oc=5"
+  },
+  {
    "id": "m49",
    "company": "(주)파인엠텍",
    "title": "메리츠증권 \"파인엠텍, 폴더블 밸류체인 내 독보적 투자 매력\"",
@@ -311,7 +319,7 @@
    "title": "AI 데이터센터 전력 수요 커진다…한중엔시에스, ESS 넘어 UPS 시장 '정조준'",
    "source": "핀포인트뉴스",
    "date": "2026-11-21",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlE?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlHSAXdBVV95cUxQOTlySHFrTm45MUNmVmVVUXJqSVJ4bHpyVWl5RHpMODc1MV9DX2JsQ1V6R1luWW12MkJ6WW1YeGI3M0V0WkI0UlJobC1aNlN3YmhDOExFYzJzUnVPeFJFX3FkUDBWVHVDUXFNaHBMOTdNMzlsTmdJWQ?oc=5"
   },
   {
    "id": "m18",
@@ -336,6 +344,14 @@
    "source": "디일렉",
    "date": "2026-11-20",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EUUhrTVFCYVl2SmtiQVk3SGxHVFgxWGlrcFBWS0xtaXFMem1mMjhBT3BzWnZvZFo3U09ndzFXc1pGMWFUZzF4eHVkVXVxRGhBQWRIcHU3Y0NNeXA5TlhzcnQzNS1LZw?oc=5"
+  },
+  {
+   "id": "m10",
+   "company": "성일하이텍(주)",
+   "title": "[더벨][갈림길에 선 성일하이텍]리사이클링 1호 상장사, 높은 점유율에도 수익성 과제",
+   "source": "머니투데이",
+   "date": "2026-11-19",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XWmUxc09xNnkzbTV3VGFIcDdibHVWOS1EYkNLbFhQZHM5V2d4MzJTMm10UGw5UGZialJOenU1RzJVNmh2MTRIb09NOUhoYUV2dXltY3hoUms5Z0t4bjAwOEhNcy1uR3VH0gFuQVVfeXFMTVdMVndlTWQ4eEM1SGo5NWNsSzdzY0ZmMHdTQXJCcVBoTUxHdHI2Q04yaGtvU3ZuZGtiODVBQkl1Q1MyTDNuaENPTWZnRXM3TldwWXZ0MGh2SVNTc3NGcl84T3ZKWXZxQkM4Y2RGdGc?oc=5"
   },
   {
    "id": "m14",
@@ -500,10 +516,10 @@
   {
    "id": "m04",
    "company": "동원시스템즈(주)",
-   "title": "동원시스템즈, 친환경 포장재 수출 호조…누적 영업익 16.7%↑",
-   "source": "프라임경제",
+   "title": "동원시스템즈 3분기 영업익 240억, 18.9%증가…친환경 포장재 수출 확대",
+   "source": "매일경제",
    "date": "2026-11-02",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOQmNiYkstc1FCUmFmLU8xdjdSU3JJQl9YczJkRHgteXAtTERTb2tyWlhhTjBISDJSYTJ5bzZGVmNlNFQ5MkR1U1hTQnNIQ2FTN3Z4WXlKa19BWUwtbUt5UGVCWGU3UQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zV0h3RFRsdGN3MnZnakVPNzNGd3Z3a1BoM3dVbUxNVzRQWkgwMU04T0NRcjJrd3dsTi1TZDZ0d2tmT2RvTXM5dlJUVmI1YVJ6SFJKTQ?oc=5"
   },
   {
    "id": "m04",
@@ -562,12 +578,12 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LSG5RYW1NbzBLZ3hJZzg4LTBONTFPMmZGcElmN1lnZDB2Qk9lbEgwamFrVTlldFUzenVheklHSU1XaU9FdDVqUHhkSFdsbU0?oc=5"
   },
   {
-   "id": "m13",
-   "company": "(주)에코프로비엠",
-   "title": "에코프로비엠, 유상증자 청약률 103.25%",
-   "source": "디일렉",
-   "date": "2026-10-19",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pZVB3dDdDZjJ3US1LUGZuLWxraXJaVVZaaTRMZzlwbnFpcFFNanZxLWY2SlBFdXV0S1JRekppUURsWEZhNmxwMVhxUzFaWktxaEdGSW1VREhSZnpZa1NIN1lGc1ZwQQ?oc=5"
+   "id": "m02",
+   "company": "더블유씨피(주)",
+   "title": "W-SCOPE 등, 더블유씨피 지분 34.53%로 축소 보고",
+   "source": "데이터투자",
+   "date": "2026-10-14",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zcVBpajNpbGlHQjluc09EX2JRU0k2Vm1HdU93Rml0ZkppMHhmY0luclhhOEwzeEY4bS1IMWNJUzVDUVpPTFdCSmxIMjZ3Z1lySHllbU1yYW9UZlVldEhhVDNENElIVWdFY29QaUZHc0FWUWM?oc=5"
   },
   {
    "id": "m07",
