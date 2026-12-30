@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 11:22",
+ "updated": "2026-12-30 11:55",
  "items": [
   {
    "id": "m16",
@@ -88,6 +88,14 @@
    "source": "한국일보",
    "date": "2026-12-11",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02bkphME5aUXJRQkR6X0NEUzNvRmkwdVVPTVdOeDhXTWl0dU9sZEhRazI0cmRDTHhiTlRxdVpLY3JqTWUwdVVmZ19aN3JBOVJ3emZZcVZZTWJGWGxHZ3J0LTVqSC1QcWFhNmhkNVB30gFzQVVfeXFMUHNZclltWEs4aU1ITndCZ2loMEgyMmxIaXhEdDZ2MkdrOGUzT0NYcDlGc1VUalZpTTJXNmQ1Yk9QTG5EOHFiLXNLdVF3cGN3Z05KYWczT05wLUNOSDRxdmw3YlQxRThpQUZHQnpPOG5DRXBrRQ?oc=5"
+  },
+  {
+   "id": "m19",
+   "company": "(주)포스코퓨처엠",
+   "title": "포스코홀딩스, 호주 리튬·캐나다 동맹 합류…포스코퓨처엠 ‘날개’",
+   "source": "경북매일",
+   "date": "2026-12-11",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdTZRaGdqUFRHNHhMdUQ2R3pVTGFkcVNvTkJvcmNYeEp3NFh5NEwyQVdRbC1wLUdILV9vdmN4a0Y3bmg4aVg1VG5zTTIxM1luSDg3SFNZWVMyQQ?oc=5"
   },
   {
    "id": "m21",
@@ -282,6 +290,14 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUHSAWBBVV95cUxOLVZvdWZkeUVOdGtVZWlIOHpTcHMzSFRkc0NtSjlpMU5KZko1VzhLWUN3dGhja1BqdHhZRDM4WWMwMjZqT3FZUzVFN25xUFViSGRkU0U5QUdrNWxnVEFqMnA?oc=5"
   },
   {
+   "id": "m21",
+   "company": "한화모멘텀(주)",
+   "title": "자동화·장비 경쟁력 키울 인재 모집…한화모멘텀, 하반기 채용",
+   "source": "잡포스트",
+   "date": "2026-11-23",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBROUFKMEVzN2hjTHJ6WXdWbHBJZXZ3dkNTMDN5SGktMmxLU2JyQ2tlbG1LTVhxZHNRWEswdjBwbFFyVVk1MTJDMWVWLTdGWFFUZFp1MUJKU1RXQXUyZjM3Sk0yYnZKR3E1c19oWHln0gFyQVVfeXFMT3lwVTBMczkxVnhJOTEyczk5aEthMHRVRnV6bkhWYURuNnIxTkVzS2lSa1BVSjhkYnZjSU5NYldnY1lfQmR3R3ZnSi1DdVBpdjc0Z2psMXhrdFNucXlXVmJsY3VDWWtfa0tNYi1ORmZHNUVB?oc=5"
+  },
+  {
    "id": "m49",
    "company": "(주)파인엠텍",
    "title": "메리츠증권 \"파인엠텍, 폴더블 밸류체인 내 독보적 투자 매력\"",
@@ -295,7 +311,7 @@
    "title": "AI 데이터센터 전력 수요 커진다…한중엔시에스, ESS 넘어 UPS 시장 '정조준'",
    "source": "핀포인트뉴스",
    "date": "2026-11-21",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlHSAXdBVV95cUxQOTlySHFrTm45MUNmVmVVUXJqSVJ4bHpyVWl5RHpMODc1MV9DX2JsQ1V6R1luWW12MkJ6WW1YeGI3M0V0WkI0UlJobC1aNlN3YmhDOExFYzJzUnVPeFJFX3FkUDBWVHVDUXFNaHBMOTdNMzlsTmdJWQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWZOcEdiM2poYVRaV1d6TTJWRy1iaktBNDA5VE85bkJsRklHVmlkZmd3MnEyTVVvTzV6R0I3dUViTjg4ZnN3XzBVRkJ2ZkxUUUo5OGJTbVpmTW4tM2JiWHgwcVdVd1dfbTBBS2VHNloySlE?oc=5"
   },
   {
    "id": "m18",
@@ -434,6 +450,14 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83WGlROTVtalJEZE1IdHV4aHZfMWZxZW90cVItbUl3V1Y1dExQVlNqVmRvVkhQc2RQWXFMQkpJNTlSRDRqbm5nMTg5ZDg5WmNwd0Itd3lKR2FfUWVlMjczVGtvaEt1QQ?oc=5"
   },
   {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, 비파괴검사기술 과기정통부 장관 표창… 배터리 넘어 TGV·HBM에 총력",
+   "source": "아시아투데이",
+   "date": "2026-11-13",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Fc3lrQ2RHY3VfRjE0OWJOWjFTeFByX0VLZDVhb09sR014ZFUxUEF5MzBCODZHc1c1bVZ4b1pXcEE5c3JqUllNRm5kdG5GVGEtb2VYVjdvMlhhY1prMlpIVTM2TGFvd2w5ME1CVXJR?oc=5"
+  },
+  {
    "id": "m18",
    "company": "코스모신소재(주)",
    "title": "[단독] '5700억 베팅' 코스모신소재, 인도 JV 통해 LFP 배터리 소재 생산 거점 구축",
@@ -456,14 +480,6 @@
    "source": "블로터",
    "date": "2026-11-05",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNVBfLVZaSGtOWjl3Q0ZmbmR2b09oekpqQTdFejBVcTdrVXBpOHRYTmhZUDQ4cUpfZTA1M1ZGaVczUVRZSEplUnQxQlpSU0J5Mm9hcXpSOHo3NzJaQ2JYdnJQdnlhODZZ0gFsQVVfeXFMUC1hUjh4V1NDaVBkVHFERHFubUZLb2J3Z251UEQzWVhrSjB0djJkaVF4SnF3eU5OUWtXZWFWdlYzQWRBMmpFb2E2b0hCc2VMaVNnRnBLekhMRzE4dzkyb2ZvZGc5UHFIQUk2bkVQ?oc=5"
-  },
-  {
-   "id": "m33",
-   "company": "(주)이노메트리",
-   "title": "이노메트리, 휴머노이드 배터리 검사시장 공략…전담조직 신설",
-   "source": "전자신문",
-   "date": "2026-11-05",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4ZlRHYmJNQnc1T0g2NkRnR1hmaEFrLWhld0o1WXBJa3lyWkVWNWtZbERIbURoVktHdGpPVXRrQmhkYUxyNEdLazVsQ2pfZw?oc=5"
   },
   {
    "id": "m05",
@@ -514,14 +530,6 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pcWp0ZEVCWHl3blpOV01JVEk2b1BkSmxxNUpqN3V4Mm12THpiR0owYmJvdmpXWFo2WUZpTVNwSmlEcXloalV4d1RtcXVrNVA2ZVlSNHhib3Vlb1RnQXRuZGhCVEQ3clhN?oc=5"
   },
   {
-   "id": "m19",
-   "company": "(주)포스코퓨처엠",
-   "title": "포스코퓨처엠, 3분기 배터리 소재 영업익 20배 증가",
-   "source": "디일렉",
-   "date": "2026-11-02",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mbFFWeTZIQ0ItMDFVaUtHcGJ1WDE2NUVhQUtsVnNoY0RoY2NUcHA1bEVrNEJEZWU0NGM4UklMMnNCeGdEblZDdU1yUG43STJOVWhtRGFmY2F3VDhWM2N3OEdTRkRHQQ?oc=5"
-  },
-  {
    "id": "m15",
    "company": "(주)이엔에프테크놀로지",
    "title": "이엔에프테크놀로지, 고순도 불산 매출↑...영업익 ‘역대 최대’",
@@ -568,6 +576,14 @@
    "source": "디일렉",
    "date": "2026-10-19",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pZVB3dDdDZjJ3US1LUGZuLWxraXJaVVZaaTRMZzlwbnFpcFFNanZxLWY2SlBFdXV0S1JRekppUURsWEZhNmxwMVhxUzFaWktxaEdGSW1VREhSZnpZa1NIN1lGc1ZwQQ?oc=5"
+  },
+  {
+   "id": "m02",
+   "company": "더블유씨피(주)",
+   "title": "W-SCOPE 등, 더블유씨피 지분 34.53%로 축소 보고",
+   "source": "데이터투자",
+   "date": "2026-10-14",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zcVBpajNpbGlHQjluc09EX2JRU0k2Vm1HdU93Rml0ZkppMHhmY0luclhhOEwzeEY4bS1IMWNJUzVDUVpPTFdCSmxIMjZ3Z1lySHllbU1yYW9UZlVldEhhVDNENElIVWdFY29QaUZHc0FWUWM?oc=5"
   },
   {
    "id": "m07",
