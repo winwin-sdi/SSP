@@ -101,9 +101,17 @@ html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 
 @media (max-width:459.98px){.logo .t2{display:none}}   /* 일반 폰 폭에서는 로고 아래 작은 영문 글씨를 숨겨 문구 자리를 확보 */
 @media (max-width:350px){.slogan .pre{display:none}}   /* 아주 좁은 폰은 "SSP "를 빼서 한 줄에 맞춤 */
 @media (max-width:1023.98px){html[data-size="xl"] .slogan{display:none}}   /* 가장 큰 글씨 설정에서는 자리가 부족해 숨김 */
+.slogan .ln,.slogan .st{display:none}   /* 양옆 금색 선·별 장식은 PC에서만 */
 @media (min-width:1024px){
-  .slogan{flex:1 1 auto;justify-content:center;margin:0 var(--sg-right,372px) 0 24px;font-size:var(--fs-md)}
+  .slogan{flex:1 1 auto;justify-content:center;margin:0 var(--sg-right,372px) 0 24px;font-size:var(--fs-xl)}
+  .sg .gt{display:inline-flex;align-items:center;gap:12px}
+  .slogan .ln,.slogan .st{display:block;flex:none}
+  .slogan .ln{width:70px;height:1px}
+  .slogan .ln.l{background:linear-gradient(90deg,rgba(217,180,90,0),#D9B45A)}
+  .slogan .ln.r{background:linear-gradient(270deg,rgba(217,180,90,0),#D9B45A)}
+  .slogan .st{width:9px;height:9px;background:#E0B94A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
 }
+@media (min-width:1024px) and (max-width:1279.98px){.slogan .ln{width:26px}.sg .gt{gap:8px}}   /* 좁은 PC 창에서는 선을 짧게 */
 html[data-size="xl"] .logo .t2{display:none}
 .badge{font-size:var(--fs-xs);font-weight:700;color:var(--accent);background:var(--tint);border:1px solid var(--tint-b);padding:3px 10px;border-radius:20px;white-space:nowrap}
 #pages{flex:1;position:relative;z-index:1;overflow:hidden}
