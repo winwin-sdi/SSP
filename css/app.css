@@ -69,12 +69,13 @@ img{max-width:100%}
 
 /* ── 헤더 / 하단 탭 ── */
 header{position:relative;z-index:100;height:var(--hdr);flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--surface);border-bottom:1px solid var(--border)}
-.logo{display:flex;align-items:center;gap:10px;min-width:0}
-.logo img{height:40px;width:auto;object-fit:contain;flex-shrink:0}
+.logo{display:flex;align-items:center;gap:10px;min-width:0;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.logo:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
+.logo img{height:26px;width:auto;object-fit:contain;flex-shrink:0;image-rendering:auto}
 .logo .t1{font-size:var(--fs-lg);font-weight:700;color:var(--accent);line-height:1.1}
 .logo .t2{font-size:var(--fs-xs);color:var(--faint);letter-spacing:.6px;white-space:nowrap}
 .logo .t1{white-space:nowrap}
-html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 5px;height:34px}
+html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 5px;height:28px;box-sizing:border-box}
 @media (max-width:400px){.logo .t2{display:none}}
 html[data-size="xl"] .logo .t2{display:none}
 .badge{font-size:var(--fs-xs);font-weight:700;color:var(--accent);background:var(--tint);border:1px solid var(--tint-b);padding:3px 10px;border-radius:20px;white-space:nowrap}
