@@ -140,6 +140,9 @@ nav{position:relative;z-index:100;flex-shrink:0;height:calc(var(--nav) + env(saf
 .hs{font-size:var(--fs-sm);color:rgba(255,255,255,.7);margin-bottom:18px}
 .hst{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.16);padding-top:14px}
 .hsc{flex:1;text-align:center;padding:0 4px}
+.hsc.big[data-act],.dh .tag-go{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hsc.big[data-act]:focus-visible,.dh .tag-go:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.dh .tag-go:hover{background:rgba(255,255,255,.34)}
 .hsc+.hsc{border-left:1px solid rgba(255,255,255,.16)}
 .hsc .sv{font-size:var(--fs-2xl);font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
 .hsc .sv span{font-size:var(--fs-sm);font-weight:600;margin-left:1px;opacity:.8}
