@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 11:57",
+ "updated": "2026-12-31 12:12",
  "items": [
   {
    "id": "m04",
@@ -66,20 +66,20 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14STVQYk9ZNlEzcTJPX2ozdU9ucWJmQ0JZU0Z1NDNDOXk5UEh6dVA3Q1BreC1UWlJMQndjU3hJS1VpczhSMUI0SkFWZS02ZjZwRW1Kakh5UmNJcmxjQ2dObFowRXZCUQ?oc=5"
   },
   {
-   "id": "m38",
-   "company": "(주)디케이티",
-   "title": "[Who Is ?] 이지열 디케이티 대표이사",
-   "source": "비즈니스포스트",
-   "date": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xN0NZVmlXYlR0cnphX1NPWlJjR0lJVHBTZHNneUJsVzRrU1FVa3kzVXRkU2ZIZXhGNXRXSkVJZXFoV2FzcGJxMmNvcFVEcFZTTlNHbDk5TnhfbDVRZ21QNmZpTW5uTHJlbWllcjRwR25xSVE?oc=5"
-  },
-  {
    "id": "m36",
    "company": "(주)필에너지",
    "title": "필에너지, 이형노 신임 대표 선임…공동대표 체제 전환",
    "source": "아시아경제",
    "date": "2026-12-17",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZUFTdEg5Vy1EcUd0Z240NHk4ZW1SU0VxZDZjSEl0VGRQYWVWR2tRUGVLYmZ0V2IycXl2ZlpXbXcwOXc0cTZnandtQlQ0cjRHbWpxQ3pSeDg2RzRxRkRlQg?oc=5"
+  },
+  {
+   "id": "m38",
+   "company": "(주)디케이티",
+   "title": "[Who Is ?] 이지열 디케이티 대표이사",
+   "source": "비즈니스포스트",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xN0NZVmlXYlR0cnphX1NPWlJjR0lJVHBTZHNneUJsVzRrU1FVa3kzVXRkU2ZIZXhGNXRXSkVJZXFoV2FzcGJxMmNvcFVEcFZTTlNHbDk5TnhfbDVRZ21QNmZpTW5uTHJlbWllcjRwR25xSVE?oc=5"
   },
   {
    "id": "m12",
@@ -164,10 +164,10 @@
   {
    "id": "m32",
    "company": "(주)엠오티",
-   "title": "엠오티, '1000만불 수출의 탑' 수상",
-   "source": "뉴스핌",
+   "title": "엠오티, 배터리 장비 수출 1000만 달러 돌파…글로벌 시장 입지 강화",
+   "source": "리드경제",
    "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zN0N6b3VRVFR2RFlFZDJHY2NmeXZBNndRR1RxakFwc1FsY2JmLU8yQk56d3l4OEZic2sxOGVKNDM2UGFpcUJ4UThFU1hIaFBqRlBIdktTaHRab0Yw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByVG9vVU9KUjhxcEhkbl8xWnhHQzluZnlDcmZ6ZUwxUldhOU5zUzlfSkxENTZXZTdZTFlhaTBTbUNEczZOUnJEb3JDcmUwZllwazlsYkRfVHdGekdiT1ZqNU10bjduRGhuUHh2UHdmNW8?oc=5"
   },
   {
    "id": "m08",
@@ -202,6 +202,14 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
   },
   {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
+   "source": "technovalue.com",
+   "date": "2026-12-04",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
+  },
+  {
    "id": "m11",
    "company": "솔브레인(주)",
    "title": "[포토] 솔브레인 나눔재단, 공주 취약계층에 김장김치 880박스 전달",
@@ -210,12 +218,12 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NMVFsZUx1WDJLV0E2Zm1qRjFGS245TmRONkU2OVdwSk56WVVvcnRoVnhZRkh6MG5IcnlPWFNkQzloRlBzRFMxcTBhZ1FkQWNmcHJ2Zk9OOEtzNzNIWG1CcWc1ZExoSXY2MHVtVjhR?oc=5"
   },
   {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "[Who Is ?] 김동진 SFA넥셀 대표이사",
-   "source": "비즈니스포스트",
-   "date": "2026-12-03",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tSko4VFZGclJXUFk3Qlg3R0hZTnJMQWdBMlJxLTdPN1I2VS1mbDIwWHZ6SFY2VXYyU3d0MG5ZZ204aW9UbGdXaHhkbDRXYmxxV1hEblNRQXkwYXY1Sm9NU21yUzQ4Zi1ibGJXMjh3MUlBdms?oc=5"
+   "id": "m42",
+   "company": "(주)삼진엘앤디",
+   "title": "[인터뷰] 이명종 삼진엘앤디 대표 \"전력부품서 IT로 제조혁신 이룬다\"",
+   "source": "Daum",
+   "date": "2026-11-29",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NdVVETm83VkJ2YkpCSkRhbHJOZnZMM25qbjkxbVJBQXVDb1ppZGJ4NWRsU3NXM2JkTmpudjFuWTFaeXJuOEE?oc=5"
   },
   {
    "id": "m07",
@@ -524,10 +532,10 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
-   "source": "이투데이",
+   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
+   "source": "머니투데이",
    "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
   },
   {
    "id": "m13",
