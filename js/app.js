@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612311637',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612311707',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -837,7 +837,7 @@ function renderDetail(m,keepScroll){
       <button class="act ${fav?'on':''}" data-act="fav" data-id="${m.id}" aria-pressed="${fav}">${icon('star')}<b>${fav?'즐겨찾기 해제':'즐겨찾기'}</b></button>
     </div>
     <button class="info" data-act="web" data-v="${esc(m.website)}">${icon('globe')}<span><small>웹사이트</small><b class="lnk">${esc(m.website)}</b></span></button>
-    <button class="info" data-act="nav" data-id="${m.id}">${icon('pin')}<span><small>위치 (길찾기)</small><b class="lnk">${esc(m.region)}${m.address?' · '+esc(m.address):''}</b></span></button>
+    <button class="info" data-act="nav" data-id="${m.id}">${icon('pin')}<span><small>위치 (길찾기)</small><b class="lnk">${m.address?esc(m.address):esc(m.region)}</b></span></button>
     <div class="info">${icon('calendar')}<span><small>설립년도</small><b>${m.founded_year}년 <span style="font-weight:500;color:var(--dim)">· 업력 ${yrs}년</span></b></span></div>
     <div class="info">${icon('gift')}<span><small>창립기념일</small><b>${esc(m.annLabel)} <span style="font-weight:500;color:var(--dim)">· ${an.days===0?'오늘 '+an.years+'주년':'다음 '+an.years+'주년 D-'+an.days}</span></b></span></div>
     ${staff}
