@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 12:12",
+ "updated": "2026-12-31 12:47",
  "items": [
   {
    "id": "m04",
@@ -8,14 +8,6 @@
    "source": "서울경제",
    "date": "2026-12-31",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCeWE5RUYzODJMT2Z6ZHR3Q1dmSzZPZGY3N2hyNVotRUNGaThuZ0ZhR2d5WXZhNVgtTzMybW0xOHV6MWpBVjQzLW1IeE1NaFpYcXfSAVNBVV95cUxOYVV3VUxXX2ZkZlpfRjVFU2p2d3BMek1zMUZ4RzBGZVZkX1lZN0VmQWNjTzA4SF94aThUVW5pTHhheS1rLUVrb1lra29uSzN0TGFiRQ?oc=5"
-  },
-  {
-   "id": "m14",
-   "company": "(주)엘앤에프",
-   "title": "엘앤에프, 800억 투자로 인도네시아 전구체업체 지분 40% 인수",
-   "source": "연합뉴스",
-   "date": "2026-12-30",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZT01scktkY011ZFUwVzcwQVN6UC1PWWs3NVdrakVObDBXRVBNMzBGMWwyU2hYa1dxOTF6alJraVdtUno5MkZzeXB3Mzd6TVVkbmlKVjRuQ3hFSGvSAWBBVV95cUxOVjU3eGtnVnJhQ3dMdm9GLUN4NTFaWllqS25PdGdhVnFkQ2lleTI0OWhHaGVwaldDblRtVHo4Q0wyc0Nud3BaVnJZZXpuUmJwa2hFUjgzeEdhem5YeTRlSVM?oc=5"
   },
   {
    "id": "m33",
@@ -98,6 +90,14 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
   },
   {
+   "id": "m14",
+   "company": "(주)엘앤에프",
+   "title": "印 투자청장, 엘앤에프 직접 찾았다…'中 90% 의존' 깰 투자 논의",
+   "source": "한국신용신문",
+   "date": "2026-12-12",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vd1ozR0FZdHc0cnJSaDFEaTVQa0VsLU9FeW5DSGR2a1pVRXBoSVdIcHlTVkNBSy0tXzN1amRmQy1zWjh3V19PMTJtY1JxZzZvM2xSUlhxVU80YlQ2Z0ZmU244Mm9RMzJ5cVhJ?oc=5"
+  },
+  {
    "id": "m12",
    "company": "(주)SFA넥셀",
    "title": "日·유럽 독점 배터리 장비 국산화… 김동진 SFA넥셀 대표 동탑산업훈장",
@@ -164,10 +164,10 @@
   {
    "id": "m32",
    "company": "(주)엠오티",
-   "title": "엠오티, 배터리 장비 수출 1000만 달러 돌파…글로벌 시장 입지 강화",
-   "source": "리드경제",
+   "title": "엠오티, '1000만불 수출의 탑' 수상",
+   "source": "뉴스핌",
    "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByVG9vVU9KUjhxcEhkbl8xWnhHQzluZnlDcmZ6ZUwxUldhOU5zUzlfSkxENTZXZTdZTFlhaTBTbUNEczZOUnJEb3JDcmUwZllwazlsYkRfVHdGekdiT1ZqNU10bjduRGhuUHh2UHdmNW8?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zN0N6b3VRVFR2RFlFZDJHY2NmeXZBNndRR1RxakFwc1FsY2JmLU8yQk56d3l4OEZic2sxOGVKNDM2UGFpcUJ4UThFU1hIaFBqRlBIdktTaHRab0Yw?oc=5"
   },
   {
    "id": "m08",
@@ -216,14 +216,6 @@
    "source": "국제뉴스",
    "date": "2026-12-03",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NMVFsZUx1WDJLV0E2Zm1qRjFGS245TmRONkU2OVdwSk56WVVvcnRoVnhZRkh6MG5IcnlPWFNkQzloRlBzRFMxcTBhZ1FkQWNmcHJ2Zk9OOEtzNzNIWG1CcWc1ZExoSXY2MHVtVjhR?oc=5"
-  },
-  {
-   "id": "m42",
-   "company": "(주)삼진엘앤디",
-   "title": "[인터뷰] 이명종 삼진엘앤디 대표 \"전력부품서 IT로 제조혁신 이룬다\"",
-   "source": "Daum",
-   "date": "2026-11-29",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NdVVETm83VkJ2YkpCSkRhbHJOZnZMM25qbjkxbVJBQXVDb1ppZGJ4NWRsU3NXM2JkTmpudjFuWTFaeXJuOEE?oc=5"
   },
   {
    "id": "m07",
@@ -442,6 +434,14 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DdmFDakdSY0VmcXo1UlFGLWZtUEN4TXVDWTZEeHV1ell6RWxvQzdlaTE3Z0NYcHd1cHQwdUl5R1pDTWhDR0ZJYjdwT1RfVVRrZEZUT00xblBRRnF6a0VQWmJoSWxsb0NuM3c?oc=5"
   },
   {
+   "id": "m13",
+   "company": "(주)에코프로비엠",
+   "title": "에코프로비엠, 3분기 영업익 120억원…작년보다 76% 감소(종합)",
+   "source": "연합뉴스",
+   "date": "2026-11-05",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zUE9naHZnbUF2dnh6cklxblA2cGZhd2Qyb0lyWUhabjlCQUlVbm1KOWlYUWlmVkdsclNOdC0xcWJNOUZ2RzJ2VGlSdGZSczlWZWVrUGZNa0owOVXSAWBBVV95cUxNeGI5amRwNzQ1eWRLRWlYNkgtODhUY0FIZWwyMTZyOXhtTDRyZHpXNlZtdTlTRjBXT0xVXzJiRjQzZDZFTk9GbFM2dGVQRVFiVUFtNTBfUFhDWHVTUF9RM3Y?oc=5"
+  },
+  {
    "id": "m26",
    "company": "(주)상아프론테크",
    "title": "상아프론테크, 600억 CB 상환 막바지…미국 법인 3분기부터 이익",
@@ -536,14 +536,6 @@
    "source": "머니투데이",
    "date": "2026-10-26",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
-  },
-  {
-   "id": "m13",
-   "company": "(주)에코프로비엠",
-   "title": "증자 고비 넘긴 에코프로비엠…미뤄둔 4400억 CB 협상 속도 낸다",
-   "source": "인베스트조선",
-   "date": "2026-10-21",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSWFPZnRYNWR0S2NNLVZ5QnhIUENYRkRObTBmWHpuTl9KZEhQenh2SXF2WEJLMk4zalVGcFNaQ2pjVHFTNnJjbnpWLUFYcFJPRk9Lb2N1UWdoYl8yaE9fNy1VOWdIdTh5VFkwZnVwVWRUQ05HUlhtZXBHay1xeVVsMEJMMA?oc=5"
   },
   {
    "id": "m33",
