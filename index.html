@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko" data-ver="202612311707">
+<html lang="ko" data-ver="202612311801">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
@@ -29,7 +29,7 @@
   }catch(e){}
 })();
 </script>
-<link rel="stylesheet" href="css/app.css?v=202612311707">
+<link rel="stylesheet" href="css/app.css?v=202612311801">
 </head>
 <body>
 
@@ -39,6 +39,8 @@
     <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></symbol>
     <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89L17 22l-5-3-5 3 1.52-9.11"/></symbol>
+    <symbol id="i-news" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
@@ -124,13 +126,7 @@
       <div class="p16" id="home-news"></div>
       <div class="p16" id="home-lead-wrap">
         <button type="button" class="home-search" data-act="hsearch" aria-label="회원사 검색"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><span>회사·대표·제품·담당자 검색</span></button>
-        <div class="htabs" role="tablist" aria-label="회장단 · 회원사 · 회원사 뉴스">
-          <button type="button" role="tab" class="on" aria-selected="true" data-act="home-tab" data-v="leaders">회장단</button>
-          <button type="button" role="tab" aria-selected="false" data-act="home-tab" data-v="members">회원사</button>
-          <button type="button" role="tab" aria-selected="false" data-act="home-tab" data-v="news">회원사 뉴스</button>
-        </div>
-        
-        
+        <div class="stitle" id="home-leaders-title">회장단</div>
         <div id="home-leaders"></div>
         <div class="note-line" id="home-note"></div>
       </div>
@@ -189,8 +185,10 @@
   </main>
 
   <nav aria-label="주 메뉴">
-    <button class="nb" id="nb-home" data-act="tab" data-v="home" aria-current="page"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span class="nl">홈</span></button>
+    <button class="nb" id="nb-home" data-act="nav-view" data-v="home" aria-current="page"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span class="nl">홈</span></button>
+    <button class="nb" id="nb-leaders" data-act="nav-view" data-v="leaders"><svg class="ico" aria-hidden="true"><use href="#i-award"/></svg><span class="nl">회장단</span></button>
     <button class="nb" id="nb-dir" data-act="tab" data-v="dir"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg><span class="nl">회원사</span></button>
+    <button class="nb" id="nb-news" data-act="nav-view" data-v="news"><svg class="ico" aria-hidden="true"><use href="#i-news"/></svg><span class="nl"><span class="nlp">회원사</span>뉴스</span></button>
     <button class="nb" id="nb-rules" data-act="tab" data-v="rules"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg><span class="nl">회칙</span></button>
     <button class="nb" id="nb-more" data-act="tab" data-v="more"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg><span class="nl">더보기</span></button>
   </nav>
@@ -229,6 +227,6 @@
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/app.js?v=202612311707"></script>
+<script src="js/app.js?v=202612311801"></script>
 </body>
 </html>

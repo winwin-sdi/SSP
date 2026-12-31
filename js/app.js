@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612311707',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612311801',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -452,11 +452,27 @@ function renderInstallCard(){
 function initHomeTab(){
   if(S.homeTab) return;
   let v='';try{v=sessionStorage.getItem('ssp_home_tab')||'';}catch(e){}
-  S.homeTab=(v==='members'||v==='news')?v:'leaders';
+  S.homeTab=(v==='leaders'||v==='news')?v:'home';
+}
+/* 상단 메뉴: 홈 · 회장단 · 회원사 · 회원사뉴스 · 회칙 · 더보기. 홈/회장단/뉴스는 같은 홈 페이지를 보기만 달리해서 보여 줌 (S.homeTab = home|leaders|news) */
+const NAVS=['home','leaders','dir','news','rules','more'];
+function navKey(){
+  initHomeTab();
+  const p=S.page==='detail'?(S.from||'home'):S.page;
+  return p==='home'?S.homeTab:p;
+}
+function goNav(k){
+  if(k==='home'||k==='leaders'||k==='news'){
+    initHomeTab();S.homeTab=k;try{sessionStorage.setItem('ssp_home_tab',k);}catch(e){}
+    renderLeaders();renderNewsHome();
+    const was=S.page==='home';
+    showTab('home');
+    if(was){const h=$('#page-home');if(h) h.scrollTop=0;}
+  }else showTab(k);
 }
 function updateNewsBadge(){
   initHomeTab();
-  const btn=document.querySelector('.htabs [data-v="news"]');if(!btn) return;
+  const btn=$('#nb-news');if(!btn) return;
   const items20=(S.news||[]).filter(n=>/^https?:\/\//.test(n.link||'')).slice(0,20);
   const links=items20.map(n=>n.link);
   /* NEW·뱃지는 기사 날짜가 최근 3일 이내일 때만 (늦게 수집된 옛 기사는 제외) */
@@ -562,19 +578,9 @@ function renderFavs(){
 }
 function renderLeaders(){
   initHomeTab();
-  const pg=$('#page-home'),mode=S.homeTab,mem=mode==='members';
-  if(pg){pg.classList.toggle('home-mem',mem);pg.classList.toggle('home-newsonly',mode==='news');}
-  document.querySelectorAll('.htabs [data-act="home-tab"]').forEach(b=>{const on=b.dataset.v===mode;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;});
-  if(mode==='news'){$('#home-leaders').innerHTML='';return;}
-  if(mem){
-    $('#home-leaders').innerHTML=S.members.slice().sort((a,b)=>nameKey(a.company).localeCompare(nameKey(b.company),'ko')).map(m=>
-      `<div class="lr ${m.dv.cls}" role="button" tabindex="0" data-act="open" data-id="${m.id}" data-from="home" aria-label="${esc(m.company)} 상세 보기">
-      ${avatar(m,'s')}
-      <div class="lc"><b class="fit1">${esc(m.company)}</b><div class="lm"><span class="ln">${esc(m.ceo||'')}</span><span class="pill pill-div ${m.dv.cls}">${esc(m.dv.name)}</span>${m.tel?`<span class="tel-link" role="link" tabindex="0" data-act="call" data-v="${esc(m.tel)}">${esc(m.tel)}</span>`:''}</div></div>
-      ${photoThumb(m)}
-    </div>`).join('');
-    return;
-  }
+  const pg=$('#page-home'),mode=S.homeTab;
+  if(pg){['home','leaders','news'].forEach(k=>pg.classList.toggle('hv-'+k,mode===k));}
+  if(mode!=='leaders'){$('#home-leaders').innerHTML='';return;}
   $('#home-leaders').innerHTML=S.leaders.map(l=>{
     const m=l.m;
     const act=m?` role="button" tabindex="0" data-act="open" data-id="${m.id}" data-from="home" aria-label="${esc(l.company)} 상세 보기"`:'';
@@ -984,7 +990,7 @@ function showPage(p){
   if(!reduceMotion()) next.classList.add(p==='detail'?'enter-detail':'enter');
   next.scrollTop=p==='detail'?0:(S.scroll[next.id]||0);
   S.page=p;
-  const key=p==='detail'?S.from:p;
+  const key=navKey();
   $$('.nb').forEach(b=>{if(b.dataset.v===key) b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(p==='dir') requestAnimationFrame(moveUnderline);
   if(p==='home'&&!S.splashDone) animateHome();   /* 숫자 올라가는 효과는 앱을 처음 열 때 한 번만 (다른 메뉴에서 홈으로 돌아올 때는 생략) */
@@ -1003,7 +1009,8 @@ function setupHistory(){
     if(S.page==='dir'&&S.q){clearSearch();return;}
     if(S.page==='rules'&&$('#rq').value){$('#rq').value='';renderRules();return;}
     if(S.page==='detail'){goBack();return;}
-    if(S.page!=='home'){showPage('home');return;}   // 다른 화면에서는 홈으로만 이동 (종료 안내는 홈에서만)
+    if(S.page!=='home'){goNav('home');return;}   // 다른 화면에서는 홈으로만 이동 (종료 안내는 홈에서만)
+    if(S.homeTab!=='home'){goNav('home');return;}   // 회장단·뉴스 보기에서도 먼저 홈으로
     vibrate([10,30,10]);
     toast('뒤로가기를 한번 더 누르면 앱이 종료됩니다',2000,true);
     armed=true;clearTimeout(timer);timer=setTimeout(()=>{armed=false;},2000);
@@ -1020,8 +1027,9 @@ function setupSwipe(){
     if(skip) return;
     const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
     if(Math.abs(dx)<60||Math.abs(dy)>Math.abs(dx)*.7) return;
-    const i=PAGES.indexOf(S.page);if(i<0) return;
-    showTab(PAGES[(i+(dx<0?1:PAGES.length-1))%PAGES.length]);
+    if(S.page==='detail') return;
+    const i=NAVS.indexOf(navKey());if(i<0) return;
+    goNav(NAVS[(i+(dx<0?1:NAVS.length-1))%NAVS.length]);
   },{passive:true});
 }
 function setupPullRefresh(){
@@ -1158,7 +1166,7 @@ const isUnlocked=()=>!CONFIG.PIN_HASH||store.get('ssp_unlock','')===CONFIG.PIN_H
 /* ════ 클릭 처리 (이벤트 위임) ════ */
 const ACT={
   'tab':t=>showTab(t.dataset.v),
-  'go-home':()=>{while(closeTopModal());S.scroll['page-home']=0;showTab('home');const h=$('#page-home');if(h) h.scrollTop=0;},
+  'go-home':()=>{while(closeTopModal());S.scroll['page-home']=0;initHomeTab();S.homeTab='home';try{sessionStorage.setItem('ssp_home_tab','home');}catch(e){}renderLeaders();renderNewsHome();showTab('home');const h=$('#page-home');if(h) h.scrollTop=0;},
   'open':t=>{closeModal('bday-modal');openDetail(t.dataset.id,t.dataset.from);},
   'back':goBack,
   'call':t=>callNum(t.dataset.v),
@@ -1190,7 +1198,7 @@ const ACT={
     if(r===null) toast('뉴스를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요',2600,true);
     else toast(r?'새 뉴스를 불러왔습니다':'이미 최신입니다 · '+(S.newsAt||before||'').slice(5,16)+' 갱신',2200);
   },
-  'home-tab':t=>{S.homeTab=['members','news'].includes(t.dataset.v)?t.dataset.v:'leaders';try{sessionStorage.setItem('ssp_home_tab',S.homeTab);}catch(e){}renderLeaders();renderNewsHome();refit();},
+  'nav-view':t=>goNav(t.dataset.v),
   'goto-div':t=>{S.q='';$('#si').value='';S.region='전체';S.kind='전체';S.onlyFav=false;setDivision(t.dataset.v,false);showTab('dir');},
   'div-tab':t=>{vibrate([10]);setDivision(t.dataset.v,true);},
   'clear-search':clearSearch,

@@ -1,4 +1,4 @@
-﻿/* ════════════════════════════════════════════════════════
+/* ════════════════════════════════════════════════════════
    SSP 수첩 — 스타일 (디자인 토큰 기반)
    · 글자 크기는 rem 토큰만 사용 (최소 12px)  → 설정에서 글자 크기 조절 가능
    · 색상은 CSS 변수만 사용 → 라이트/다크 자동 전환
@@ -1096,3 +1096,30 @@ nav{display:flex;flex:0 0 auto;min-height:var(--nav);box-shadow:none;background:
 .home-search span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .home-search:hover{border-color:var(--accent);box-shadow:0 0 0 3px var(--tint)}
 .home-search:focus-visible{outline:2px solid #6B7FD6;outline-offset:2px}
+
+/* ═══ 메뉴 6개: 홈 · 회장단 · 회원사 · 회원사뉴스 · 회칙 · 더보기 (홈 페이지를 보기 3가지로 나눠 보여 줌: hv-home / hv-leaders / hv-news) ═══ */
+#home-leaders-title{display:none}
+#page-home.hv-home #home-leaders{display:none}
+#page-home.hv-leaders #home-leaders-title{display:block;margin-top:16px}
+#page-home.hv-leaders .hero,#page-home.hv-news .hero,
+#page-home.hv-leaders #home-col-l,#page-home.hv-news #home-col-l,
+#page-home.hv-leaders #home-news,
+#page-home.hv-leaders .home-search,#page-home.hv-news .home-search,
+#page-home.hv-news #home-lead-wrap{display:none}
+.nb .nbadge{display:inline-block;min-width:16px;height:16px;margin-left:4px;padding:0 4px;border-radius:8px;background:#D64545;color:#fff;font:700 10px/16px inherit;font-style:normal;text-align:center}
+@media (max-width:1023.98px){.nb{padding:0 2px;gap:4px}}
+@media (max-width:639.98px){
+  .nb .ico{display:none}
+  .nb .nl{white-space:nowrap}
+  .nb .nl{font-size:var(--fs-xs)}
+  .nb .nbadge{position:absolute;top:4px;right:1px;margin:0}
+}
+@media (max-width:399.98px){.nb .nlp{display:none}}   /* 좁은 폰에서는 "회원사뉴스"를 "뉴스"로 줄임 */
+@media (min-width:1024px){
+  #page-home.active.hv-leaders,#page-home.active.hv-news{grid-template-columns:1fr}
+  #page-home.hv-leaders #home-col-r,#page-home.hv-news #home-col-r{padding:0 8px}
+  .nb{padding:0 15px}
+  .nb .ico{display:none}   /* PC는 6개 메뉴가 들어가도록 아이콘 없이 글자만 */
+  .slogan{margin-right:var(--sg-right,440px)}
+}
+@media (min-width:1024px) and (max-width:1199.98px){.slogan{font-size:1rem}}
