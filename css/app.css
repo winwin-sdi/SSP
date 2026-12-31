@@ -1,4 +1,4 @@
-/* ════════════════════════════════════════════════════════
+﻿/* ════════════════════════════════════════════════════════
    SSP 수첩 — 스타일 (디자인 토큰 기반)
    · 글자 크기는 rem 토큰만 사용 (최소 12px)  → 설정에서 글자 크기 조절 가능
    · 색상은 CSS 변수만 사용 → 라이트/다크 자동 전환
@@ -106,7 +106,7 @@ html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 
 @media (min-width:1024px){
   .slogan{flex:1 1 auto;justify-content:center;margin:0 var(--sg-right,372px) 0 24px;font-size:var(--fs-xl);color:#3B4660}
   html[data-theme="dark"] .slogan{color:var(--text)}
-  .sg{padding:4px 22px 4px 6px}
+  .sg{padding:4px 26px 4px 6px}
   .sg::before,.sg::after,.sg .sp{display:none}
   .sg .gt{animation:none!important}
   .slogan .w1,.slogan .w2,.slogan .w3{display:inline-block;opacity:0;animation:sg-rise .8s ease-out forwards}
@@ -114,7 +114,7 @@ html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 
   .sg .tx{font-weight:500}
   .sg em{color:var(--accent);font-weight:800}
   html:not([data-theme="dark"]) .sg em{color:#14215C}
-  .slogan .stw{display:block;position:absolute;right:11px;top:4px;width:11px;height:11px;background:#E0B94A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:sg-star .9s ease-out 1.9s forwards}
+  .slogan .stw{display:block;position:absolute;right:8px;top:2px;width:15px;height:15px;background:#E0B94A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:sg-star .9s ease-out 1.9s forwards}
 }
 @keyframes sg-rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
 @keyframes sg-star{0%{opacity:0;transform:scale(.2) rotate(0)}60%{opacity:1;transform:scale(1.2) rotate(20deg)}100%{opacity:.9;transform:scale(.9) rotate(20deg)}}
