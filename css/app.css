@@ -114,14 +114,18 @@ html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 
   .sg .tx{font-weight:500}
   .sg em{color:var(--accent);font-weight:800}
   html:not([data-theme="dark"]) .sg em{color:#14215C}
-  .slogan .stw{display:block;position:absolute;right:8px;top:2px;width:15px;height:15px;background:#E0B94A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:sg-star .9s ease-out 1.9s forwards,sg-twk 2.4s ease-in-out 2.8s infinite}
-  .slogan .stg{display:block;position:absolute;right:-2px;top:-8px;width:35px;height:35px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(255,214,90,.75) 0%,rgba(244,200,76,.3) 40%,rgba(244,200,76,0) 70%);opacity:0;animation:sg-glow 2.4s ease-in-out 2.2s infinite}
+  .slogan .stw{display:block;position:absolute;right:8px;top:2px;width:15px;height:15px;background:#E0B94A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:sg-star .9s ease-out 1.9s forwards,sg-twk 3s ease-in-out 2.8s forwards}
+  .slogan .stg{display:block;position:absolute;right:-2px;top:-8px;width:35px;height:35px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(255,214,90,.75) 0%,rgba(244,200,76,.3) 40%,rgba(244,200,76,0) 70%);opacity:0;animation:sg-glow 3s ease-in-out 2.8s forwards}
 }
-@keyframes sg-twk{0%,100%{opacity:.7;transform:scale(.8) rotate(20deg)}50%{opacity:1;transform:scale(1.2) rotate(50deg)}}
-@keyframes sg-glow{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:1;transform:scale(1.1)}}
+/* 별 반짝임: 약 3초 동안 두 번 반짝인 뒤 고정. 윈도우 '애니메이션 효과'가 꺼져 있어도 별만은 움직이도록 reduced-motion 예외를 두지 않음 */
+@keyframes sg-twk{0%{opacity:.9;transform:scale(.9) rotate(20deg)}25%{opacity:1;transform:scale(1.25) rotate(55deg)}50%{opacity:.75;transform:scale(.8) rotate(20deg)}75%{opacity:1;transform:scale(1.25) rotate(55deg)}100%{opacity:.9;transform:scale(.9) rotate(20deg)}}
+@keyframes sg-glow{0%{opacity:0;transform:scale(.6)}25%{opacity:1;transform:scale(1.1)}50%{opacity:.2;transform:scale(.8)}75%{opacity:1;transform:scale(1.1)}100%{opacity:.25;transform:scale(.9)}}
 @keyframes sg-rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
 @keyframes sg-star{0%{opacity:0;transform:scale(.2) rotate(0)}60%{opacity:1;transform:scale(1.2) rotate(20deg)}100%{opacity:.9;transform:scale(.9) rotate(20deg)}}
-@media (min-width:1024px) and (prefers-reduced-motion:reduce){.slogan .w1,.slogan .w2,.slogan .w3{opacity:1;animation:none}.slogan .stw{opacity:.9;animation:none}.slogan .stg{display:none}}
+@media (min-width:1024px) and (prefers-reduced-motion:reduce){.slogan .w1,.slogan .w2,.slogan .w3{opacity:1;animation:none}
+  /* 별 반짝임은 '애니메이션 효과 끔' 설정이어도 동작 (위 전역 규칙을 덮어씀) */
+  .slogan .stw{animation:sg-star .9s ease-out 1.9s forwards,sg-twk 3s ease-in-out 2.8s forwards!important}
+  .slogan .stg{animation:sg-glow 3s ease-in-out 2.8s forwards!important}}
 html[data-size="xl"] .logo .t2{display:none}
 .badge{font-size:var(--fs-xs);font-weight:700;color:var(--accent);background:var(--tint);border:1px solid var(--tint-b);padding:3px 10px;border-radius:20px;white-space:nowrap}
 #pages{flex:1;position:relative;z-index:1;overflow:hidden}
