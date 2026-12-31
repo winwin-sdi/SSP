@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 15:05",
+ "updated": "2026-12-31 17:41",
  "items": [
   {
    "id": "m04",
@@ -58,20 +58,20 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14STVQYk9ZNlEzcTJPX2ozdU9ucWJmQ0JZU0Z1NDNDOXk5UEh6dVA3Q1BreC1UWlJMQndjU3hJS1VpczhSMUI0SkFWZS02ZjZwRW1Kakh5UmNJcmxjQ2dObFowRXZCUQ?oc=5"
   },
   {
-   "id": "m38",
-   "company": "(주)디케이티",
-   "title": "[Who Is ?] 이지열 디케이티 대표이사",
-   "source": "비즈니스포스트",
-   "date": "2026-12-17",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xN0NZVmlXYlR0cnphX1NPWlJjR0lJVHBTZHNneUJsVzRrU1FVa3kzVXRkU2ZIZXhGNXRXSkVJZXFoV2FzcGJxMmNvcFVEcFZTTlNHbDk5TnhfbDVRZ21QNmZpTW5uTHJlbWllcjRwR25xSVE?oc=5"
-  },
-  {
    "id": "m36",
    "company": "(주)필에너지",
    "title": "필에너지, 이형노 신임 대표 선임…공동대표 체제 전환",
    "source": "아시아경제",
    "date": "2026-12-17",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZUFTdEg5Vy1EcUd0Z240NHk4ZW1SU0VxZDZjSEl0VGRQYWVWR2tRUGVLYmZ0V2IycXl2ZlpXbXcwOXc0cTZnandtQlQ0cjRHbWpxQ3pSeDg2RzRxRkRlQg?oc=5"
+  },
+  {
+   "id": "m38",
+   "company": "(주)디케이티",
+   "title": "[Who Is ?] 이지열 디케이티 대표이사",
+   "source": "비즈니스포스트",
+   "date": "2026-12-17",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xN0NZVmlXYlR0cnphX1NPWlJjR0lJVHBTZHNneUJsVzRrU1FVa3kzVXRkU2ZIZXhGNXRXSkVJZXFoV2FzcGJxMmNvcFVEcFZTTlNHbDk5TnhfbDVRZ21QNmZpTW5uTHJlbWllcjRwR25xSVE?oc=5"
   },
   {
    "id": "m12",
@@ -272,6 +272,14 @@
    "source": "연합뉴스",
    "date": "2026-11-24",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUE?oc=5"
+  },
+  {
+   "id": "m49",
+   "company": "(주)파인엠텍",
+   "title": "'분할후 최대 실적’ 파인엠텍, ‘북미향 Backplate’ 4분기 본격 출하",
+   "source": "금융소비자뉴스",
+   "date": "2026-11-24",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUE1UU3dpU2RGUUhsNy1UUmFUUS1Xb3huYUFnVnpqNGRVRXl2bnZfNXE2RnljYTBNa0phQlhNbnViaV9HZGVLbGlWc01UcmNCQ3Jhd3FJZS10ZXFJNHFtRTZ4dzlaSEFtQWc?oc=5"
   },
   {
    "id": "m49",
@@ -538,20 +546,20 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MenFFbUlyNUpEZDUwVWt6c1A3dzNiX0JIdE9Sc3RRUmlPb2o2UC1paEJEZTNiX3puWEUtOTR2anVSNVJvZHptakZFSFM2THdrYWMyMUptT09MQTZFb3pOSllFNXR2UQ?oc=5"
   },
   {
+   "id": "m50",
+   "company": "(주)한중엔시에스",
+   "title": "한중엔시에스, 대한적십자사 경북지사 ESG 실천기업 가입",
+   "source": "글로벌뉴스통신GNA",
+   "date": "2026-10-27",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WU0U0MUU3MnF4OFpreUt4MEo3RERfQVFtQ09YUjM3eHNyNGxtQnBkVGV5bFB0dHJJeU5FQS1IZUJuRXRKa2QxcmdYTEZMT2g0cUtRRzdxZ09TaE1qaFQ5VkRIaHlCYXhqcXdreEF1UndtRGcz?oc=5"
+  },
+  {
    "id": "m33",
    "company": "(주)이노메트리",
    "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
    "source": "이투데이",
    "date": "2026-10-26",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
-  },
-  {
-   "id": "m49",
-   "company": "(주)파인엠텍",
-   "title": "애플 폴더블 진출에 부품 수요 확대…'글로벌에스엠·파인엠텍' 주목",
-   "source": "뉴스핌",
-   "date": "2026-10-21",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GOVM1Um9MVTVlQnNrTURjemgzWEpjOHk3UGN1MFJPYXBoZW9MSk80ZkhUS0M0c2Y4cWlEa2ltZW5MQUdkWFRCdlhwMWMtM1pwbk1fZUE2RVVmSzJK?oc=5"
   },
   {
    "id": "m33",
@@ -592,14 +600,6 @@
    "source": "핀포인트뉴스",
    "date": "2026-10-04",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lX3lVdml6UVVHVnYtVmZiMzJZa1hYRUxyWTdQaE9sWExjd2ozeTZGUG0taGtUbk5DMFRYaXo1T0MwYzVhWkxTRkR1clJIb1ItTmY3TDR5ekJLdHBkSWxHZlZIbHJVT0REVnRVdlg3UzF0bVHSAXdBVV95cUxOUVY5NnJKTEg4T1lGT2xmNGR3c2FkVmF1S0VDZEpsY2w4YXBjQzlTRkFkUkRJU0Zob2RCbHgtVHJzV3ZjVzNnQzlDRVc5aDhOUWFUU3JyamxIOWkweWQyNXBnelZrUkliNVdpaE55aGxrTVY1R1pBOA?oc=5"
-  },
-  {
-   "id": "m50",
-   "company": "(주)한중엔시에스",
-   "title": "한중엔시에스, 산업부 '월드클래스 플러스' 신규 과제 선정",
-   "source": "전자신문",
-   "date": "2026-10-02",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CdEZrUGJoU1NFVmwzdG9rVVg3ZkN4X3EzTGRjcktCc2JNTW45cGthcGtocXNJbWlZV2hoRkNIT2NqbHJuZDFJSHlWcGNfdw?oc=5"
   }
  ]
 }
