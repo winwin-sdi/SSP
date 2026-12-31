@@ -101,7 +101,7 @@ html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 
 @media (max-width:459.98px){.logo .t2{display:none}}   /* 일반 폰 폭에서는 로고 아래 작은 영문 글씨를 숨겨 문구 자리를 확보 */
 @media (max-width:350px){.slogan .pre{display:none}}   /* 아주 좁은 폰은 "SSP "를 빼서 한 줄에 맞춤 */
 @media (max-width:1023.98px){html[data-size="xl"] .slogan{display:none}}   /* 가장 큰 글씨 설정에서는 자리가 부족해 숨김 */
-.slogan .stw{display:none}   /* 끝 금색 별은 PC에서만 */
+.slogan .stw,.slogan .stg{display:none}   /* 끝 금색 별은 PC에서만 */
 /* PC(1024px 이상): 차분한 "순차 등장" — 후광·빛 효과 없이 SSP → 회원사 여러분 → 감사합니다 순서로 한 번 나타나고 끝에 금색 별 */
 @media (min-width:1024px){
   .slogan{flex:1 1 auto;justify-content:center;margin:0 var(--sg-right,372px) 0 24px;font-size:var(--fs-xl);color:#3B4660}
@@ -114,11 +114,14 @@ html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 
   .sg .tx{font-weight:500}
   .sg em{color:var(--accent);font-weight:800}
   html:not([data-theme="dark"]) .sg em{color:#14215C}
-  .slogan .stw{display:block;position:absolute;right:8px;top:2px;width:15px;height:15px;background:#E0B94A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:sg-star .9s ease-out 1.9s forwards}
+  .slogan .stw{display:block;position:absolute;right:8px;top:2px;width:15px;height:15px;background:#E0B94A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:sg-star .9s ease-out 1.9s forwards,sg-twk 2.4s ease-in-out 2.8s infinite}
+  .slogan .stg{display:block;position:absolute;right:-2px;top:-8px;width:35px;height:35px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(255,214,90,.75) 0%,rgba(244,200,76,.3) 40%,rgba(244,200,76,0) 70%);opacity:0;animation:sg-glow 2.4s ease-in-out 2.2s infinite}
 }
+@keyframes sg-twk{0%,100%{opacity:.7;transform:scale(.8) rotate(20deg)}50%{opacity:1;transform:scale(1.2) rotate(50deg)}}
+@keyframes sg-glow{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:1;transform:scale(1.1)}}
 @keyframes sg-rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
 @keyframes sg-star{0%{opacity:0;transform:scale(.2) rotate(0)}60%{opacity:1;transform:scale(1.2) rotate(20deg)}100%{opacity:.9;transform:scale(.9) rotate(20deg)}}
-@media (min-width:1024px) and (prefers-reduced-motion:reduce){.slogan .w1,.slogan .w2,.slogan .w3{opacity:1;animation:none}.slogan .stw{opacity:.9;animation:none}}
+@media (min-width:1024px) and (prefers-reduced-motion:reduce){.slogan .w1,.slogan .w2,.slogan .w3{opacity:1;animation:none}.slogan .stw{opacity:.9;animation:none}.slogan .stg{display:none}}
 html[data-size="xl"] .logo .t2{display:none}
 .badge{font-size:var(--fs-xs);font-weight:700;color:var(--accent);background:var(--tint);border:1px solid var(--tint-b);padding:3px 10px;border-radius:20px;white-space:nowrap}
 #pages{flex:1;position:relative;z-index:1;overflow:hidden}
