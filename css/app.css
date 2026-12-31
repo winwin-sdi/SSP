@@ -111,8 +111,10 @@ html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 
   .sg .gt{animation:none!important}
   .slogan .w1,.slogan .w2,.slogan .w3{display:inline-block;opacity:0;animation:sg-rise .8s ease-out forwards}
   .slogan .w1{animation-delay:.3s}.slogan .w2{animation-delay:.75s}.slogan .w3{animation-delay:1.2s}
-  .sg em{color:var(--accent)}
-  .slogan .stw{display:block;position:absolute;right:4px;top:-1px;width:11px;height:11px;background:#E0B94A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:sg-star .9s ease-out 1.9s forwards}
+  .sg .tx{font-weight:500}
+  .sg em{color:var(--accent);font-weight:800}
+  html:not([data-theme="dark"]) .sg em{color:#14215C}
+  .slogan .stw{display:block;position:absolute;right:11px;top:4px;width:11px;height:11px;background:#E0B94A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;animation:sg-star .9s ease-out 1.9s forwards}
 }
 @keyframes sg-rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
 @keyframes sg-star{0%{opacity:0;transform:scale(.2) rotate(0)}60%{opacity:1;transform:scale(1.2) rotate(20deg)}100%{opacity:.9;transform:scale(.9) rotate(20deg)}}
