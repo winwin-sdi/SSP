@@ -36,7 +36,7 @@ jobs:
     steps:
       # 회원사 정보(data/members.json)와 발송 스크립트를 가져옵니다.
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # 자동 실행(스케줄/외부 트리거)일 때만: 오늘(KST) 이미 자동 발송이 성공했으면 중복 발송을 막습니다.
       - name: Skip if already sent today

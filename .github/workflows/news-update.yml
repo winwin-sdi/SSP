@@ -44,7 +44,7 @@ jobs:
     timeout-minutes: 75   # 전부 막혀서 재시도를 기다리는 경우까지 포함해도 75분 안에는 반드시 끝나도록
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Fetch news
         # 구글·Bing이 모두 막혀 한 건도 못 모으면 다시 시도합니다.
