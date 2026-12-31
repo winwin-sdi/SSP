@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 17:41",
+ "updated": "2026-12-31 23:25",
  "items": [
   {
    "id": "m04",
@@ -170,14 +170,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zN0N6b3VRVFR2RFlFZDJHY2NmeXZBNndRR1RxakFwc1FsY2JmLU8yQk56d3l4OEZic2sxOGVKNDM2UGFpcUJ4UThFU1hIaFBqRlBIdktTaHRab0Yw?oc=5"
   },
   {
-   "id": "m40",
-   "company": "(주)보백씨엔에스",
-   "title": "보백씨엔에스, 창사 14년 만에 매출 1000억원 돌파…글로벌 도약 시동",
-   "source": "www.hidomin.com",
-   "date": "2026-12-08",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6cUVCREE4R1RhOV9FVmNfRmJESGJCazdIQ3FGYlluMUZVRGE3cHAwMDNkS1BkRDFRNUlmQWlFQmR0X2JmZko5RWI5MEdpQ2ZaOXhtWWdUZDl6ZnNEVV9qZXZ2STRmMWxWX3c?oc=5"
-  },
-  {
    "id": "m08",
    "company": "롯데인프라셀(주)",
    "title": "롯데인프라셀·롯데패키징솔루션즈, 제63회 무역의 날 '수출의 탑' 수상",
@@ -200,6 +192,14 @@
    "source": "이데일리",
    "date": "2026-12-07",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXZ5bEh4dWVxcTZmYVEzMER3blFTY2toVm5KMU5DRnBVakVjdk9tWFo2UXd3aUlqUHdRb1phVzFVLVpUWmR2VC1MeTFjeVFYako5SzlJQzJoY01hdG8wSUZ6cXhESTNVSXYyZWRGR0lGQUF5aU8zdkJPSzBvN090TA?oc=5"
+  },
+  {
+   "id": "m40",
+   "company": "(주)보백씨엔에스",
+   "title": "구미 보백씨엔에스, 창업 14년 만에 연매출 1000억 원 돌파 전망",
+   "source": "신아일보",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yajFTdV9JeEdfX2VZTTVyblRGNGdfMEpaMUdjaDlMX3ZfWVVqVk9sUG9sZ0t4b3NOZHlTTG8zRWItc1RLa3lzOVZLc0NJRm9GcV83QWVsbU85SkNySmotRnhMN0dqT3hyWkpGaTVLMUY?oc=5"
   },
   {
    "id": "m43",
@@ -272,14 +272,6 @@
    "source": "연합뉴스",
    "date": "2026-11-24",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUE?oc=5"
-  },
-  {
-   "id": "m49",
-   "company": "(주)파인엠텍",
-   "title": "'분할후 최대 실적’ 파인엠텍, ‘북미향 Backplate’ 4분기 본격 출하",
-   "source": "금융소비자뉴스",
-   "date": "2026-11-24",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUE1UU3dpU2RGUUhsNy1UUmFUUS1Xb3huYUFnVnpqNGRVRXl2bnZfNXE2RnljYTBNa0phQlhNbnViaV9HZGVLbGlWc01UcmNCQ3Jhd3FJZS10ZXFJNHFtRTZ4dzlaSEFtQWc?oc=5"
   },
   {
    "id": "m49",
@@ -560,6 +552,14 @@
    "source": "이투데이",
    "date": "2026-10-26",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
+  },
+  {
+   "id": "m49",
+   "company": "(주)파인엠텍",
+   "title": "애플 폴더블 진출에 부품 수요 확대…'글로벌에스엠·파인엠텍' 주목",
+   "source": "뉴스핌",
+   "date": "2026-10-21",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GOVM1Um9MVTVlQnNrTURjemgzWEpjOHk3UGN1MFJPYXBoZW9MSk80ZkhUS0M0c2Y4cWlEa2ltZW5MQUdkWFRCdlhwMWMtM1pwbk1fZUE2RVVmSzJK?oc=5"
   },
   {
    "id": "m33",
