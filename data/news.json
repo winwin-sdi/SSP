@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 12:47",
+ "updated": "2026-12-31 12:56",
  "items": [
   {
    "id": "m04",
@@ -178,6 +178,14 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FRXlIQ1h4TElhblYySXNzQUIxSlR0RFpieUZsajNaN2x5aTFnNUtJc2l6aU0tNXZidU8yaFgzRGtvVHlUQ09CSWtIQmc4Zw?oc=5"
   },
   {
+   "id": "m08",
+   "company": "롯데인프라셀(주)",
+   "title": "이승민 롯데인프라셀 대표 \"차별화된 기술력으로 글로벌 시장 공략\"",
+   "source": "파이낸셜포스트",
+   "date": "2026-12-07",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OcjI3aXhHV2NlZENOZDNZd2xPTVhxcEZaWnJ5MjRXajlYN0p1SHIxV05RZXNlM2dCNm5uVUhFLU1oclU1ZFFGVzFoVUc3ejQwdFVaQk8xbllxcFAyTTlRMnBOXzdiX1h3VDN3MVIyVVJYcE10?oc=5"
+  },
+  {
    "id": "m43",
    "company": "(주)서진시스템",
    "title": "[더벨][서진시스템 리빌딩]우호적인 전방환경에 실적 회복국면 진입",
@@ -202,20 +210,20 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
   },
   {
-   "id": "m12",
-   "company": "(주)SFA넥셀",
-   "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
-   "source": "technovalue.com",
-   "date": "2026-12-04",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KQ1pLQkJvZ2VDajVBT2Zxcy1Ecy1wdDF0U2pJUmxTdDZUUnpLN3pqRDk1Nkk1dWRGNTJ1T1dFaFF4M0VlMTNhcTNobXB1S0RLb2ZqTEE1cw?oc=5"
-  },
-  {
    "id": "m11",
    "company": "솔브레인(주)",
    "title": "[포토] 솔브레인 나눔재단, 공주 취약계층에 김장김치 880박스 전달",
    "source": "국제뉴스",
    "date": "2026-12-03",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NMVFsZUx1WDJLV0E2Zm1qRjFGS245TmRONkU2OVdwSk56WVVvcnRoVnhZRkh6MG5IcnlPWFNkQzloRlBzRFMxcTBhZ1FkQWNmcHJ2Zk9OOEtzNzNIWG1CcWc1ZExoSXY2MHVtVjhR?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "[Who Is ?] 김동진 SFA넥셀 대표이사",
+   "source": "비즈니스포스트",
+   "date": "2026-12-03",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tSko4VFZGclJXUFk3Qlg3R0hZTnJMQWdBMlJxLTdPN1I2VS1mbDIwWHZ6SFY2VXYyU3d0MG5ZZ204aW9UbGdXaHhkbDRXYmxxV1hEblNRQXkwYXY1Sm9NU21yUzQ4Zi1ibGJXMjh3MUlBdms?oc=5"
   },
   {
    "id": "m07",
@@ -248,14 +256,6 @@
    "source": "연합뉴스",
    "date": "2026-11-24",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeWdpSHhmclROVDczYzlZS0lzcGpQQVJXeTQ2NUNQRmFjZGRtNnRQUXpreTFlTVJXTklHVzhOWkUwNDhHYmhHV1lEbkpZcnV0Y3B3ZVVpc1VzdUE?oc=5"
-  },
-  {
-   "id": "m49",
-   "company": "(주)파인엠텍",
-   "title": "'분할후 최대 실적’ 파인엠텍, ‘북미향 Backplate’ 4분기 본격 출하",
-   "source": "금융소비자뉴스",
-   "date": "2026-11-24",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUE1UU3dpU2RGUUhsNy1UUmFUUS1Xb3huYUFnVnpqNGRVRXl2bnZfNXE2RnljYTBNa0phQlhNbnViaV9HZGVLbGlWc01UcmNCQ3Jhd3FJZS10ZXFJNHFtRTZ4dzlaSEFtQWc?oc=5"
   },
   {
    "id": "m49",
@@ -434,14 +434,6 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DdmFDakdSY0VmcXo1UlFGLWZtUEN4TXVDWTZEeHV1ell6RWxvQzdlaTE3Z0NYcHd1cHQwdUl5R1pDTWhDR0ZJYjdwT1RfVVRrZEZUT00xblBRRnF6a0VQWmJoSWxsb0NuM3c?oc=5"
   },
   {
-   "id": "m13",
-   "company": "(주)에코프로비엠",
-   "title": "에코프로비엠, 3분기 영업익 120억원…작년보다 76% 감소(종합)",
-   "source": "연합뉴스",
-   "date": "2026-11-05",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zUE9naHZnbUF2dnh6cklxblA2cGZhd2Qyb0lyWUhabjlCQUlVbm1KOWlYUWlmVkdsclNOdC0xcWJNOUZ2RzJ2VGlSdGZSczlWZWVrUGZNa0owOVXSAWBBVV95cUxNeGI5amRwNzQ1eWRLRWlYNkgtODhUY0FIZWwyMTZyOXhtTDRyZHpXNlZtdTlTRjBXT0xVXzJiRjQzZDZFTk9GbFM2dGVQRVFiVUFtNTBfUFhDWHVTUF9RM3Y?oc=5"
-  },
-  {
    "id": "m26",
    "company": "(주)상아프론테크",
    "title": "상아프론테크, 600억 CB 상환 막바지…미국 법인 3분기부터 이익",
@@ -532,10 +524,26 @@
   {
    "id": "m33",
    "company": "(주)이노메트리",
-   "title": "'배터리 검사 1위' 이노메트리의 진화, 배터리서 유리기판·HBM까지",
-   "source": "머니투데이",
+   "title": "스몰인사이트 \"이노메트리, 배터리 검사장비 반등⋯유리기판ㆍHBM까지 영역 확대\"",
+   "source": "이투데이",
    "date": "2026-10-26",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMWROTGRBb2hjYktES3ZpMXJSWU03cXk2NVJNMGVRYmxpN21uNFdaY3N2ajU3cXdkbnRzM2h5SkJTQ0UzemRHRFE4TGZRQWZRaXEyVU5mTjJ2M05DNVF0UG9BeXRUVS1h0gFuQVVfeXFMT2NJMkw1bU5yVWJOc3pxQnZLQ28xRUFUSk00RHlWZFNJdHFRWlVHSjBmSWxDNm9BSm9iV2VKSmo3OVhOVlZKd3huMjdRcXRDelMxN09oUzd1VU9OcGtFR2tsLXlFSjVGTG9aY1YwU1E?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85QVZVVGdYSXZlUG5HWkNwSFUyZ1h5V1ZWMko2LTBQM1A5Y213MUFFWnpYakRyWVpwcm9Gc2o3N2lJVmxoU2ZRM1BhN3cyTHp6Z1h1RA?oc=5"
+  },
+  {
+   "id": "m13",
+   "company": "(주)에코프로비엠",
+   "title": "증자 고비 넘긴 에코프로비엠…미뤄둔 4400억 CB 협상 속도 낸다",
+   "source": "인베스트조선",
+   "date": "2026-10-21",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSWFPZnRYNWR0S2NNLVZ5QnhIUENYRkRObTBmWHpuTl9KZEhQenh2SXF2WEJLMk4zalVGcFNaQ2pjVHFTNnJjbnpWLUFYcFJPRk9Lb2N1UWdoYl8yaE9fNy1VOWdIdTh5VFkwZnVwVWRUQ05HUlhtZXBHay1xeVVsMEJMMA?oc=5"
+  },
+  {
+   "id": "m49",
+   "company": "(주)파인엠텍",
+   "title": "애플 폴더블 진출에 부품 수요 확대…'글로벌에스엠·파인엠텍' 주목",
+   "source": "뉴스핌",
+   "date": "2026-10-21",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GOVM1Um9MVTVlQnNrTURjemgzWEpjOHk3UGN1MFJPYXBoZW9MSk80ZkhUS0M0c2Y4cWlEa2ltZW5MQUdkWFRCdlhwMWMtM1pwbk1fZUE2RVVmSzJK?oc=5"
   },
   {
    "id": "m33",
