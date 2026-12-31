@@ -2,12 +2,44 @@
  "month": "2026-12",
  "items": [
   {
+   "id": "m10",
+   "company": "성일하이텍(주)",
+   "title": "[인터뷰] 김형덕 성일하이텍 상무, “배터리 재활용 넘어 순환경제 주도권 잡는다”",
+   "source": "투데이에너지",
+   "date": "2026-12-31",
+   "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307727"
+  },
+  {
    "id": "m04",
    "company": "동원시스템즈(주)",
    "title": "동원시스템즈 AI 과장 ‘신다인’…입사 4개월 만에 매출 5억",
    "source": "서울경제",
    "date": "2026-12-31",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCeWE5RUYzODJMT2Z6ZHR3Q1dmSzZPZGY3N2hyNVotRUNGaThuZ0ZhR2d5WXZhNVgtTzMybW0xOHV6MWpBVjQzLW1IeE1NaFpYcXfSAVNBVV95cUxOYVV3VUxXX2ZkZlpfRjVFU2p2d3BMek1zMUZ4RzBGZVZkX1lZN0VmQWNjTzA4SF94aThUVW5pTHhheS1rLUVrb1lra29uSzN0TGFiRQ?oc=5"
+  },
+  {
+   "id": "m19",
+   "company": "(주)포스코퓨처엠",
+   "title": "포스코퓨처엠 합작사 中 지배권 정리…美 규제 변수 여전",
+   "source": "헤럴드경제",
+   "date": "2026-12-31",
+   "link": "https://biz.heraldcorp.com/article/10985221"
+  },
+  {
+   "id": "m14",
+   "company": "(주)엘앤에프",
+   "title": "엘앤에프, 797억 투자 인도네시아 전구체 업체 지분 40% 인수",
+   "source": "글로벌경제신문 on MSN",
+   "date": "2026-12-31",
+   "link": "https://www.msn.com/ko-kr/news/other/%EC%97%98%EC%95%A4%EC%97%90%ED%94%84-797%EC%96%B5-%ED%88%AC%EC%9E%90-%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84-%EC%A0%84%EA%B5%AC%EC%B2%B4-%EC%97%85%EC%B2%B4-%EC%A7%80%EB%B6%84-40-%EC%9D%B8%EC%88%98/ar-AA2kEVbB"
+  },
+  {
+   "id": "m14",
+   "company": "(주)엘앤에프",
+   "title": "[오늘Who] 엘앤에프 허제홍 전기차 '캐즘' 극복기, '고성능 배터리용 양극재'로 활로 내고 '원재료 가공'도",
+   "source": "비즈니스포스트 on MSN",
+   "date": "2026-12-31",
+   "link": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%98%A4%EB%8A%98who-%EC%97%98%EC%95%A4%EC%97%90%ED%94%84-%ED%97%88%EC%A0%9C%ED%99%8D-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EC%BA%90%EC%A6%98-%EA%B7%B9%EB%B3%B5%EA%B8%B0-%EA%B3%A0%EC%84%B1%EB%8A%A5-%EB%B0%B0%ED%84%B0%EB%A6%AC%EC%9A%A9-%EC%96%91%EA%B7%B9%EC%9E%AC-%EB%A1%9C-%ED%99%9C%EB%A1%9C-%EB%82%B4%EA%B3%A0-%EC%9B%90%EC%9E%AC%EB%A3%8C-%EA%B0%80%EA%B3%B5-%EB%8F%84/ar-AA2kENa5"
   },
   {
    "id": "m04",
@@ -24,6 +56,38 @@
    "source": "연합뉴스",
    "date": "2026-12-30",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZT01scktkY011ZFUwVzcwQVN6UC1PWWs3NVdrakVObDBXRVBNMzBGMWwyU2hYa1dxOTF6alJraVdtUno5MkZzeXB3Mzd6TVVkbmlKVjRuQ3hFSGvSAWBBVV95cUxOVjU3eGtnVnJhQ3dMdm9GLUN4NTFaWllqS25PdGdhVnFkQ2lleTI0OWhHaGVwaldDblRtVHo4Q0wyc0Nud3BaVnJZZXpuUmJwa2hFUjgzeEdhem5YeTRlSVM?oc=5"
+  },
+  {
+   "id": "m19",
+   "company": "(주)포스코퓨처엠",
+   "title": "中 지분 낮추려 풋옵션까지 건 포스코퓨처엠 … 美 규제 리스크 덜었다",
+   "source": "뉴데일리 경제",
+   "date": "2026-12-29",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950131.html"
+  },
+  {
+   "id": "m16",
+   "company": "(주)천보",
+   "title": "[2026 에너지·친환경 기술大賞] 천보, 독자 신공정으로 ‘이차전지 소재’ 사업",
+   "source": "미주중앙일보",
+   "date": "2026-12-29",
+   "link": "https://www.koreadaily.com/article/20261229231534731"
+  },
+  {
+   "id": "m15",
+   "company": "(주)이엔에프테크놀로지",
+   "title": "미리캐피탈매니지먼트 측, 이엔에프테크놀로지 주식등 보유 비율 1.52%p 증가",
+   "source": "디지털투데이",
+   "date": "2026-12-29",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=726025"
+  },
+  {
+   "id": "m13",
+   "company": "(주)에코프로비엠",
+   "title": "[헷갈리면 손해] 에코프로와 에코프로비엠, 같은 배터리주로 보면 안 되는 이유",
+   "source": "theconnectmoney",
+   "date": "2026-12-29",
+   "link": "https://www.theconnectmoney.com/ko-kr/articles/4847"
   },
   {
    "id": "m45",
@@ -74,12 +138,28 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdnNBYkIwTlJRUXVwZW1ncGZGWXZ1d3VEOUtPM1BYR3cxT2dkSXhYeTlnSmRZQkR1RE8walV0OFdXaVpIdnVSQ2lIM2pxd1YtV2RxX2JSQ0Y4a1dLVlFEQUNEZXFuVjRSYlRJZ0RNZXllYU9GM3VuTnFRX2RtUHRFLQ?oc=5"
   },
   {
+   "id": "m17",
+   "company": "(주)켐트로스",
+   "title": "켐트로스, 반도체 소재 매출 확대…고수익 사업 구조 안착 기대",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-28",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517970"
+  },
+  {
    "id": "m33",
    "company": "(주)이노메트리",
    "title": "이노메트리, 글로벌 양산 대응 역량 앞세워 해외 프로젝트 확대 가속",
    "source": "이데일리",
    "date": "2026-12-28",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWFfZ0JZc2dhV1o3aGJuMDRjVk1uOENycHJzVHRhNWMzcmlzb0cyWXYtaW90aEdmU3QzVVduTUl5dWNMWVJrMkM0cDA2LVJ2cFU0ZEdNcmc5R1VheHpuUmROc2xhbkl4bGp3S2NrV21qbk9KVWR5TVBEUTljWmo4Ug?oc=5"
+  },
+  {
+   "id": "m33",
+   "company": "(주)이노메트리",
+   "title": "이노메트리, 글로벌 배터리 검사장비 사업 확대",
+   "source": "전자신문 on MSN",
+   "date": "2026-12-28",
+   "link": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EC%9D%B4%EB%85%B8%EB%A9%94%ED%8A%B8%EB%A6%AC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EA%B2%80%EC%82%AC%EC%9E%A5%EB%B9%84-%EC%82%AC%EC%97%85-%ED%99%95%EB%8C%80/ar-AA2kr5LU"
   },
   {
    "id": "m38",
@@ -98,6 +178,46 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BaDRWUmNaVmlsS01PaXdCelcwYlE4NGZ1ZlQyY3ExbGV3VXdwMVdBSTh3ZjZLbXQ1YmpaUWpDMmNXd2VFQ0Rzek5XYlhUYTZabVM2MUpPXzRzR0k3R0t4UWJQczd0VVVm?oc=5"
   },
   {
+   "id": "m10",
+   "company": "성일하이텍(주)",
+   "title": "[단독] 성일하이텍 폴란드 공장 또 불 … 37명 대피",
+   "source": "safemoney",
+   "date": "2026-12-24",
+   "link": "https://www.safemoney.co.kr/news/articleView.html?idxno=31910"
+  },
+  {
+   "id": "m07",
+   "company": "롯데에너지머티리얼즈(주)",
+   "title": "[단독] 롯데에너지머티리얼즈 스페인 동박 공장, 환경허가 미취득에 전력망까지 반납",
+   "source": "the-today.com",
+   "date": "2026-12-24",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=95674"
+  },
+  {
+   "id": "m50",
+   "company": "(주)한중엔시에스",
+   "title": "한중엔시에스, AI 데이터센터 UPS 넘어 랙 단위 시스템 확장…고부가가치 기업 도약",
+   "source": "프라임경제 on MSN",
+   "date": "2026-12-24",
+   "link": "https://www.msn.com/ko-kr/news/other/%ED%95%9C%EC%A4%91%EC%97%94%EC%8B%9C%EC%97%90%EC%8A%A4-ai-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%84%BC%ED%84%B0-ups-%EB%84%98%EC%96%B4-%EB%9E%99-%EB%8B%A8%EC%9C%84-%EC%8B%9C%EC%8A%A4%ED%85%9C-%ED%99%95%EC%9E%A5-%EA%B3%A0%EB%B6%80%EA%B0%80%EA%B0%80%EC%B9%98-%EA%B8%B0%EC%97%85-%EB%8F%84%EC%95%BD/ar-AA2ke07V"
+  },
+  {
+   "id": "m19",
+   "company": "(주)포스코퓨처엠",
+   "title": "포스코퓨처엠, LFP 양극재 '첫 출하'…삼원계 라인 전환 전략 '시험대'",
+   "source": "청년일보",
+   "date": "2026-12-24",
+   "link": "https://www.youthdaily.co.kr/news/article.html?no=231465"
+  },
+  {
+   "id": "m49",
+   "company": "(주)파인엠텍",
+   "title": "파인엠텍 측, 오르비텍 주식등 보유 비율 3.69%p 감소",
+   "source": "디지털투데이",
+   "date": "2026-12-24",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725433"
+  },
+  {
    "id": "m45",
    "company": "(주)아이티엠반도체",
    "title": "아이티엠반도체, 중도상환 청구 5영업일 전까지로 정정…사채권자 통지 70일 전 유지",
@@ -112,6 +232,46 @@
    "source": "잡포스트",
    "date": "2026-12-24",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yYkMwVjR3bTV6VDllZ1puUGhnMFJvRWRFSWcwSzJZSGo1TnFXSDUtUDZMUEZCZDc1bVNKdUI0aU92cUJoblFiU0pNVl9EamVMUmw2UGY1eWhia2JIb29fU0hUOVE1NmRhUHlBZENB0gFyQVVfeXFMT2lKUWRIeXFTSHp6dzJHZ25VMHJFX1ZxTThxcFJzSS05WFppdXJONUxBU3RQLS1JSmZzbjE1NWI4cl9QVm1XOWdka2ltTGRQSFdMYW9Za0hCLWJ3TXRxQjNHSVBPWmV2UjA2ZTItWFBpR2JB?oc=5"
+  },
+  {
+   "id": "m38",
+   "company": "(주)디케이티",
+   "title": "디케이티 10.7%·현대오토에버 9.17% 상승",
+   "source": "광주매일신문 on MSN",
+   "date": "2026-12-24",
+   "link": "https://www.msn.com/ko-kr/money/%EC%83%81%EC%9C%84-%EC%A3%BC%EC%8B%9D/%EB%94%94%EC%BC%80%EC%9D%B4%ED%8B%B0-10-7-%ED%98%84%EB%8C%80%EC%98%A4%ED%86%A0%EC%97%90%EB%B2%84-9-17-%EC%83%81%EC%8A%B9/ar-AA2kh3l7"
+  },
+  {
+   "id": "m27",
+   "company": "신흥에스이씨(주)",
+   "title": "[친절한 종목상담 4989] DL이앤씨 삼성전자 엘앤에프 그린광학 RFHIC 리가켐바이오 신흥에스이씨 한컴 대한전선",
+   "source": "매일경제TV on MSN",
+   "date": "2026-12-23",
+   "link": "https://www.msn.com/ko-kr/news/other/%EC%B9%9C%EC%A0%88%ED%95%9C-%EC%A2%85%EB%AA%A9%EC%83%81%EB%8B%B4-4989-dl%EC%9D%B4%EC%95%A4%EC%94%A8-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%97%98%EC%95%A4%EC%97%90%ED%94%84-%EA%B7%B8%EB%A6%B0%EA%B4%91%ED%95%99-rfhic-%EB%A6%AC%EA%B0%80%EC%BC%90%EB%B0%94%EC%9D%B4%EC%98%A4-%EC%8B%A0%ED%9D%A5%EC%97%90%EC%8A%A4%EC%9D%B4%EC%94%A8-%ED%95%9C%EC%BB%B4-%EB%8C%80%ED%95%9C%EC%A0%84%EC%84%A0/vi-AA2kbjvu"
+  },
+  {
+   "id": "m02",
+   "company": "더블유씨피(주)",
+   "title": "코>더블유씨피, 하한가 진입.. -29.90% ↓",
+   "source": "서울경제",
+   "date": "2026-12-23",
+   "link": "https://www.sedaily.com/article/20130218"
+  },
+  {
+   "id": "m50",
+   "company": "(주)한중엔시에스",
+   "title": "한중엔시에스, 2028년부터 본격적인 턴어라운드-IBK",
+   "source": "이데일리 on MSN",
+   "date": "2026-12-23",
+   "link": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%ED%95%9C%EC%A4%91%EC%97%94%EC%8B%9C%EC%97%90%EC%8A%A4-2028%EB%85%84%EB%B6%80%ED%84%B0-%EB%B3%B8%EA%B2%A9%EC%A0%81%EC%9D%B8-%ED%84%B4%EC%96%B4%EB%9D%BC%EC%9A%B4%EB%93%9C-ibk/ar-AA2ke9qV"
+  },
+  {
+   "id": "m17",
+   "company": "(주)켐트로스",
+   "title": "켐트로스, 임시주총서 이사 보수한도 가결·정관 개정 부결",
+   "source": "디지털투데이",
+   "date": "2026-12-23",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725001"
   },
   {
    "id": "m16",
@@ -138,6 +298,30 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jbkxfMW04aGlDSndMaFFCTlgyVkt6S09yQ3E0WGtWeUdwcktHLWVCTUlkUlVmSWEzcGcwNnV2UnotbzJST292eVBPQ0g2SkRveGd1RVozdTQwUGlBdG5HYzZUbmJjY2VORXBJ?oc=5"
   },
   {
+   "id": "m16",
+   "company": "(주)천보",
+   "title": "충주시, 천보신소재 500억 원 규모 투자협약 체결",
+   "source": "노컷뉴스 on MSN",
+   "date": "2026-12-23",
+   "link": "https://www.msn.com/ko-kr/news/news/%EC%B6%A9%EC%A3%BC%EC%8B%9C-%EC%B2%9C%EB%B3%B4%EC%8B%A0%EC%86%8C%EC%9E%AC-500%EC%96%B5-%EC%9B%90-%EA%B7%9C%EB%AA%A8-%ED%88%AC%EC%9E%90%ED%98%91%EC%95%BD-%EC%B2%B4%EA%B2%B0/ar-AA2kbXrr"
+  },
+  {
+   "id": "m13",
+   "company": "(주)에코프로비엠",
+   "title": "에코프로비엠, 양극재 공장 증설 또 2년 연기…왜 자꾸 미뤄지나",
+   "source": "블로터",
+   "date": "2026-12-23",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=682176"
+  },
+  {
+   "id": "m18",
+   "company": "코스모신소재(주)",
+   "title": "충주시보건소·코스모신소재, 걷기 챌린지로 건강도 챙기고 나눔도 실천",
+   "source": "글로벌뉴스통신GNA",
+   "date": "2026-12-22",
+   "link": "https://www.globalnewsagency.kr/news/articleView.html?idxno=512733"
+  },
+  {
    "id": "m06",
    "company": "디아이동일(주)",
    "title": "[딜 인사이드] 디아이동일, 美로봇기업에 230억 베팅…내달 생산 돌입",
@@ -152,6 +336,14 @@
    "source": "문화일보",
    "date": "2026-12-22",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84WkgydWhST0lVYWk5TlI3M0puSWNtM2YyXy0yeHZOcjJXM0h3YW9VZm56ZkttTXBueXNKd2xGdHBJOHJ0UTFUMzhlbThrN3B4?oc=5"
+  },
+  {
+   "id": "m06",
+   "company": "디아이동일(주)",
+   "title": "디아이동일, 주당 2만 4,950원에 101억 원 제3자배정…전액 다른 회사 증권 취득에",
+   "source": "시사매거진",
+   "date": "2026-12-22",
+   "link": "https://www.sisamagazine.co.kr/article/1000000001847"
   },
   {
    "id": "m13",
@@ -170,12 +362,28 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nYVVtRlZ3SVJueTdHb3dIZjRjekN1VnFPTzhrWF9hOG41LXU3ZGhHSm5Rb3ltd3BzdEZ0QWtfekJxQUxUb3VDUk5zQ1A2Zw?oc=5"
   },
   {
+   "id": "m50",
+   "company": "(주)한중엔시에스",
+   "title": "[더벨]한중엔시에스, 연간 1억달러 수출 정조준",
+   "source": "머니투데이",
+   "date": "2026-12-21",
+   "link": "https://www.mt.co.kr/stock/2026/12/21/2026122112449639710"
+  },
+  {
    "id": "m16",
    "company": "(주)천보",
    "title": "실적 회복 늦어지는 천보…새만금 신공장 출하량 관건",
    "source": "MTN 머니투데이방송",
    "date": "2026-12-21",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nWGEzY0JnMW95eW5VYlFvMFAxRURPRGZWVExTZDVpZlhQem9HbXpKZzJ5SE45MVN1QnFYYURRbVpKeFlaNDh4V3dGMDZpZFdDYkhXTE5sWmd3bkdVSU80?oc=5"
+  },
+  {
+   "id": "m11",
+   "company": "솔브레인(주)",
+   "title": "솔브레인, 나우IB에 출자…한미사이언스 지분 인수하나",
+   "source": "서울경제",
+   "date": "2026-12-20",
+   "link": "https://www.sedaily.com/article/20128904"
   },
   {
    "id": "m06",
@@ -186,12 +394,52 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wd2xDZDJXN3F5bEdVcnhDMDhZNHVYbUpLUjhpNHpRZVk3R2xvRVZXWFhUX3RNZnBPSWpIeXFZTlVaREtKakl3d3BBVm1sT2Y5MW5SZlBwaTg0a0pFQWRPbURjZTFYenRE?oc=5"
   },
   {
+   "id": "m11",
+   "company": "솔브레인(주)",
+   "title": "솔브레인 2세 정문주, 알짜 개인회사 독차지…홀딩스 승계 재원 창구",
+   "source": "블로터",
+   "date": "2026-12-18",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681765"
+  },
+  {
+   "id": "m06",
+   "company": "디아이동일(주)",
+   "title": "디아이동일, 로봇 위탁생산 합작법인 디아이로보틱스에 26억9000만원 출자",
+   "source": "디지털투데이",
+   "date": "2026-12-18",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723959"
+  },
+  {
+   "id": "m06",
+   "company": "디아이동일(주)",
+   "title": "디아이동일, 미국 Aniai 주식 162억959만원어치 취득 결정",
+   "source": "디지털투데이",
+   "date": "2026-12-18",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723958"
+  },
+  {
    "id": "m36",
    "company": "(주)필에너지",
    "title": "삼성SDI, 美 단독공장 핵심장비…'필에너지 vs. 티더블유'",
    "source": "디일렉",
    "date": "2026-12-18",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14STVQYk9ZNlEzcTJPX2ozdU9ucWJmQ0JZU0Z1NDNDOXk5UEh6dVA3Q1BreC1UWlJMQndjU3hJS1VpczhSMUI0SkFWZS02ZjZwRW1Kakh5UmNJcmxjQ2dObFowRXZCUQ?oc=5"
+  },
+  {
+   "id": "m45",
+   "company": "(주)아이티엠반도체",
+   "title": "[딜 인사이드] 864억 사업 투입…애플 공백 메울까 I 아이티엠반도체③",
+   "source": "블로터",
+   "date": "2026-12-18",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=681793"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "SFA넥셀 북미 사업 잇단 차질, 2500억 쏟은 SFA 속앓이",
+   "source": "sidae on MSN",
+   "date": "2026-12-18",
+   "link": "https://www.msn.com/ko-kr/news/other/sfa%EB%84%A5%EC%85%80-%EB%B6%81%EB%AF%B8-%EC%82%AC%EC%97%85-%EC%9E%87%EB%8B%A8-%EC%B0%A8%EC%A7%88-2500%EC%96%B5-%EC%8F%9F%EC%9D%80-sfa-%EC%86%8D%EC%95%93%EC%9D%B4/ar-AA2jOluK"
   },
   {
    "id": "m21",
@@ -216,6 +464,14 @@
    "source": "머니투데이",
    "date": "2026-12-17",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yQ19WQnd5aWRrRmtkdjRnMUxYc1A1Q2pubXI1Y2N0NXBKY0pLYVl4WTVmeDVNTlR4S0toM3I1VWpjWl9SSk4zeFAwOVhXODN2dzhXRF9VYkN3c211Sy1WcDdIcHNyNFBn0gFuQVVfeXFMT1Iyb01QU0VaMmFiR3RpQkhhSnlOd25xejlxWDVDbzdxRnhNYzZVclV3bEphdkVSY0VOTkFqUUlWbVJuOVg4NjhEWnFrVzhydk9zVmtYbGh1WkRYa3I1ZmhFODVfVXhyR2lXUFFBSXc?oc=5"
+  },
+  {
+   "id": "m36",
+   "company": "(주)필에너지",
+   "title": "필에너지, 이형노 부사장 각자대표 선임…김광일 대표와 투톱 체제",
+   "source": "디지털투데이",
+   "date": "2026-12-17",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=723556"
   },
   {
    "id": "m45",
@@ -296,6 +552,14 @@
    "source": "매일신문",
    "date": "2026-12-15",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PNG5FcEhwWkVxbWVGZERtejRXTGx4U0dkcjJiOEN2SlJneHVVMEJrNXJHVW1YcTRkcERKdDJhLWpaNkN0T3lFVWdHZEtpWnNQMU5LMGNtSmFsbE5ydHFsRlZ3?oc=5"
+  },
+  {
+   "id": "m12",
+   "company": "(주)SFA넥셀",
+   "title": "SFA넥셀, 김성현 신임 대표이사 선임",
+   "source": "디지털투데이",
+   "date": "2026-12-15",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722782"
   },
   {
    "id": "m15",
@@ -506,6 +770,14 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OcjI3aXhHV2NlZENOZDNZd2xPTVhxcEZaWnJ5MjRXajlYN0p1SHIxV05RZXNlM2dCNm5uVUhFLU1oclU1ZFFGVzFoVUc3ejQwdFVaQk8xbllxcFAyTTlRMnBOXzdiX1h3VDN3MVIyVVJYcE10?oc=5"
   },
   {
+   "id": "m08",
+   "company": "롯데인프라셀(주)",
+   "title": "롯데인프라셀·롯데패키징솔루션즈, 무역의 날 '수출의 탑' 동반 수상",
+   "source": "아시아경제",
+   "date": "2026-12-07",
+   "link": "https://www.asiae.co.kr/article/2026120709304739570"
+  },
+  {
    "id": "m13",
    "company": "(주)에코프로비엠",
    "title": "에코프로비엠, 2028년 펀더멘털 풀 체인지…니켈 제련이 이익 절반-NH",
@@ -538,6 +810,14 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yajFTdV9JeEdfX2VZTTVyblRGNGdfMEpaMUdjaDlMX3ZfWVVqVk9sUG9sZ0t4b3NOZHlTTG8zRWItc1RLa3lzOVZLc0NJRm9GcV83QWVsbU85SkNySmotRnhMN0dqT3hyWkpGaTVLMUY?oc=5"
   },
   {
+   "id": "m18",
+   "company": "코스모신소재(주)",
+   "title": "충청북도 충주시 목행동 10:30경부터 목행동 영무예다음~코스모신소재 일대 상수도관 보수작업으로 단수 예정 복구 예정시간…",
+   "source": "스페셜타임스",
+   "date": "2026-12-06",
+   "link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494691"
+  },
+  {
    "id": "m40",
    "company": "(주)보백씨엔에스",
    "title": "배터리 핵심 소재 내재화…보백씨엔에스, 구미 고용 두 배로",
@@ -554,6 +834,14 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNjlnSDRCM2hCV2R6amFoc04yaUg2Tjl6STlpM3RBUWtyd094VC15am5wSGNaTXhVVlQweFkxLUYtTGl0VXhTc096dS1RSHBTeDVoSVBiS2NJLU1Hd1dEdkZhbnI?oc=5"
   },
   {
+   "id": "m40",
+   "company": "(주)보백씨엔에스",
+   "title": "구미에 뿌리내린 기업의 비상…보백씨엔에스 매출 1000억 시대",
+   "source": "더팩트",
+   "date": "2026-12-04",
+   "link": "https://news.tf.co.kr/read/national/2397191.htm"
+  },
+  {
    "id": "m12",
    "company": "(주)SFA넥셀",
    "title": "[SFA넥셀] 전극 장비 강자 씨아이에스, 'SFA넥셀'로 새 출발",
@@ -568,6 +856,14 @@
    "source": "국제뉴스",
    "date": "2026-12-03",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NMVFsZUx1WDJLV0E2Zm1qRjFGS245TmRONkU2OVdwSk56WVVvcnRoVnhZRkh6MG5IcnlPWFNkQzloRlBzRFMxcTBhZ1FkQWNmcHJ2Zk9OOEtzNzNIWG1CcWc1ZExoSXY2MHVtVjhR?oc=5"
+  },
+  {
+   "id": "m07",
+   "company": "롯데에너지머티리얼즈(주)",
+   "title": "전고체 배터리 상용화 기대 커지나…레이크머티리얼즈·롯데에너지머티리얼즈 '덩실덩실'",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-03",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510836"
   },
   {
    "id": "m14",
@@ -616,6 +912,14 @@
    "source": "연합뉴스",
    "date": "2026-12-02",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NdFBVRXFhX3BFYXNOVkJPVzFNY0VoclU2cF92NXJaM1ZUOVdJTE9jWmJqUEFLLS1TY0VEMXpxUXk0blBUc3BTRFR5cWVJWEpRSVZwd3g5Z3RpLTDSAWBBVV95cUxNX2l3bG8tMUt6LWlsS3BxX3BETW5iSGVNUHoyclcyWlVQMXhGV3dMcFVfdHBjX2xRNzRTdWpFZTRadmxWVHFZNDNCMWN3aENDWDk5RjZVeXY2dUxNZ05ENEc?oc=5"
+  },
+  {
+   "id": "m11",
+   "company": "솔브레인(주)",
+   "title": "솔브레인, 임직원 대상 자기주식 8458주 처분 완료",
+   "source": "디지털투데이",
+   "date": "2026-12-01",
+   "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719736"
   }
  ]
 }
