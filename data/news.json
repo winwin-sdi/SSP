@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 07:33",
+ "updated": "2027-01-01 08:42",
  "items": [
   {
    "id": "m04",
@@ -10,20 +10,20 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCeWE5RUYzODJMT2Z6ZHR3Q1dmSzZPZGY3N2hyNVotRUNGaThuZ0ZhR2d5WXZhNVgtTzMybW0xOHV6MWpBVjQzLW1IeE1NaFpYcXfSAVNBVV95cUxOYVV3VUxXX2ZkZlpfRjVFU2p2d3BMek1zMUZ4RzBGZVZkX1lZN0VmQWNjTzA4SF94aThUVW5pTHhheS1rLUVrb1lra29uSzN0TGFiRQ?oc=5"
   },
   {
+   "id": "m16",
+   "company": "(주)천보",
+   "title": "[2026 에너지·친환경 기술大賞] 천보, 독자 신공정으로 ‘이차전지 소재’ 사업",
+   "source": "중앙일보",
+   "date": "2026-12-30",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zUmFEcEJqc3FzMmRyZnNjTWJtMzZZV0diNm9QNk5venZYUHNSNTFoWWhob2dfZTRGalJyTW5leHFzVll6Wm1EblZCQUVKcXdXaFpxS2Nn?oc=5"
+  },
+  {
    "id": "m33",
    "company": "(주)이노메트리",
    "title": "이노메트리, 글로벌 양산 대응 역량 앞세워 해외 프로젝트 확대 가속",
    "source": "이데일리",
    "date": "2026-12-28",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOWFfZ0JZc2dhV1o3aGJuMDRjVk1uOENycHJzVHRhNWMzcmlzb0cyWXYtaW90aEdmU3QzVVduTUl5dWNMWVJrMkM0cDA2LVJ2cFU0ZEdNcmc5R1VheHpuUmROc2xhbkl4bGp3S2NrV21qbk9KVWR5TVBEUTljWmo4Ug?oc=5"
-  },
-  {
-   "id": "m16",
-   "company": "(주)천보",
-   "title": "충주시, 천보신소재와 500억 투자협약…생산능력 5배 확대",
-   "source": "국제뉴스",
-   "date": "2026-12-23",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uT3dnVVRaY1h4a2hXQVFCaDR5Sk5OcW1hNkhBZ2tUTmx2N0ZseXZuWEZCUkZMWE9sM3FyU0ljZEkzQ1VHUkxlYzh0b2JyWll1aXJNSEZsMHI0WjRDTTJ0S3gwb0UwNlN2UTNjSUN3?oc=5"
   },
   {
    "id": "m06",
@@ -88,6 +88,14 @@
    "source": "연합뉴스",
    "date": "2026-12-14",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FaVpjejMwUnlfREtBclJZTWstOG5oSmVtUHdqc2xpNGM5R21YRHRia0FadnRCYkwtZTlKdnZXTlM3bHV2MnpONW1IUW1DTjlzcTlUZVR3cmtYQ1XSAWBBVV95cUxOOENlTnJ2aE1aTllxRGxzUjFPQTdCaTUxUnlfVnB5VFpCcDNlSThDRDhHVVNSNW96VmtRQUhJcHNDdWhVUV9TU2hWdURKZ3pOQjNIcVRwRXF6ZS1Iekhic24?oc=5"
+  },
+  {
+   "id": "m14",
+   "company": "(주)엘앤에프",
+   "title": "印 투자청장, 엘앤에프 직접 찾았다…'中 90% 의존' 깰 투자 논의",
+   "source": "한국신용신문",
+   "date": "2026-12-12",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vd1ozR0FZdHc0cnJSaDFEaTVQa0VsLU9FeW5DSGR2a1pVRXBoSVdIcHlTVkNBSy0tXzN1amRmQy1zWjh3V19PMTJtY1JxZzZvM2xSUlhxVU80YlQ2Z0ZmU244Mm9RMzJ5cVhJ?oc=5"
   },
   {
    "id": "m12",
@@ -360,14 +368,6 @@
    "source": "투데이에너지",
    "date": "2026-11-17",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IUWg4V2JpRk1oZXV1X2cyLXZrQU1WczVxZ2hQNnN2Y2xYUFRvVmQwcVNUSVZGaGtmdkxjZ0xGa3JieW9QdFd3WW52MkJqbnVkZjVkdmtkYURJVkVKVloweFBQU2RmeHR0cVpab2Rn?oc=5"
-  },
-  {
-   "id": "m14",
-   "company": "(주)엘앤에프",
-   "title": "“LG·삼성·SK’ 사로잡았다”…엘앤에프, LFP 양극재로 중장기 성장 가속",
-   "source": "CEO스코어데일리",
-   "date": "2026-11-16",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02eTVsdGVpTUxWYmFfekhQQmNoNldFVzVZWEREd2Q3UW1sZHR6SUp4SFVDXzFRclZZbjBWV2dEa2kwQU4wcjhsb2ZJQzJEMmVXNkpBSnVvS1pJNVUxOFVuV3VERV8yNVk1?oc=5"
   },
   {
    "id": "m38",
