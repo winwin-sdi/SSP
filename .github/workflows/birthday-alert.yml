@@ -63,6 +63,6 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           TEST_EMAIL: ${{ github.event.inputs.test_email }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
-          ADMIN_EMAILS: mcsh.kim@samsung.com,sy11.jung@samsung.com,doosh@samsung.com
+          ADMIN_EMAILS: ${{ secrets.ADMIN_EMAILS }}
           APP_URL: https://winwin-sdi.github.io/SSP/
         run: python3 scripts/birthday_alert.py
