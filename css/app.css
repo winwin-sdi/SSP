@@ -77,11 +77,33 @@ header{position:relative;z-index:100;height:var(--hdr);flex-shrink:0;display:fle
 .logo .t1{white-space:nowrap}
 html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 5px;height:28px;box-sizing:border-box}
 @media (max-width:400px){.logo .t2{display:none}}
-/* 헤더 오른쪽 슬로건 (모바일·태블릿만 — 1024px 이상은 메뉴가 그 자리를 씀) */
-.slogan{flex:0 1 auto;min-width:0;margin-left:12px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:var(--fs-xs);letter-spacing:.2px;line-height:1.2;color:var(--faint);font-weight:600;word-break:keep-all;-webkit-user-select:none;user-select:none}
-.slogan b{color:var(--accent);font-weight:800}
-@media (max-width:459.98px){.logo .t2{display:none}}   /* 일반 폰 폭에서는 로고 아래 작은 영문 글씨를 숨겨 슬로건 자리를 확보 */
-@media (min-width:1024px){.slogan{display:none}}
+/* 헤더 감사 문구 — 금빛 후광 + 지나가는 빛. 효과 3종(.g1 은은 / .g2 보통 / .g3 반짝임)을 앱을 열 때마다 돌아가며 적용 (js: rotateSlogan)
+   · 모바일·태블릿: 로고 오른쪽 끝 / PC(1024px 이상): 로고와 메뉴 사이 가운데 */
+.slogan{flex:0 1 auto;min-width:0;margin-left:12px;display:flex;justify-content:flex-end;color:var(--text);font-weight:700;font-size:var(--fs-xs);letter-spacing:.2px;line-height:1.2;white-space:nowrap;word-break:keep-all;-webkit-user-select:none;user-select:none}
+.sg{position:relative;isolation:isolate;display:inline-block;padding:4px 6px}
+.sg em{font-style:normal;color:var(--accent);font-weight:800}
+.sg::before{content:"";position:absolute;z-index:-2;inset:-7px -12px;border-radius:999px;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,rgba(244,200,76,var(--ha,.34)) 0%,rgba(244,200,76,calc(var(--ha,.34)*.5)) 42%,rgba(244,200,76,0) 74%);filter:blur(5px);animation:sg-breathe var(--bt,4s) ease-in-out infinite}
+.sg::after{content:"";position:absolute;z-index:-1;inset:-3px -8px;border-radius:999px;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,246,208,var(--sa,.75)) 50%,transparent 62%);background-size:260% 100%;background-repeat:no-repeat;background-position:130% 0;filter:blur(1.5px);animation:sg-sweep var(--st,4s) ease-in-out infinite}
+.sg.g1{--ha:.34;--bt:4s;--sa:.75;--st:4s}
+.sg.g2{--ha:.5;--bt:3s;--sa:.95;--st:3s}
+.sg.g3{--ha:.56;--bt:2.6s;--sa:1;--st:3s}
+.sg.g2 .gt,.sg.g3 .gt{animation:sg-glint 3s ease-in-out infinite}
+.sp{display:none;position:absolute;width:7px;height:7px;background:#F4C84C;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:0;pointer-events:none;animation:sg-tw 2.6s ease-in-out infinite}
+.sg.g3 .sp{display:block}
+.sp.s1{left:-8px;top:-3px;animation-delay:.1s}
+.sp.s2{right:-9px;top:-5px;width:9px;height:9px;animation-delay:1s}
+.sp.s3{right:22%;bottom:-6px;width:6px;height:6px;animation-delay:1.8s}
+@keyframes sg-breathe{0%,100%{opacity:.65;transform:scale(.97)}50%{opacity:1;transform:scale(1.04)}}
+@keyframes sg-sweep{0%{background-position:130% 0}55%,100%{background-position:-30% 0}}
+@keyframes sg-glint{0%,35%,100%{text-shadow:none}50%{text-shadow:0 0 7px rgba(244,190,60,.95),0 0 2px rgba(255,236,170,.9)}}
+@keyframes sg-tw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}45%{opacity:1;transform:scale(1) rotate(25deg)}70%{opacity:0;transform:scale(.4) rotate(45deg)}}
+@media (prefers-reduced-motion:reduce){.sg::before,.sg::after,.sg .gt,.sp{animation:none!important}.sg::after{display:none}.sg.g3 .sp{opacity:.8}}
+@media (max-width:459.98px){.logo .t2{display:none}}   /* 일반 폰 폭에서는 로고 아래 작은 영문 글씨를 숨겨 문구 자리를 확보 */
+@media (max-width:350px){.slogan .pre{display:none}}   /* 아주 좁은 폰은 "SSP "를 빼서 한 줄에 맞춤 */
+@media (max-width:1023.98px){html[data-size="xl"] .slogan{display:none}}   /* 가장 큰 글씨 설정에서는 자리가 부족해 숨김 */
+@media (min-width:1024px){
+  .slogan{flex:1 1 auto;justify-content:center;margin:0 var(--sg-right,372px) 0 24px;font-size:var(--fs-md)}
+}
 html[data-size="xl"] .logo .t2{display:none}
 .badge{font-size:var(--fs-xs);font-weight:700;color:var(--accent);background:var(--tint);border:1px solid var(--tint-b);padding:3px 10px;border-radius:20px;white-space:nowrap}
 #pages{flex:1;position:relative;z-index:1;overflow:hidden}

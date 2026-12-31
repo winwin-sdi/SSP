@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612311521',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612311541',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -1300,7 +1300,16 @@ function hideSplash(){
     else maybeAutoInstall();
   },0);
 }
+/* 헤더 감사 문구 효과 3종(g1 은은 / g2 보통 / g3 반짝임)을 앱을 열 때마다 하나씩 돌아가며 적용 */
+function rotateSlogan(){
+  const el=document.querySelector('.slogan .sg');if(!el) return;
+  let n;
+  try{n=((parseInt(localStorage.getItem('ssp_sg'),10)||0)+1)%3;localStorage.setItem('ssp_sg',String(n));}
+  catch(e){n=Math.floor(Math.random()*3);}
+  el.classList.remove('g1','g2','g3');el.classList.add('g'+(n+1));
+}
 async function boot(){
+  rotateSlogan();
   S.splashDone=false;   /* 시작 화면은 CSS 로 숨김 — 대기 시간 없이 바로 진행 */
   try{
     const [mem,rules,notes,news]=await Promise.all([
