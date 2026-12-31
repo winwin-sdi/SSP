@@ -77,6 +77,11 @@ header{position:relative;z-index:100;height:var(--hdr);flex-shrink:0;display:fle
 .logo .t1{white-space:nowrap}
 html[data-theme="dark"] .logo img{background:#fff;border-radius:6px;padding:3px 5px;height:28px;box-sizing:border-box}
 @media (max-width:400px){.logo .t2{display:none}}
+/* 헤더 오른쪽 슬로건 (모바일·태블릿만 — 1024px 이상은 메뉴가 그 자리를 씀) */
+.slogan{flex:0 1 auto;min-width:0;margin-left:12px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:var(--fs-xs);letter-spacing:.2px;line-height:1.2;color:var(--faint);font-weight:600;word-break:keep-all;-webkit-user-select:none;user-select:none}
+.slogan b{color:var(--accent);font-weight:800}
+@media (max-width:459.98px){.logo .t2{display:none}}   /* 일반 폰 폭에서는 로고 아래 작은 영문 글씨를 숨겨 슬로건 자리를 확보 */
+@media (min-width:1024px){.slogan{display:none}}
 html[data-size="xl"] .logo .t2{display:none}
 .badge{font-size:var(--fs-xs);font-weight:700;color:var(--accent);background:var(--tint);border:1px solid var(--tint-b);padding:3px 10px;border-radius:20px;white-space:nowrap}
 #pages{flex:1;position:relative;z-index:1;overflow:hidden}
