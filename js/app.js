@@ -10,7 +10,7 @@
 const CONFIG={
   PIN_HASH:'',            // ← tools/set-pin.ps1 가 채웁니다. 비어 있으면 PIN 화면을 사용하지 않습니다.
   PIN_SALT:'SSP12:',
-  VERSION:'202612311500',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
+  VERSION:'202612311515',     // ← tools/bump-version.ps1 가 index.html 과 함께 갱신합니다.
   UPCOMING_DAYS:30,
   URL_MEMBERS:'data/members.json',
   URL_RULES:'data/rules.json',
@@ -987,7 +987,7 @@ function showPage(p){
   const key=p==='detail'?S.from:p;
   $$('.nb').forEach(b=>{if(b.dataset.v===key) b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(p==='dir') requestAnimationFrame(moveUnderline);
-  if(p==='home') animateHome();
+  if(p==='home'&&!S.splashDone) animateHome();   /* 숫자 올라가는 효과는 앱을 처음 열 때 한 번만 (다른 메뉴에서 홈으로 돌아올 때는 생략) */
   refit();
 }
 function showTab(p){vibrate([10]);showPage(p);}
