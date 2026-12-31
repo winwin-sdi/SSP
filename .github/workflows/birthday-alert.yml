@@ -1,10 +1,17 @@
 name: Birthday Alert
 
+# 실행 이름에 [auto]/[manual]을 붙여, '오늘 자동 발송이 이미 성공했는지' 확인하는 데 씁니다.
+run-name: Birthday Alert ${{ (github.event_name == 'schedule' || github.event.inputs.slot != '') && '[auto]' || '[manual]' }}
+
 on:
   schedule:
-    - cron: '0 21 * * *'   # 매일 21:00 UTC = 한국 시간 다음 날 06:00
+    - cron: '0 22 * * *'   # 예비: 매일 22:00 UTC = 한국 시간 07:00 (주 발송은 cron-job.org가 06:00에 호출. 이미 보냈으면 건너뜀)
   workflow_dispatch:
     inputs:
+      slot:
+        description: '외부 트리거(cron-job.org)용. 직접 실행할 때는 비워두세요 (비우면 항상 발송, 채우면 오늘 이미 보냈을 때 건너뜀)'
+        required: false
+        default: ''
       test_email:
         description: '테스트로 실제 메일 양식을 받아볼 이메일 주소 (비워두면 평소처럼 오늘 날짜 기준으로만 발송)'
         required: false
@@ -16,6 +23,12 @@ on:
 
 permissions:
   contents: read
+  actions: read    # 오늘 이미 보냈는지 확인용 (실행 이력 읽기)
+
+# 06:00 외부 트리거와 07:00 예비 실행이 겹쳐도 동시에 돌지 않고 차례로 돌게 함
+concurrency:
+  group: birthday-alert
+  cancel-in-progress: false
 
 jobs:
   birthday-check:
@@ -25,7 +38,26 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # 자동 실행(스케줄/외부 트리거)일 때만: 오늘(KST) 이미 자동 발송이 성공했으면 중복 발송을 막습니다.
+      - name: Skip if already sent today
+        id: guard
+        if: github.event_name == 'schedule' || github.event.inputs.slot != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          START=$(date -u -d "$(TZ=Asia/Seoul date +%F) 00:00 +0900" +%Y-%m-%dT%H:%M:%SZ)
+          N=$(gh api "repos/$REPO/actions/workflows/birthday-alert.yml/runs?status=success&per_page=30" \
+            --jq "[.workflow_runs[] | select(.display_title | contains(\"[auto]\")) | select(.id != $RUN_ID) | select(.created_at >= \"$START\")] | length")
+          echo "오늘 이미 성공한 자동 실행: ${N}건"
+          if [ "${N:-0}" -gt 0 ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+            echo "오늘 이미 창립기념일 메일을 보냈습니다. 중복 발송을 건너뜁니다."
+          fi
+
       - name: Check and send birthday email
+        if: steps.guard.outputs.skip != '1'
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
